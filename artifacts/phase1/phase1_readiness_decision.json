@@ -1,0 +1,14 @@
+{
+  "allowed_close_terminology": "kinetick_provider_daily_close_candidate",
+  "phase2_primary_panel_authorization": "blocked",
+  "primary_december_contract_identity": "pass",
+  "primary_december_date_coverage": "pass_with_documented_limitations",
+  "primary_december_price_integrity": "pass",
+  "primary_december_settlement_validation": "blocked",
+  "rationale": "Independent exact-tick settlement validation is incomplete; no official-settlement terminology or Phase 2 authorization is allowed.",
+  "redistribution_readiness": "blocked",
+  "schema_version": 1,
+  "secondary_contract_calendar_readiness": "pass_with_documented_limitations",
+  "secondary_panel_readiness": "blocked",
+  "volume_open_interest_readiness": "blocked"
+}

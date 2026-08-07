@@ -1,0 +1,20 @@
+output,classification,public_release_status,rationale
+data/processed/corn_december_contract_daily.parquet,internal_only,public_release_blocked,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+data/processed/december_contract_mapping.csv,potentially_publishable_summary,public_release_blocked,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+data/processed/december_weekly_calendar.parquet,internal_only,public_release_blocked,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+data/processed/december_weekly_prices.parquet,internal_only,public_release_blocked,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+data/processed/december_contract_weekly.parquet,internal_only,public_release_blocked,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+data/processed/december_contract_weekly_thursday_robustness.parquet,internal_only,public_release_blocked,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+data/processed/december_market_features.parquet,internal_only,public_release_blocked,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+data/processed/futures_feature_dictionary.csv,potentially_publishable_summary,public_release_blocked,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/daily_december_coverage.csv,potentially_publishable_summary,review_required,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/weekly_december_coverage.csv,potentially_publishable_summary,review_required,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/weekly_selection_audit.csv,potentially_publishable_summary,review_required,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/target_missingness.csv,potentially_publishable_summary,review_required,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/target_distribution_summary.csv,potentially_publishable_summary,review_required,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/contract_boundary_audit.csv,potentially_publishable_summary,review_required,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/market_feature_missingness.csv,potentially_publishable_summary,review_required,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/target_validation.csv,potentially_publishable_summary,review_required,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/leakage_checks.csv,potentially_publishable_summary,review_required,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/lineage_map.parquet,derived_internal,public_release_blocked,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.
+artifacts/phase2/output_rights_classification.csv,potentially_publishable_summary,review_required,MIT covers software only; Kinetick row-level prices and traceable transformations are not presumed redistributable.

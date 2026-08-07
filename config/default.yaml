@@ -1,0 +1,16 @@
+# Default configuration for the four-state AICrops research design.
+# This file is descriptive and safe to load offline; it does not contain credentials.
+run_mode: full
+study:
+  states:
+    - Iowa
+    - Illinois
+    - Nebraska
+    - Minnesota
+  start_year: 2017
+  end_year: 2025
+  observation_frequency: weekly
+  forecast_horizons: [1, 3, 5, 10, 20]
+paths:
+  data_root: ../data
+  experiment_root: ../experiments

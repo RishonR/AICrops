@@ -1,0 +1,7 @@
+raw_files=45
+parsed_rows=28877
+sample_rows=45
+reference_rows=9
+discrepancy_rows=36
+phase2_authorization=blocked
+PHASE1_FUTURES_AUDIT_VALIDATION=PASS

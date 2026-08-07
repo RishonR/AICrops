@@ -1,0 +1,4 @@
+check,violations,status
+feature_availability_not_after_origin,0,pass
+rolling_volatility_historical_only,0,pass
+lagged_returns_end_at_or_before_origin,0,pass

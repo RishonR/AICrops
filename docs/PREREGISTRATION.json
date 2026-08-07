@@ -1,0 +1,26 @@
+{
+  "config_identity_sha256": "585ab7b1ee8744e15e04da33d6f804a75238f5361b765e39045c6fa6a7b0eefd",
+  "preregistration_sha256": "acd03b16f1d06a0d9a6bd93c11af9c56475eca5d1e7c2fe9e7080204ffeea9a5",
+  "research_design": {
+    "final_test_seasons": [
+      2024,
+      2025
+    ],
+    "horizons_trading_days": [
+      1,
+      3,
+      5,
+      10,
+      20
+    ],
+    "primary_comparison": "conventional_vs_conventional_plus_indices",
+    "primary_metric": "rmse",
+    "questions": [
+      "satellite_incremental_value",
+      "stable_predictive_patterns",
+      "forecast_horizon_curve"
+    ],
+    "results_opened": false
+  },
+  "schema_version": 1
+}

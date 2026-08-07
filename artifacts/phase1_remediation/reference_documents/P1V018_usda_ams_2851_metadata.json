@@ -1,0 +1,22 @@
+{
+  "availability_policy": "conservative_next_utc_day_report_date_only",
+  "availability_time": "2020-09-22T00:00:00+00:00",
+  "official_settlement": false,
+  "payload_sha256": "c858752fcceca4f0c74c826f6d0d9ecb4b6baea5cb8df6a55dc53f3b71fea985",
+  "price_field": "direct_futures_settlement_reported_in_usda_market_news",
+  "provider": "usda_mars_my_market_news_report_file",
+  "record_count": 7,
+  "report_slug": "2851",
+  "request": {
+    "end": "2020-09-22T00:00:00+00:00",
+    "max_records": 12,
+    "parameters": {
+      "report_date": "2020-09-21",
+      "report_slug": "2851"
+    },
+    "source": "finance",
+    "start": "2020-09-21T00:00:00+00:00"
+  },
+  "schema_version": 1,
+  "source": "finance"
+}

@@ -1,0 +1,2027 @@
+{
+  "artifacts": [
+    {
+      "cache_key": "6ae35d88ace97ec723dd2775ed4a0c546bdf07decfc023a7fa861d20efca9fe2",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6ae35d88ace97ec723dd2775ed4a0c546bdf07decfc023a7fa861d20efca9fe2\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6ae35d88ace97ec723dd2775ed4a0c546bdf07decfc023a7fa861d20efca9fe2\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "a1d4ab1c3218621d71ac0ac1e458985cda431036d691130249175e97d9584368",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a1d4ab1c3218621d71ac0ac1e458985cda431036d691130249175e97d9584368\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a1d4ab1c3218621d71ac0ac1e458985cda431036d691130249175e97d9584368\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "a968a5120caa3bc3c7a0246bb32ee38bcd29d33521b5bb2ae986c4373d36e4b0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a968a5120caa3bc3c7a0246bb32ee38bcd29d33521b5bb2ae986c4373d36e4b0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a968a5120caa3bc3c7a0246bb32ee38bcd29d33521b5bb2ae986c4373d36e4b0\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "eb77adb54e406fb7ed510f18bf475eabebd44a1b240cc990e7685c8b6c53daca",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\eb77adb54e406fb7ed510f18bf475eabebd44a1b240cc990e7685c8b6c53daca\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\eb77adb54e406fb7ed510f18bf475eabebd44a1b240cc990e7685c8b6c53daca\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "cbd6b094ab7a9acd707fb6feac13266a9508783cb52258f6c4b4279025b2e404",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cbd6b094ab7a9acd707fb6feac13266a9508783cb52258f6c4b4279025b2e404\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cbd6b094ab7a9acd707fb6feac13266a9508783cb52258f6c4b4279025b2e404\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "04c0b2dd920eefc11a18baa95b6f89090520e7aa7580eb1018d2cd847eae0f2e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\04c0b2dd920eefc11a18baa95b6f89090520e7aa7580eb1018d2cd847eae0f2e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\04c0b2dd920eefc11a18baa95b6f89090520e7aa7580eb1018d2cd847eae0f2e\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "afec11e42c131722aab6e536dbd213bb58a3145d254aed57ee1a059ce6cc029e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\afec11e42c131722aab6e536dbd213bb58a3145d254aed57ee1a059ce6cc029e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\afec11e42c131722aab6e536dbd213bb58a3145d254aed57ee1a059ce6cc029e\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "1bc82a66da4fb6f2e312e2e79d14acfa39c4bb797e0a71124e5b5d80bd5e3488",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1bc82a66da4fb6f2e312e2e79d14acfa39c4bb797e0a71124e5b5d80bd5e3488\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1bc82a66da4fb6f2e312e2e79d14acfa39c4bb797e0a71124e5b5d80bd5e3488\\payload.json",
+      "records": 29,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "cbaf1d23173a53db4e67ed93e1d48fe9b2956acb021bf0a7ecad27e661a4fa6f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cbaf1d23173a53db4e67ed93e1d48fe9b2956acb021bf0a7ecad27e661a4fa6f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cbaf1d23173a53db4e67ed93e1d48fe9b2956acb021bf0a7ecad27e661a4fa6f\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "995a26d8f3484f23d97cc15e0b891faba685d05ba4dcddeb86bcedf0a31574af",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\995a26d8f3484f23d97cc15e0b891faba685d05ba4dcddeb86bcedf0a31574af\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\995a26d8f3484f23d97cc15e0b891faba685d05ba4dcddeb86bcedf0a31574af\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "c6a227d0e5778d84f53ba067246b8cd9cce1d580124b40f0640d87e84ffb28a4",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c6a227d0e5778d84f53ba067246b8cd9cce1d580124b40f0640d87e84ffb28a4\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c6a227d0e5778d84f53ba067246b8cd9cce1d580124b40f0640d87e84ffb28a4\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "b0bb595ca04114cd68cb2665355d50661619ecd35b84e6de14d188e95e02be39",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b0bb595ca04114cd68cb2665355d50661619ecd35b84e6de14d188e95e02be39\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b0bb595ca04114cd68cb2665355d50661619ecd35b84e6de14d188e95e02be39\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "82b5124518abf4bbff7e297539a2666a0e4ead022748f178e63d12c10b771da3",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\82b5124518abf4bbff7e297539a2666a0e4ead022748f178e63d12c10b771da3\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\82b5124518abf4bbff7e297539a2666a0e4ead022748f178e63d12c10b771da3\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "cfd0f331efe23571ff0cd7d564df51b31908e3d35026d3894c9f9d577550f183",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cfd0f331efe23571ff0cd7d564df51b31908e3d35026d3894c9f9d577550f183\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cfd0f331efe23571ff0cd7d564df51b31908e3d35026d3894c9f9d577550f183\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "58de8a8a2684a9aee33b6da1d16820b477d571eb187632e6c4eb9b0de3bbafeb",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\58de8a8a2684a9aee33b6da1d16820b477d571eb187632e6c4eb9b0de3bbafeb\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\58de8a8a2684a9aee33b6da1d16820b477d571eb187632e6c4eb9b0de3bbafeb\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "2a769903250968f4bf6860bf1da6cd94ee39ddac4f76f3df3cb86a303bc2dc94",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2a769903250968f4bf6860bf1da6cd94ee39ddac4f76f3df3cb86a303bc2dc94\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2a769903250968f4bf6860bf1da6cd94ee39ddac4f76f3df3cb86a303bc2dc94\\payload.json",
+      "records": 29,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "6bb203a0d1e7504a8fcd6bbbf24e4269bf2dcca23f03b85ed903d586650e62d5",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6bb203a0d1e7504a8fcd6bbbf24e4269bf2dcca23f03b85ed903d586650e62d5\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6bb203a0d1e7504a8fcd6bbbf24e4269bf2dcca23f03b85ed903d586650e62d5\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "d842e6d2f2ea82251b1ac9aca430b625f02516f003cfc94940806a521c70bfc6",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d842e6d2f2ea82251b1ac9aca430b625f02516f003cfc94940806a521c70bfc6\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d842e6d2f2ea82251b1ac9aca430b625f02516f003cfc94940806a521c70bfc6\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "6b74d6c0d9e4f65212f23348957d5ef268d0d2c6216b00ffe7d06ac852cd4d5c",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6b74d6c0d9e4f65212f23348957d5ef268d0d2c6216b00ffe7d06ac852cd4d5c\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6b74d6c0d9e4f65212f23348957d5ef268d0d2c6216b00ffe7d06ac852cd4d5c\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "d5f50116b6805ffe430affdc4b6dcf613427ed83cbfd56d7ef3661b8501f80e1",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d5f50116b6805ffe430affdc4b6dcf613427ed83cbfd56d7ef3661b8501f80e1\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d5f50116b6805ffe430affdc4b6dcf613427ed83cbfd56d7ef3661b8501f80e1\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "dca7dd9bc0207e0e0f30d2ca8a5f1e87d95b89ccc27120c92dbd2773d28229c0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\dca7dd9bc0207e0e0f30d2ca8a5f1e87d95b89ccc27120c92dbd2773d28229c0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\dca7dd9bc0207e0e0f30d2ca8a5f1e87d95b89ccc27120c92dbd2773d28229c0\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "6ed9bb4203f73b1206b349da270cad2f647de5661b987b397adf6b50da4d871d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6ed9bb4203f73b1206b349da270cad2f647de5661b987b397adf6b50da4d871d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6ed9bb4203f73b1206b349da270cad2f647de5661b987b397adf6b50da4d871d\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "842876e63da0d3e598b3c426ada3c6ff7961c9ca95d4d439bb0199f0d2f3b213",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\842876e63da0d3e598b3c426ada3c6ff7961c9ca95d4d439bb0199f0d2f3b213\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\842876e63da0d3e598b3c426ada3c6ff7961c9ca95d4d439bb0199f0d2f3b213\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "12410c106d4962e346030e6fe02b83f932782a2ede80603ed8dad44a752288c5",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\12410c106d4962e346030e6fe02b83f932782a2ede80603ed8dad44a752288c5\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\12410c106d4962e346030e6fe02b83f932782a2ede80603ed8dad44a752288c5\\payload.json",
+      "records": 29,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "23fd3579cbfaf9e908f06357f38fa5d377ae36982144525cb37b875fdbe18708",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\23fd3579cbfaf9e908f06357f38fa5d377ae36982144525cb37b875fdbe18708\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\23fd3579cbfaf9e908f06357f38fa5d377ae36982144525cb37b875fdbe18708\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "7b3853ec8ccb3376d2c350f29c6b83ce022190b3570f8bd6ff88cec82b95e988",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7b3853ec8ccb3376d2c350f29c6b83ce022190b3570f8bd6ff88cec82b95e988\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7b3853ec8ccb3376d2c350f29c6b83ce022190b3570f8bd6ff88cec82b95e988\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "a392135832a2107d6a96391ef873626f05dd2efec3e2909a617670c4abc76952",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a392135832a2107d6a96391ef873626f05dd2efec3e2909a617670c4abc76952\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a392135832a2107d6a96391ef873626f05dd2efec3e2909a617670c4abc76952\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "d92206f02b9dd725ba89d3adfe49cd2969a52b9580acb3bc7077c69b3f141506",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d92206f02b9dd725ba89d3adfe49cd2969a52b9580acb3bc7077c69b3f141506\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d92206f02b9dd725ba89d3adfe49cd2969a52b9580acb3bc7077c69b3f141506\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "4653c90f72f90f079bdc229b2064715184fe29175f6500caa4afcd68ca1d8464",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4653c90f72f90f079bdc229b2064715184fe29175f6500caa4afcd68ca1d8464\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4653c90f72f90f079bdc229b2064715184fe29175f6500caa4afcd68ca1d8464\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "03373e22a042a563a70084738ecb1257c467ddcb92fc39cfa740f17e2f86d57a",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\03373e22a042a563a70084738ecb1257c467ddcb92fc39cfa740f17e2f86d57a\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\03373e22a042a563a70084738ecb1257c467ddcb92fc39cfa740f17e2f86d57a\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "a5e0e0750717cceeeca61994b9234fd5e8bedca8f6cd308e171032c03b09a0b0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a5e0e0750717cceeeca61994b9234fd5e8bedca8f6cd308e171032c03b09a0b0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a5e0e0750717cceeeca61994b9234fd5e8bedca8f6cd308e171032c03b09a0b0\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "5a7177a5068e2e0a04bad8c62b0cb17b4e426def20f37f098f8de7195ad3a1f7",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5a7177a5068e2e0a04bad8c62b0cb17b4e426def20f37f098f8de7195ad3a1f7\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5a7177a5068e2e0a04bad8c62b0cb17b4e426def20f37f098f8de7195ad3a1f7\\payload.json",
+      "records": 29,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "fd43221fb8af10fdef1a0fe292781a093284768a389424b8613c4e37e2c913b5",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fd43221fb8af10fdef1a0fe292781a093284768a389424b8613c4e37e2c913b5\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fd43221fb8af10fdef1a0fe292781a093284768a389424b8613c4e37e2c913b5\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "22a207e0524c2b9a75218dc2f9619a3862fadc345506261ee16cf7c52be2dd4c",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\22a207e0524c2b9a75218dc2f9619a3862fadc345506261ee16cf7c52be2dd4c\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\22a207e0524c2b9a75218dc2f9619a3862fadc345506261ee16cf7c52be2dd4c\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "787a8b9350aab3fc0a590210b56fc663011fe92977473ea5d25656ce89375595",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\787a8b9350aab3fc0a590210b56fc663011fe92977473ea5d25656ce89375595\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\787a8b9350aab3fc0a590210b56fc663011fe92977473ea5d25656ce89375595\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "5efe7cac61a73def7d653b1a3988b33585f2945f75a315f581ea96f60c41cc82",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5efe7cac61a73def7d653b1a3988b33585f2945f75a315f581ea96f60c41cc82\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5efe7cac61a73def7d653b1a3988b33585f2945f75a315f581ea96f60c41cc82\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "336e3c0a41a117b6fe5ab431ce18709e2d2f0f98d21befd194c78244266edf5c",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\336e3c0a41a117b6fe5ab431ce18709e2d2f0f98d21befd194c78244266edf5c\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\336e3c0a41a117b6fe5ab431ce18709e2d2f0f98d21befd194c78244266edf5c\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "07e17acef74ee5159a73f85b5c83747b2438bfcbfa155ec4cacb53359fc7af50",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\07e17acef74ee5159a73f85b5c83747b2438bfcbfa155ec4cacb53359fc7af50\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\07e17acef74ee5159a73f85b5c83747b2438bfcbfa155ec4cacb53359fc7af50\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "b047aa867776ccb9954f60547c36ca57bd49903b6ba53fab5365bbe7def210e8",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b047aa867776ccb9954f60547c36ca57bd49903b6ba53fab5365bbe7def210e8\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b047aa867776ccb9954f60547c36ca57bd49903b6ba53fab5365bbe7def210e8\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "ace9c4e828920466526ccdcf2fd769b273f4eb2a8ce45fccbef5a10cf3fe1dc8",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ace9c4e828920466526ccdcf2fd769b273f4eb2a8ce45fccbef5a10cf3fe1dc8\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ace9c4e828920466526ccdcf2fd769b273f4eb2a8ce45fccbef5a10cf3fe1dc8\\payload.json",
+      "records": 29,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "529b8051241757230e54a427ade4868cffd4b5eb565533c142f4fc024e6ce52f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\529b8051241757230e54a427ade4868cffd4b5eb565533c142f4fc024e6ce52f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\529b8051241757230e54a427ade4868cffd4b5eb565533c142f4fc024e6ce52f\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "922cb59ecf879372633b0e196d233d307d07d95f40b5d17472605ce50e9388d3",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\922cb59ecf879372633b0e196d233d307d07d95f40b5d17472605ce50e9388d3\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\922cb59ecf879372633b0e196d233d307d07d95f40b5d17472605ce50e9388d3\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "7b2e9577ff07ba3baa5dd7c96e34eabce0417aaeff8f962c38ebaf07dc703aa9",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7b2e9577ff07ba3baa5dd7c96e34eabce0417aaeff8f962c38ebaf07dc703aa9\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7b2e9577ff07ba3baa5dd7c96e34eabce0417aaeff8f962c38ebaf07dc703aa9\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "4654f669b608ea8cd73e945798010cadfa113d6a86f622cdb0303559df92b49d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4654f669b608ea8cd73e945798010cadfa113d6a86f622cdb0303559df92b49d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4654f669b608ea8cd73e945798010cadfa113d6a86f622cdb0303559df92b49d\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "abd72b6631608d846e33eff8abc4c2f5766ef393a1558260a9978457f764bd4f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\abd72b6631608d846e33eff8abc4c2f5766ef393a1558260a9978457f764bd4f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\abd72b6631608d846e33eff8abc4c2f5766ef393a1558260a9978457f764bd4f\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "fd4da2290d342f19b84f0ee012b828ad0c9b3b01278dd9a4787b0e443a4c145b",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fd4da2290d342f19b84f0ee012b828ad0c9b3b01278dd9a4787b0e443a4c145b\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fd4da2290d342f19b84f0ee012b828ad0c9b3b01278dd9a4787b0e443a4c145b\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "64bcc3d97dc3747f0d8bf40a4f485f274979fe92c7caa332544cfff1187630a5",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\64bcc3d97dc3747f0d8bf40a4f485f274979fe92c7caa332544cfff1187630a5\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\64bcc3d97dc3747f0d8bf40a4f485f274979fe92c7caa332544cfff1187630a5\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "88dee55b5bb28dca99fc8d154340b965ffc1e670ae7a0b90009517f3b2db170f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\88dee55b5bb28dca99fc8d154340b965ffc1e670ae7a0b90009517f3b2db170f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\88dee55b5bb28dca99fc8d154340b965ffc1e670ae7a0b90009517f3b2db170f\\payload.json",
+      "records": 29,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "127b894766363acadbf40b57f61aa9ddbac0bebf802be3bd3eeae8e49dd3e687",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\127b894766363acadbf40b57f61aa9ddbac0bebf802be3bd3eeae8e49dd3e687\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\127b894766363acadbf40b57f61aa9ddbac0bebf802be3bd3eeae8e49dd3e687\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "58545034b838c7780dae42a653aaa132965f5f7f5f14b0cea2b79fabacc8fb93",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\58545034b838c7780dae42a653aaa132965f5f7f5f14b0cea2b79fabacc8fb93\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\58545034b838c7780dae42a653aaa132965f5f7f5f14b0cea2b79fabacc8fb93\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "67cc4d348a25e4b7f3dce7755a6f6292d2ba4d9ec49d9b83b1c741dafe4d00a5",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\67cc4d348a25e4b7f3dce7755a6f6292d2ba4d9ec49d9b83b1c741dafe4d00a5\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\67cc4d348a25e4b7f3dce7755a6f6292d2ba4d9ec49d9b83b1c741dafe4d00a5\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "9531c1452ad0f945e2aa18c65dbc6c011fffc3cc7507c4450863468eebc5a6d5",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9531c1452ad0f945e2aa18c65dbc6c011fffc3cc7507c4450863468eebc5a6d5\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9531c1452ad0f945e2aa18c65dbc6c011fffc3cc7507c4450863468eebc5a6d5\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "6dcd94ddae213d3da1a28c931c5a21ec52f9ea28bb6a880e73562cf5a8e55d24",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6dcd94ddae213d3da1a28c931c5a21ec52f9ea28bb6a880e73562cf5a8e55d24\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6dcd94ddae213d3da1a28c931c5a21ec52f9ea28bb6a880e73562cf5a8e55d24\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "a9e1bde1997d3978d778e65d471bfb75d03e672e7fde0d2ee422ae17cc01fa3d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a9e1bde1997d3978d778e65d471bfb75d03e672e7fde0d2ee422ae17cc01fa3d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a9e1bde1997d3978d778e65d471bfb75d03e672e7fde0d2ee422ae17cc01fa3d\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "1e624b0c18e6272766a52274c5e3665c45d867acfbb85c3f7ca854073947b4d9",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1e624b0c18e6272766a52274c5e3665c45d867acfbb85c3f7ca854073947b4d9\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1e624b0c18e6272766a52274c5e3665c45d867acfbb85c3f7ca854073947b4d9\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "9d59debb4311efa1b833b8b8f7a101a3a4019e99f642b8fba7feab8064747cca",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9d59debb4311efa1b833b8b8f7a101a3a4019e99f642b8fba7feab8064747cca\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9d59debb4311efa1b833b8b8f7a101a3a4019e99f642b8fba7feab8064747cca\\payload.json",
+      "records": 29,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "3e07e745efcab3265c29e142e6a6c481c7f0d0fc19069b78a550213e57b0396b",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\3e07e745efcab3265c29e142e6a6c481c7f0d0fc19069b78a550213e57b0396b\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\3e07e745efcab3265c29e142e6a6c481c7f0d0fc19069b78a550213e57b0396b\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "c7afdac1d9d6603704c2b272a9f285f469a31398ecef55de4093909a8cef7bdc",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c7afdac1d9d6603704c2b272a9f285f469a31398ecef55de4093909a8cef7bdc\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c7afdac1d9d6603704c2b272a9f285f469a31398ecef55de4093909a8cef7bdc\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "a809d33207fcb373fb4dab1a9f91cf3c16ecc82941c9ca2c478f1d59c061b47c",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a809d33207fcb373fb4dab1a9f91cf3c16ecc82941c9ca2c478f1d59c061b47c\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a809d33207fcb373fb4dab1a9f91cf3c16ecc82941c9ca2c478f1d59c061b47c\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "b4a2d7903b1ef95d5ecd39e85435da9a80f048f97b296198e07c28c2700ac2c7",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b4a2d7903b1ef95d5ecd39e85435da9a80f048f97b296198e07c28c2700ac2c7\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b4a2d7903b1ef95d5ecd39e85435da9a80f048f97b296198e07c28c2700ac2c7\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "78a42fd17ca661ef90eb2fc43529532b0b316bc0973359f12fbbca6f38a529d9",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\78a42fd17ca661ef90eb2fc43529532b0b316bc0973359f12fbbca6f38a529d9\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\78a42fd17ca661ef90eb2fc43529532b0b316bc0973359f12fbbca6f38a529d9\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "fde8977b7d31d9921bbaee7cf9ffcb485621c4ffc32e7ba2c53eeaf4e93b6cd2",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fde8977b7d31d9921bbaee7cf9ffcb485621c4ffc32e7ba2c53eeaf4e93b6cd2\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fde8977b7d31d9921bbaee7cf9ffcb485621c4ffc32e7ba2c53eeaf4e93b6cd2\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "1ba61c2b969a5a148858ef23f70d3f82dd5a22401c3adc56427a4b32d6a0458c",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1ba61c2b969a5a148858ef23f70d3f82dd5a22401c3adc56427a4b32d6a0458c\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1ba61c2b969a5a148858ef23f70d3f82dd5a22401c3adc56427a4b32d6a0458c\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "89f7c13965c5704e82c06d12cdccd20a7e1c1d3a109c6d012e066a07e6300cbe",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\89f7c13965c5704e82c06d12cdccd20a7e1c1d3a109c6d012e066a07e6300cbe\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\89f7c13965c5704e82c06d12cdccd20a7e1c1d3a109c6d012e066a07e6300cbe\\payload.json",
+      "records": 29,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "26eb9f0055e7585f421b4e68507bfca16ce4e230826d10c6d7bc89eaf13ab5bc",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\26eb9f0055e7585f421b4e68507bfca16ce4e230826d10c6d7bc89eaf13ab5bc\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\26eb9f0055e7585f421b4e68507bfca16ce4e230826d10c6d7bc89eaf13ab5bc\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "4184d1ddd93429d5fc41b51f5af447b38a248f86a1de6ced498063c1400031e7",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4184d1ddd93429d5fc41b51f5af447b38a248f86a1de6ced498063c1400031e7\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4184d1ddd93429d5fc41b51f5af447b38a248f86a1de6ced498063c1400031e7\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "2764a44635732615077a8014e3e79c5b89df7d930ac28b7ef2bc91c4beeb70e8",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2764a44635732615077a8014e3e79c5b89df7d930ac28b7ef2bc91c4beeb70e8\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2764a44635732615077a8014e3e79c5b89df7d930ac28b7ef2bc91c4beeb70e8\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "ab2999da877cc71a164cd8398818ef29443e8261d82950e95778d711ed733c17",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ab2999da877cc71a164cd8398818ef29443e8261d82950e95778d711ed733c17\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ab2999da877cc71a164cd8398818ef29443e8261d82950e95778d711ed733c17\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "15ccc98c787091e13dfa0af011f69fa5fd62e6b2ea9efc5236d8227d9fdaa73f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\15ccc98c787091e13dfa0af011f69fa5fd62e6b2ea9efc5236d8227d9fdaa73f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\15ccc98c787091e13dfa0af011f69fa5fd62e6b2ea9efc5236d8227d9fdaa73f\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "e4ea68bc70d90b3d5b417804042f928d4768bc926838e10e76b3f8d897f8543e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e4ea68bc70d90b3d5b417804042f928d4768bc926838e10e76b3f8d897f8543e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e4ea68bc70d90b3d5b417804042f928d4768bc926838e10e76b3f8d897f8543e\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "7c2d3496f7e56c42a860320fca66740b2422b789ed8685965bba9b641064baa8",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7c2d3496f7e56c42a860320fca66740b2422b789ed8685965bba9b641064baa8\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7c2d3496f7e56c42a860320fca66740b2422b789ed8685965bba9b641064baa8\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "5fbac88b5c753c9bc9ba3ac2809e19b08d11443188038efb06e6f05201d76704",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5fbac88b5c753c9bc9ba3ac2809e19b08d11443188038efb06e6f05201d76704\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5fbac88b5c753c9bc9ba3ac2809e19b08d11443188038efb06e6f05201d76704\\payload.json",
+      "records": 29,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "de4d742b777456e04833a530a221712bd39e55b3594e37e1a56803119c1c942e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\de4d742b777456e04833a530a221712bd39e55b3594e37e1a56803119c1c942e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\de4d742b777456e04833a530a221712bd39e55b3594e37e1a56803119c1c942e\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "928792bc08c9ceae06166a4fd724ae6acb0e4e87c69e26ab41aeb3859b804ed6",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\928792bc08c9ceae06166a4fd724ae6acb0e4e87c69e26ab41aeb3859b804ed6\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\928792bc08c9ceae06166a4fd724ae6acb0e4e87c69e26ab41aeb3859b804ed6\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "8de7a4d831f6403aff24e8375e93c5f696e2e2ef478865f6275b23c2ada9ea34",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\8de7a4d831f6403aff24e8375e93c5f696e2e2ef478865f6275b23c2ada9ea34\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\8de7a4d831f6403aff24e8375e93c5f696e2e2ef478865f6275b23c2ada9ea34\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "2f2d284376d9423da68170c28ac5236d9306902bf22c759046bf51f72de19d89",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2f2d284376d9423da68170c28ac5236d9306902bf22c759046bf51f72de19d89\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2f2d284376d9423da68170c28ac5236d9306902bf22c759046bf51f72de19d89\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "38cd23021349859cfecef6143ea311223e6ed23b9fdbad6c8f9b01a64695f6e0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\38cd23021349859cfecef6143ea311223e6ed23b9fdbad6c8f9b01a64695f6e0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\38cd23021349859cfecef6143ea311223e6ed23b9fdbad6c8f9b01a64695f6e0\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "98cdd96a5677806ebf5ac54c211973f26fb476a9d7bd4a379bbb76bd9e695e55",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\98cdd96a5677806ebf5ac54c211973f26fb476a9d7bd4a379bbb76bd9e695e55\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\98cdd96a5677806ebf5ac54c211973f26fb476a9d7bd4a379bbb76bd9e695e55\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "21512676ed8357fd7b0bc3e40464445b9653cd9804db1611c4407a5216d7bad6",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\21512676ed8357fd7b0bc3e40464445b9653cd9804db1611c4407a5216d7bad6\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\21512676ed8357fd7b0bc3e40464445b9653cd9804db1611c4407a5216d7bad6\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "025156166c3617242d603991b0103eeed48cc0a0093130fe64859cdfeb4584db",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\025156166c3617242d603991b0103eeed48cc0a0093130fe64859cdfeb4584db\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\025156166c3617242d603991b0103eeed48cc0a0093130fe64859cdfeb4584db\\payload.json",
+      "records": 29,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "10fe43da0cca14bf8b7fa9926b5479004c8b9d3a15955978a53e3f128e5417bc",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\10fe43da0cca14bf8b7fa9926b5479004c8b9d3a15955978a53e3f128e5417bc\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\10fe43da0cca14bf8b7fa9926b5479004c8b9d3a15955978a53e3f128e5417bc\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "1d7ed0a70105c88e8bdde090773ff5f5f95100bafec8b9cf9df82fbe0b89d7bc",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1d7ed0a70105c88e8bdde090773ff5f5f95100bafec8b9cf9df82fbe0b89d7bc\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1d7ed0a70105c88e8bdde090773ff5f5f95100bafec8b9cf9df82fbe0b89d7bc\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "d8ca37a3e0e84e3a78c26b622205d328982a7d3ca463937f7d79d9cc62cc24b3",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d8ca37a3e0e84e3a78c26b622205d328982a7d3ca463937f7d79d9cc62cc24b3\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d8ca37a3e0e84e3a78c26b622205d328982a7d3ca463937f7d79d9cc62cc24b3\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "a509aecb332feb898234966f046d2c579e069bde44d7e4f11bed83364d526964",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a509aecb332feb898234966f046d2c579e069bde44d7e4f11bed83364d526964\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a509aecb332feb898234966f046d2c579e069bde44d7e4f11bed83364d526964\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "78cc33d5f35bd3ac6e477de3b8ada68d32a0b00ac8a66e1d5b9d84bcee9482ac",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\78cc33d5f35bd3ac6e477de3b8ada68d32a0b00ac8a66e1d5b9d84bcee9482ac\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\78cc33d5f35bd3ac6e477de3b8ada68d32a0b00ac8a66e1d5b9d84bcee9482ac\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "222fb639b820723138237ec051611ddee66f1945a10353949b55a5c27e72820b",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\222fb639b820723138237ec051611ddee66f1945a10353949b55a5c27e72820b\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\222fb639b820723138237ec051611ddee66f1945a10353949b55a5c27e72820b\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "86ecaa1ad3a5a8045a40b3b5193e5cb5dc3ba896f6f6360a6bcab72723c1f036",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\86ecaa1ad3a5a8045a40b3b5193e5cb5dc3ba896f6f6360a6bcab72723c1f036\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\86ecaa1ad3a5a8045a40b3b5193e5cb5dc3ba896f6f6360a6bcab72723c1f036\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "6ff6cbbebee93f8381c7796935a0cb95d09dd58620cc3eba66e56a1d27c2ed0d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6ff6cbbebee93f8381c7796935a0cb95d09dd58620cc3eba66e56a1d27c2ed0d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6ff6cbbebee93f8381c7796935a0cb95d09dd58620cc3eba66e56a1d27c2ed0d\\payload.json",
+      "records": 29,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "de27bbc895838e570c5a49418fa9798f553d2f75fed5685468071a047cb339bb",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\de27bbc895838e570c5a49418fa9798f553d2f75fed5685468071a047cb339bb\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\de27bbc895838e570c5a49418fa9798f553d2f75fed5685468071a047cb339bb\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "950154fe21ad14e58edc41eb7eac30abbe2ed544cf16379b937923427b834a85",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\950154fe21ad14e58edc41eb7eac30abbe2ed544cf16379b937923427b834a85\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\950154fe21ad14e58edc41eb7eac30abbe2ed544cf16379b937923427b834a85\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "62a3f8a022a59ac06af31798890e587c5eb515b37d55220ed0d93777f35507a1",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\62a3f8a022a59ac06af31798890e587c5eb515b37d55220ed0d93777f35507a1\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\62a3f8a022a59ac06af31798890e587c5eb515b37d55220ed0d93777f35507a1\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "090b7479b085b652eba849e9c8a6f4cbaccbdbd258f5d31cfecd6a407f09fa13",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\090b7479b085b652eba849e9c8a6f4cbaccbdbd258f5d31cfecd6a407f09fa13\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\090b7479b085b652eba849e9c8a6f4cbaccbdbd258f5d31cfecd6a407f09fa13\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "698319cfb1a895cd5092234373a8d88d6ccfb844113a4a9892f150b25d801761",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\698319cfb1a895cd5092234373a8d88d6ccfb844113a4a9892f150b25d801761\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\698319cfb1a895cd5092234373a8d88d6ccfb844113a4a9892f150b25d801761\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "b025b862f26254b097588181b97dc204a499f2af5d81e737eee7ad6908c4db75",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b025b862f26254b097588181b97dc204a499f2af5d81e737eee7ad6908c4db75\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b025b862f26254b097588181b97dc204a499f2af5d81e737eee7ad6908c4db75\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "607858c96621f3105273ee71cc0794585f2c3903ec26cacaede022f6e0b9988f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\607858c96621f3105273ee71cc0794585f2c3903ec26cacaede022f6e0b9988f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\607858c96621f3105273ee71cc0794585f2c3903ec26cacaede022f6e0b9988f\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "b8e4e74bf40983af0ba38fe0d7280315114b18875a9c1a8b0e3a9b8684aed2b6",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b8e4e74bf40983af0ba38fe0d7280315114b18875a9c1a8b0e3a9b8684aed2b6\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b8e4e74bf40983af0ba38fe0d7280315114b18875a9c1a8b0e3a9b8684aed2b6\\payload.json",
+      "records": 29,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "cccebba8a615ccb333ca7657ba3f60bb57f77c4388b6a54793b72727df857c73",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cccebba8a615ccb333ca7657ba3f60bb57f77c4388b6a54793b72727df857c73\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cccebba8a615ccb333ca7657ba3f60bb57f77c4388b6a54793b72727df857c73\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "d67e346a0f053a3716731f7a63b7d0fb57451f65ada2e3fe01b0ec0b27c43e80",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d67e346a0f053a3716731f7a63b7d0fb57451f65ada2e3fe01b0ec0b27c43e80\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d67e346a0f053a3716731f7a63b7d0fb57451f65ada2e3fe01b0ec0b27c43e80\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "ecd5fac9350bcbf228619d4c49087d22c0586f24ed3682abe19f180e6c1c3401",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ecd5fac9350bcbf228619d4c49087d22c0586f24ed3682abe19f180e6c1c3401\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ecd5fac9350bcbf228619d4c49087d22c0586f24ed3682abe19f180e6c1c3401\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "1eb28f3a7c528eee1c1f976e56f3c8c1d153976e888e08ea34d6915f551a0c31",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1eb28f3a7c528eee1c1f976e56f3c8c1d153976e888e08ea34d6915f551a0c31\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1eb28f3a7c528eee1c1f976e56f3c8c1d153976e888e08ea34d6915f551a0c31\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "e2c916efd910a3106db3c835df6a0dd78e1b2885ecbb8a392cdf724390ee343a",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e2c916efd910a3106db3c835df6a0dd78e1b2885ecbb8a392cdf724390ee343a\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e2c916efd910a3106db3c835df6a0dd78e1b2885ecbb8a392cdf724390ee343a\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "dd0065c91ebea5a69ccb534f3c3c9950a2a5c90b0a210d516b7b4bbb1ecc9568",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\dd0065c91ebea5a69ccb534f3c3c9950a2a5c90b0a210d516b7b4bbb1ecc9568\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\dd0065c91ebea5a69ccb534f3c3c9950a2a5c90b0a210d516b7b4bbb1ecc9568\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "0924815c09ccda60c20a72b8bcd9b246a669d55388f095055188244f25c414fd",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0924815c09ccda60c20a72b8bcd9b246a669d55388f095055188244f25c414fd\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0924815c09ccda60c20a72b8bcd9b246a669d55388f095055188244f25c414fd\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "8d3948a46f192c5d61516703da31ca152edf2e117fde8f36e6e2f36bd5077755",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\8d3948a46f192c5d61516703da31ca152edf2e117fde8f36e6e2f36bd5077755\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\8d3948a46f192c5d61516703da31ca152edf2e117fde8f36e6e2f36bd5077755\\payload.json",
+      "records": 29,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "d109024c5db9101f27ee36bafce40256f7e645e0c4acac4e559507a0b7588c39",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d109024c5db9101f27ee36bafce40256f7e645e0c4acac4e559507a0b7588c39\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d109024c5db9101f27ee36bafce40256f7e645e0c4acac4e559507a0b7588c39\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "3674c2d0a47ab60c5e7c0f866f69d04d8d4490d4f99360cedf8735394530b6a3",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\3674c2d0a47ab60c5e7c0f866f69d04d8d4490d4f99360cedf8735394530b6a3\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\3674c2d0a47ab60c5e7c0f866f69d04d8d4490d4f99360cedf8735394530b6a3\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "2a464f4d9d3c78e7d7d6c6f9f530835121581598e347425a92fe696f7bb68dcf",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2a464f4d9d3c78e7d7d6c6f9f530835121581598e347425a92fe696f7bb68dcf\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2a464f4d9d3c78e7d7d6c6f9f530835121581598e347425a92fe696f7bb68dcf\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "1b24b1fd8805e8af33ca1f5b60d2a06cab97a601cdcdc5a8f3ac4f7c36808d1e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1b24b1fd8805e8af33ca1f5b60d2a06cab97a601cdcdc5a8f3ac4f7c36808d1e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1b24b1fd8805e8af33ca1f5b60d2a06cab97a601cdcdc5a8f3ac4f7c36808d1e\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "c8749b691d468dfb8ef7d2db54b408f3e8be284206d8e083afa1cdbff633474a",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c8749b691d468dfb8ef7d2db54b408f3e8be284206d8e083afa1cdbff633474a\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c8749b691d468dfb8ef7d2db54b408f3e8be284206d8e083afa1cdbff633474a\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "85163a9fdbf23dc18a5e068abca78fc85d154eb1a0fb86028e750e1e58b18d22",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\85163a9fdbf23dc18a5e068abca78fc85d154eb1a0fb86028e750e1e58b18d22\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\85163a9fdbf23dc18a5e068abca78fc85d154eb1a0fb86028e750e1e58b18d22\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "47b4ddb50fb98e82ec3d1db54f13bf11e46f6e1c8793bd66c17bc8331c1a8feb",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\47b4ddb50fb98e82ec3d1db54f13bf11e46f6e1c8793bd66c17bc8331c1a8feb\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\47b4ddb50fb98e82ec3d1db54f13bf11e46f6e1c8793bd66c17bc8331c1a8feb\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "fefd825c31a12d8c407d2f918ea24362faaca6b0fbe9789a4360de014035e3df",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fefd825c31a12d8c407d2f918ea24362faaca6b0fbe9789a4360de014035e3df\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fefd825c31a12d8c407d2f918ea24362faaca6b0fbe9789a4360de014035e3df\\payload.json",
+      "records": 29,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "7255470a49ece813c6ecdb30b93dc7e36738a00e2124c982a21fcaa57663d9c8",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7255470a49ece813c6ecdb30b93dc7e36738a00e2124c982a21fcaa57663d9c8\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7255470a49ece813c6ecdb30b93dc7e36738a00e2124c982a21fcaa57663d9c8\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "1d71c226b10d76cf1f97c5c1c5340988ba9efb73014a15e4dfcd86f0f6407ad8",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1d71c226b10d76cf1f97c5c1c5340988ba9efb73014a15e4dfcd86f0f6407ad8\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1d71c226b10d76cf1f97c5c1c5340988ba9efb73014a15e4dfcd86f0f6407ad8\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "9269a1d2dc280204e2e6a85bf8eb1a866edab84c7b7efc2844abea33e38faa9d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9269a1d2dc280204e2e6a85bf8eb1a866edab84c7b7efc2844abea33e38faa9d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9269a1d2dc280204e2e6a85bf8eb1a866edab84c7b7efc2844abea33e38faa9d\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "f75c604bd015f28b045d74254504d69e07a42bb9d4030f4133fa6a0118f263b9",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f75c604bd015f28b045d74254504d69e07a42bb9d4030f4133fa6a0118f263b9\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f75c604bd015f28b045d74254504d69e07a42bb9d4030f4133fa6a0118f263b9\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "07eea41102ff06eec391cf37613524fb370ff820290428c1332fd30d4f29ae4f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\07eea41102ff06eec391cf37613524fb370ff820290428c1332fd30d4f29ae4f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\07eea41102ff06eec391cf37613524fb370ff820290428c1332fd30d4f29ae4f\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "12cef1ce03966e30ef05a80ae0b25109341308849771ad74624bbfd76ee07d3b",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\12cef1ce03966e30ef05a80ae0b25109341308849771ad74624bbfd76ee07d3b\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\12cef1ce03966e30ef05a80ae0b25109341308849771ad74624bbfd76ee07d3b\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "1837038c9766f50baff0d2972de23ef4f9fcc64cd60e18c5d778d783597e7b79",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1837038c9766f50baff0d2972de23ef4f9fcc64cd60e18c5d778d783597e7b79\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1837038c9766f50baff0d2972de23ef4f9fcc64cd60e18c5d778d783597e7b79\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "2ea44ebb0f05e36c6650077ba77e23baeabf74c7328ecc6c01c6a8edf55f601b",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2ea44ebb0f05e36c6650077ba77e23baeabf74c7328ecc6c01c6a8edf55f601b\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2ea44ebb0f05e36c6650077ba77e23baeabf74c7328ecc6c01c6a8edf55f601b\\payload.json",
+      "records": 29,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "e5dddbfc723de6fec1485cdbf946f586f7d447166b00e7fada9bd908400609e0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e5dddbfc723de6fec1485cdbf946f586f7d447166b00e7fada9bd908400609e0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e5dddbfc723de6fec1485cdbf946f586f7d447166b00e7fada9bd908400609e0\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "38c85f6362430ac0ade2ddb427fe916e62dce663c8bfa1f6b1b33d6bb11490ae",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\38c85f6362430ac0ade2ddb427fe916e62dce663c8bfa1f6b1b33d6bb11490ae\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\38c85f6362430ac0ade2ddb427fe916e62dce663c8bfa1f6b1b33d6bb11490ae\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "d9e1cc8dfcb660f6a8f7b88038e6888b47bfdeab42aa83c0680efe4c93065b8b",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d9e1cc8dfcb660f6a8f7b88038e6888b47bfdeab42aa83c0680efe4c93065b8b\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d9e1cc8dfcb660f6a8f7b88038e6888b47bfdeab42aa83c0680efe4c93065b8b\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "4ce8319c1a75e41b6fa1d3bdd574f53aa0abe9c41a77fba309532920a5851632",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4ce8319c1a75e41b6fa1d3bdd574f53aa0abe9c41a77fba309532920a5851632\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4ce8319c1a75e41b6fa1d3bdd574f53aa0abe9c41a77fba309532920a5851632\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "a88fc349177309859065be5b8a8b6afa92f398a0c5a636d45b33bb2985909873",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a88fc349177309859065be5b8a8b6afa92f398a0c5a636d45b33bb2985909873\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a88fc349177309859065be5b8a8b6afa92f398a0c5a636d45b33bb2985909873\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "e93b10126253478a77b4bb7c3acafaf930be141d6be3b162f11532e8f9f71eeb",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e93b10126253478a77b4bb7c3acafaf930be141d6be3b162f11532e8f9f71eeb\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e93b10126253478a77b4bb7c3acafaf930be141d6be3b162f11532e8f9f71eeb\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "a4281dbadd313d75aa9048f4844170d4e2057d647b74ae0b49f8646f506acbaa",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a4281dbadd313d75aa9048f4844170d4e2057d647b74ae0b49f8646f506acbaa\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a4281dbadd313d75aa9048f4844170d4e2057d647b74ae0b49f8646f506acbaa\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "d04e6cf5521a1f2fd6f9565f348b988016ea286bb44146fee0833395f07a81c3",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d04e6cf5521a1f2fd6f9565f348b988016ea286bb44146fee0833395f07a81c3\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d04e6cf5521a1f2fd6f9565f348b988016ea286bb44146fee0833395f07a81c3\\payload.json",
+      "records": 29,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "5ba4e7540952b6e069aed1b4717fe5f9da821c4d81be12850e6ed1fe2eb301eb",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5ba4e7540952b6e069aed1b4717fe5f9da821c4d81be12850e6ed1fe2eb301eb\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5ba4e7540952b6e069aed1b4717fe5f9da821c4d81be12850e6ed1fe2eb301eb\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "ec4af3271e3f1cea37e6166c041f98f84091b1158b9d37d173613c430df0244d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ec4af3271e3f1cea37e6166c041f98f84091b1158b9d37d173613c430df0244d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ec4af3271e3f1cea37e6166c041f98f84091b1158b9d37d173613c430df0244d\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "089c2455f16bdc9423aa734c9ef98fa91d3535eb3aa1a95138303a98eb438cb8",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\089c2455f16bdc9423aa734c9ef98fa91d3535eb3aa1a95138303a98eb438cb8\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\089c2455f16bdc9423aa734c9ef98fa91d3535eb3aa1a95138303a98eb438cb8\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "a9808b6482f16906581846c05f994b351b3b4b65e03d8a499cb8a3b2ec8dbc90",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a9808b6482f16906581846c05f994b351b3b4b65e03d8a499cb8a3b2ec8dbc90\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a9808b6482f16906581846c05f994b351b3b4b65e03d8a499cb8a3b2ec8dbc90\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "cd62cf3f83d31c5222bae3d75134e84d23aebc6ee84ddca8214ee2fe1af572e1",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cd62cf3f83d31c5222bae3d75134e84d23aebc6ee84ddca8214ee2fe1af572e1\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cd62cf3f83d31c5222bae3d75134e84d23aebc6ee84ddca8214ee2fe1af572e1\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "d79cdff376ecf372d1842007d60feb8a2ad07891bea514e2dd5de20f6ac62542",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d79cdff376ecf372d1842007d60feb8a2ad07891bea514e2dd5de20f6ac62542\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d79cdff376ecf372d1842007d60feb8a2ad07891bea514e2dd5de20f6ac62542\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "9b6ddb61e147e0946073dbeaa0e05bb33c27f2b266140b32aee9768b519b4d52",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9b6ddb61e147e0946073dbeaa0e05bb33c27f2b266140b32aee9768b519b4d52\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9b6ddb61e147e0946073dbeaa0e05bb33c27f2b266140b32aee9768b519b4d52\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "552d2e8435c0d2b7b1e139464445ac109e851039cab3649007500cfe1b76f6eb",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\552d2e8435c0d2b7b1e139464445ac109e851039cab3649007500cfe1b76f6eb\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\552d2e8435c0d2b7b1e139464445ac109e851039cab3649007500cfe1b76f6eb\\payload.json",
+      "records": 29,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "26f1534aa0553e7063e4dd0c07106cdb87491398bf01d466485794a5d8de43ed",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\26f1534aa0553e7063e4dd0c07106cdb87491398bf01d466485794a5d8de43ed\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\26f1534aa0553e7063e4dd0c07106cdb87491398bf01d466485794a5d8de43ed\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "fba8195295f38bcd13cad1f0c0c84d2bf34804567310244619fb2b027faabe1c",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fba8195295f38bcd13cad1f0c0c84d2bf34804567310244619fb2b027faabe1c\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fba8195295f38bcd13cad1f0c0c84d2bf34804567310244619fb2b027faabe1c\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "900960f25b4f3432e742d402389e40f64d4051561d95ebed2ce0566f0df5e354",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\900960f25b4f3432e742d402389e40f64d4051561d95ebed2ce0566f0df5e354\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\900960f25b4f3432e742d402389e40f64d4051561d95ebed2ce0566f0df5e354\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "0e2aae9c9ba514e687ec00c6bbf946b705b75c190c205bf0a94911728ed1f5fe",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0e2aae9c9ba514e687ec00c6bbf946b705b75c190c205bf0a94911728ed1f5fe\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0e2aae9c9ba514e687ec00c6bbf946b705b75c190c205bf0a94911728ed1f5fe\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "4d8c432c69b69bd5ff7dd8e9fdde77cfa395b9efa5259e89feba9749ef14a9cb",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4d8c432c69b69bd5ff7dd8e9fdde77cfa395b9efa5259e89feba9749ef14a9cb\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4d8c432c69b69bd5ff7dd8e9fdde77cfa395b9efa5259e89feba9749ef14a9cb\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "d4fda5e68508e7ed51e1e22c92098ea03418490b32887a243c68e5ff1395c7d0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d4fda5e68508e7ed51e1e22c92098ea03418490b32887a243c68e5ff1395c7d0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d4fda5e68508e7ed51e1e22c92098ea03418490b32887a243c68e5ff1395c7d0\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "805121a9705404cf9b8a5eabbba48380e16c02d39b0979654a81d1e0fe6c63cb",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\805121a9705404cf9b8a5eabbba48380e16c02d39b0979654a81d1e0fe6c63cb\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\805121a9705404cf9b8a5eabbba48380e16c02d39b0979654a81d1e0fe6c63cb\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "9a1c2c8b9cec20c0ccbff19880fe78983ec9bd9feee28168a910ad23922542a1",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9a1c2c8b9cec20c0ccbff19880fe78983ec9bd9feee28168a910ad23922542a1\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9a1c2c8b9cec20c0ccbff19880fe78983ec9bd9feee28168a910ad23922542a1\\payload.json",
+      "records": 29,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "5ed7a096d8184eb671dae6e579ce8386f84431004217dd2a6aaa3feeed88f026",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5ed7a096d8184eb671dae6e579ce8386f84431004217dd2a6aaa3feeed88f026\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5ed7a096d8184eb671dae6e579ce8386f84431004217dd2a6aaa3feeed88f026\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "f4894975e1044910fceb2c4357392bb27d68b13d8d4caeade4aad87713e03701",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f4894975e1044910fceb2c4357392bb27d68b13d8d4caeade4aad87713e03701\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f4894975e1044910fceb2c4357392bb27d68b13d8d4caeade4aad87713e03701\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "ef858f7fe53995bb6e50e87eeef008302567c2fc08968910c1d3acca65cc9385",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ef858f7fe53995bb6e50e87eeef008302567c2fc08968910c1d3acca65cc9385\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ef858f7fe53995bb6e50e87eeef008302567c2fc08968910c1d3acca65cc9385\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "dddafd994b0a042617acf9b66da12825832f2ae8b36c81fb837f9d8001d38448",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\dddafd994b0a042617acf9b66da12825832f2ae8b36c81fb837f9d8001d38448\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\dddafd994b0a042617acf9b66da12825832f2ae8b36c81fb837f9d8001d38448\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "e77c348916db8d3ca616df147f6fa990475645884035ba588c40f51bb7c254a5",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e77c348916db8d3ca616df147f6fa990475645884035ba588c40f51bb7c254a5\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e77c348916db8d3ca616df147f6fa990475645884035ba588c40f51bb7c254a5\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "f332845dae191028d3ee6578eb6a790ca8f896bb6790bf3972f42945c680d878",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f332845dae191028d3ee6578eb6a790ca8f896bb6790bf3972f42945c680d878\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f332845dae191028d3ee6578eb6a790ca8f896bb6790bf3972f42945c680d878\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "4e1491f0de233426c1ea88e8f9cc766ff09d49de2d9fd445f68ca9778c8c4bcd",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4e1491f0de233426c1ea88e8f9cc766ff09d49de2d9fd445f68ca9778c8c4bcd\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4e1491f0de233426c1ea88e8f9cc766ff09d49de2d9fd445f68ca9778c8c4bcd\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "edbdffe4563cf9e01d17f5112093b6339dad9dde45d9d54e874696eb29825a43",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\edbdffe4563cf9e01d17f5112093b6339dad9dde45d9d54e874696eb29825a43\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\edbdffe4563cf9e01d17f5112093b6339dad9dde45d9d54e874696eb29825a43\\payload.json",
+      "records": 29,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "cc5c433d39e858a66efb5aae8cfe39fbbd592a60d65bc63ac9773fcead53703f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cc5c433d39e858a66efb5aae8cfe39fbbd592a60d65bc63ac9773fcead53703f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\cc5c433d39e858a66efb5aae8cfe39fbbd592a60d65bc63ac9773fcead53703f\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "3e71c47f12abe29d864aafe22740002cfdd2ae9aec6c0eb012b6783aa8451f1e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\3e71c47f12abe29d864aafe22740002cfdd2ae9aec6c0eb012b6783aa8451f1e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\3e71c47f12abe29d864aafe22740002cfdd2ae9aec6c0eb012b6783aa8451f1e\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "32bd2f1cdbd3c138d6df5f16322a82ad0a648b0eea324f7227f82c21a173c832",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\32bd2f1cdbd3c138d6df5f16322a82ad0a648b0eea324f7227f82c21a173c832\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\32bd2f1cdbd3c138d6df5f16322a82ad0a648b0eea324f7227f82c21a173c832\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "776ff4f179596adc7e532d4317b199c0b9bab5bd672a45ef18f5ce2cd30c1397",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\776ff4f179596adc7e532d4317b199c0b9bab5bd672a45ef18f5ce2cd30c1397\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\776ff4f179596adc7e532d4317b199c0b9bab5bd672a45ef18f5ce2cd30c1397\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "97a3123c1c5b20723589519b6d08a1189b729e6db3ea5c9eebfd28cd7261ebea",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\97a3123c1c5b20723589519b6d08a1189b729e6db3ea5c9eebfd28cd7261ebea\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\97a3123c1c5b20723589519b6d08a1189b729e6db3ea5c9eebfd28cd7261ebea\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "a08cd6709e4c69465b0eec3586a61ff528d35c1acb7aa84fb407ff7136b78e26",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a08cd6709e4c69465b0eec3586a61ff528d35c1acb7aa84fb407ff7136b78e26\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a08cd6709e4c69465b0eec3586a61ff528d35c1acb7aa84fb407ff7136b78e26\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "2b1a5d5742c0ef07de59151ec880a55a0dc721725ee6bcc3453241ab8a380794",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2b1a5d5742c0ef07de59151ec880a55a0dc721725ee6bcc3453241ab8a380794\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2b1a5d5742c0ef07de59151ec880a55a0dc721725ee6bcc3453241ab8a380794\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "60b355ade1eb1395f810d5f7e20692fa4954ff618dd2d87985d6997cacbb44c2",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\60b355ade1eb1395f810d5f7e20692fa4954ff618dd2d87985d6997cacbb44c2\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\60b355ade1eb1395f810d5f7e20692fa4954ff618dd2d87985d6997cacbb44c2\\payload.json",
+      "records": 29,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "2465bb00cdc1d40812f0b0ef21053035a312f2494a292365d669b68e3f16d0f0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2465bb00cdc1d40812f0b0ef21053035a312f2494a292365d669b68e3f16d0f0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2465bb00cdc1d40812f0b0ef21053035a312f2494a292365d669b68e3f16d0f0\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "5104c06a410a3410e82423ba4857ebefba4ae01620c88b38f310e478baedb07e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5104c06a410a3410e82423ba4857ebefba4ae01620c88b38f310e478baedb07e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5104c06a410a3410e82423ba4857ebefba4ae01620c88b38f310e478baedb07e\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "3a4a56584f23c5ba680a4486350d7c76dc881960af1cd8d75310831c9ed9081a",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\3a4a56584f23c5ba680a4486350d7c76dc881960af1cd8d75310831c9ed9081a\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\3a4a56584f23c5ba680a4486350d7c76dc881960af1cd8d75310831c9ed9081a\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "e906e9f45a47746246ef0b0d8ea502a646694a5b8146d792a0567609c7693fa0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e906e9f45a47746246ef0b0d8ea502a646694a5b8146d792a0567609c7693fa0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e906e9f45a47746246ef0b0d8ea502a646694a5b8146d792a0567609c7693fa0\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "a130116803a8e4e0fa712ea07250f694b9455a24de36fe2a5d52f296fd8f23f4",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a130116803a8e4e0fa712ea07250f694b9455a24de36fe2a5d52f296fd8f23f4\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a130116803a8e4e0fa712ea07250f694b9455a24de36fe2a5d52f296fd8f23f4\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "98df62fb80c025dd3360ae5788b07fddf14a475f989e2d32dc68f61b02e83576",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\98df62fb80c025dd3360ae5788b07fddf14a475f989e2d32dc68f61b02e83576\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\98df62fb80c025dd3360ae5788b07fddf14a475f989e2d32dc68f61b02e83576\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "1ea9523d7f51481bd1070b06bcc9f718c779d770d8ca2ad4e256fc4de69912b3",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1ea9523d7f51481bd1070b06bcc9f718c779d770d8ca2ad4e256fc4de69912b3\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1ea9523d7f51481bd1070b06bcc9f718c779d770d8ca2ad4e256fc4de69912b3\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "ceb9c977ef7306efb9b8f1ae0cfcebf6899842e61172e395ee2f75c283f98fd9",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ceb9c977ef7306efb9b8f1ae0cfcebf6899842e61172e395ee2f75c283f98fd9\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ceb9c977ef7306efb9b8f1ae0cfcebf6899842e61172e395ee2f75c283f98fd9\\payload.json",
+      "records": 29,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "9d8c5f99359eaaa59a947f36c65a63116577b27c7ae609d7141493b9263df62e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9d8c5f99359eaaa59a947f36c65a63116577b27c7ae609d7141493b9263df62e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9d8c5f99359eaaa59a947f36c65a63116577b27c7ae609d7141493b9263df62e\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "aab39c02b6da60b1374e11629cdaaccceb89ff8af202550d4b99e47bb433b1d2",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\aab39c02b6da60b1374e11629cdaaccceb89ff8af202550d4b99e47bb433b1d2\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\aab39c02b6da60b1374e11629cdaaccceb89ff8af202550d4b99e47bb433b1d2\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "a5ec3c592d71a53727453aa9c79d64da25979cfe2f89689fd40ae04981392ac4",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a5ec3c592d71a53727453aa9c79d64da25979cfe2f89689fd40ae04981392ac4\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a5ec3c592d71a53727453aa9c79d64da25979cfe2f89689fd40ae04981392ac4\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "5feb2a4b40b1b52208339622d4f461c123f8e6713f6eab2496bfa37eea2b8bf6",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5feb2a4b40b1b52208339622d4f461c123f8e6713f6eab2496bfa37eea2b8bf6\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5feb2a4b40b1b52208339622d4f461c123f8e6713f6eab2496bfa37eea2b8bf6\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "4c6c4e858b499821a6b1611abcb20d1b6cc2efdb401e1ef2070b0fb706c4af02",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4c6c4e858b499821a6b1611abcb20d1b6cc2efdb401e1ef2070b0fb706c4af02\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4c6c4e858b499821a6b1611abcb20d1b6cc2efdb401e1ef2070b0fb706c4af02\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "8a54f93ca6edea650e22846695f7cbe752fbe353aec0137c67952d373c0cf317",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\8a54f93ca6edea650e22846695f7cbe752fbe353aec0137c67952d373c0cf317\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\8a54f93ca6edea650e22846695f7cbe752fbe353aec0137c67952d373c0cf317\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "b5aa115f4450dae72929b2d53c59d647b739a5917038aa879957317b8884cb02",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b5aa115f4450dae72929b2d53c59d647b739a5917038aa879957317b8884cb02\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b5aa115f4450dae72929b2d53c59d647b739a5917038aa879957317b8884cb02\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "0c5bfe6b6e296e4f51b77d4a374dc89a65d29b800785ff94e755135697b51baa",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0c5bfe6b6e296e4f51b77d4a374dc89a65d29b800785ff94e755135697b51baa\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0c5bfe6b6e296e4f51b77d4a374dc89a65d29b800785ff94e755135697b51baa\\payload.json",
+      "records": 29,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "f0b4ee435ee1b3d50d9afaecdcbffbb225c46570b5ce873f51a7d0ea1dfa488f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f0b4ee435ee1b3d50d9afaecdcbffbb225c46570b5ce873f51a7d0ea1dfa488f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f0b4ee435ee1b3d50d9afaecdcbffbb225c46570b5ce873f51a7d0ea1dfa488f\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "2e08743095902719435416fa581f84a78b211d4c52b9baf5812f0211428eae0e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2e08743095902719435416fa581f84a78b211d4c52b9baf5812f0211428eae0e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2e08743095902719435416fa581f84a78b211d4c52b9baf5812f0211428eae0e\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "ee26723d9f880c1a935857e4ab9043e155811c2d7e3a343e21a8d9c5af04f513",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ee26723d9f880c1a935857e4ab9043e155811c2d7e3a343e21a8d9c5af04f513\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ee26723d9f880c1a935857e4ab9043e155811c2d7e3a343e21a8d9c5af04f513\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "899b99ccde091920b0accf74871448600e2c226c0f963b43cb57069ce83f08cf",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\899b99ccde091920b0accf74871448600e2c226c0f963b43cb57069ce83f08cf\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\899b99ccde091920b0accf74871448600e2c226c0f963b43cb57069ce83f08cf\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "5a9a00228a5fd0d42d8c648d454cb3db541d2b01ac1ce92e3f3ac5aa65aabf01",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5a9a00228a5fd0d42d8c648d454cb3db541d2b01ac1ce92e3f3ac5aa65aabf01\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5a9a00228a5fd0d42d8c648d454cb3db541d2b01ac1ce92e3f3ac5aa65aabf01\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "767de5bd99db10491f6b5fdec7c1388153ab8f2d818de0986a259d84b510b7cd",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\767de5bd99db10491f6b5fdec7c1388153ab8f2d818de0986a259d84b510b7cd\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\767de5bd99db10491f6b5fdec7c1388153ab8f2d818de0986a259d84b510b7cd\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "ab9f672ab2ca1c863f12fe920c4c1af676f31af17c6e63a7470846978dd16f46",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ab9f672ab2ca1c863f12fe920c4c1af676f31af17c6e63a7470846978dd16f46\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ab9f672ab2ca1c863f12fe920c4c1af676f31af17c6e63a7470846978dd16f46\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "5b415e08d181edff788579c3321d56a92b74598d684d74065f99da3491c3546e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5b415e08d181edff788579c3321d56a92b74598d684d74065f99da3491c3546e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5b415e08d181edff788579c3321d56a92b74598d684d74065f99da3491c3546e\\payload.json",
+      "records": 29,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "439e98d8b03fd4062da85440b6498477aafed8ada08eb62be3312ca6cab36313",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\439e98d8b03fd4062da85440b6498477aafed8ada08eb62be3312ca6cab36313\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\439e98d8b03fd4062da85440b6498477aafed8ada08eb62be3312ca6cab36313\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "f4399543dcef750aa7e8ba5722ea49831d31d9d821d05009a9a5d7162eb99b78",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f4399543dcef750aa7e8ba5722ea49831d31d9d821d05009a9a5d7162eb99b78\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f4399543dcef750aa7e8ba5722ea49831d31d9d821d05009a9a5d7162eb99b78\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "89fde5aee317d9b8dc50c1c12a8532fd9b01be91a6e3cc26b4eb0fa61aa2e9c9",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\89fde5aee317d9b8dc50c1c12a8532fd9b01be91a6e3cc26b4eb0fa61aa2e9c9\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\89fde5aee317d9b8dc50c1c12a8532fd9b01be91a6e3cc26b4eb0fa61aa2e9c9\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "b48d4ace1d15767f7418c7e75cc7270efd9e81d9929f7ef1f64928e4bf9afbff",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b48d4ace1d15767f7418c7e75cc7270efd9e81d9929f7ef1f64928e4bf9afbff\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b48d4ace1d15767f7418c7e75cc7270efd9e81d9929f7ef1f64928e4bf9afbff\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "d5b17cce3466d4005e66fb7f5c64f4e7e8af5b21c23b6d6cdb097a989285aefe",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d5b17cce3466d4005e66fb7f5c64f4e7e8af5b21c23b6d6cdb097a989285aefe\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d5b17cce3466d4005e66fb7f5c64f4e7e8af5b21c23b6d6cdb097a989285aefe\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "2aae88bc5ce31d542d448e83ad65f512ba2cd1aea4e41b5caae35a667db45e1e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2aae88bc5ce31d542d448e83ad65f512ba2cd1aea4e41b5caae35a667db45e1e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2aae88bc5ce31d542d448e83ad65f512ba2cd1aea4e41b5caae35a667db45e1e\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "870f403fcc006879ccf0fd0beb135ba83eda17db5ac01d2a4afa07754f3c4d2a",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\870f403fcc006879ccf0fd0beb135ba83eda17db5ac01d2a4afa07754f3c4d2a\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\870f403fcc006879ccf0fd0beb135ba83eda17db5ac01d2a4afa07754f3c4d2a\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "6d2c2c9b2675f0475f8814beab7d39d480d1d12b6fa75faa6632cb0a1ab508f0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6d2c2c9b2675f0475f8814beab7d39d480d1d12b6fa75faa6632cb0a1ab508f0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6d2c2c9b2675f0475f8814beab7d39d480d1d12b6fa75faa6632cb0a1ab508f0\\payload.json",
+      "records": 29,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "408ec232cf6437e4b76c3fe99de304b3805c771ba03f50ec4ebbeb9aaabf9c75",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\408ec232cf6437e4b76c3fe99de304b3805c771ba03f50ec4ebbeb9aaabf9c75\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\408ec232cf6437e4b76c3fe99de304b3805c771ba03f50ec4ebbeb9aaabf9c75\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "7937e8481677d058ae695a43334b21a92746c27dc2382a1c1fa91709fd0b000e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7937e8481677d058ae695a43334b21a92746c27dc2382a1c1fa91709fd0b000e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7937e8481677d058ae695a43334b21a92746c27dc2382a1c1fa91709fd0b000e\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "594e956d34f8d3b404403d3e63520e510198a6d52c6d6ba70fc26dfbdeb2f4ac",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\594e956d34f8d3b404403d3e63520e510198a6d52c6d6ba70fc26dfbdeb2f4ac\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\594e956d34f8d3b404403d3e63520e510198a6d52c6d6ba70fc26dfbdeb2f4ac\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "abe5c944ad8beaa09013c6b27eaaa124699563bd660f930816a73b8aebea9b9f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\abe5c944ad8beaa09013c6b27eaaa124699563bd660f930816a73b8aebea9b9f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\abe5c944ad8beaa09013c6b27eaaa124699563bd660f930816a73b8aebea9b9f\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "f5c61e51e3d4cc195a2b5c0d86c04b7176c6183f5d96c2d91f9cb9d9b2ec31be",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f5c61e51e3d4cc195a2b5c0d86c04b7176c6183f5d96c2d91f9cb9d9b2ec31be\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f5c61e51e3d4cc195a2b5c0d86c04b7176c6183f5d96c2d91f9cb9d9b2ec31be\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "b5352987a2fb16ae8bdc9f2b86fcc369c39cc06383fed7cbd7f94e182a3a344c",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b5352987a2fb16ae8bdc9f2b86fcc369c39cc06383fed7cbd7f94e182a3a344c\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b5352987a2fb16ae8bdc9f2b86fcc369c39cc06383fed7cbd7f94e182a3a344c\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "194bfdf9de5d0756dd214ea8275e325a5740ae11becde027f4bff28d014cbe3d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\194bfdf9de5d0756dd214ea8275e325a5740ae11becde027f4bff28d014cbe3d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\194bfdf9de5d0756dd214ea8275e325a5740ae11becde027f4bff28d014cbe3d\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "ec890c66dd81ad9f669f02dce8eaf47848d898379294c638012283896539d1cc",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ec890c66dd81ad9f669f02dce8eaf47848d898379294c638012283896539d1cc\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ec890c66dd81ad9f669f02dce8eaf47848d898379294c638012283896539d1cc\\payload.json",
+      "records": 29,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "4e69c054952ae1cccd078b56f7cd4b0b4fcc6cc7d1916b8013cede33ebb9e527",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4e69c054952ae1cccd078b56f7cd4b0b4fcc6cc7d1916b8013cede33ebb9e527\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4e69c054952ae1cccd078b56f7cd4b0b4fcc6cc7d1916b8013cede33ebb9e527\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "0d3f3495704b756a1946ae5b8f0e445204f27064256e269f87e9f26a3301ceae",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0d3f3495704b756a1946ae5b8f0e445204f27064256e269f87e9f26a3301ceae\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0d3f3495704b756a1946ae5b8f0e445204f27064256e269f87e9f26a3301ceae\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "a458f02242e7356bb83afbda7b874b2955bd627e03850cc5ff2a8c32ba3d6196",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a458f02242e7356bb83afbda7b874b2955bd627e03850cc5ff2a8c32ba3d6196\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a458f02242e7356bb83afbda7b874b2955bd627e03850cc5ff2a8c32ba3d6196\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "bdcbfa24173fc1f543f8e18e01996f0d25c6990127c42c6b74d3d30137424513",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\bdcbfa24173fc1f543f8e18e01996f0d25c6990127c42c6b74d3d30137424513\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\bdcbfa24173fc1f543f8e18e01996f0d25c6990127c42c6b74d3d30137424513\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "69939cd3e1b58d845ed975f591e91d910d704710480b357a40838334c0cb8ad7",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\69939cd3e1b58d845ed975f591e91d910d704710480b357a40838334c0cb8ad7\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\69939cd3e1b58d845ed975f591e91d910d704710480b357a40838334c0cb8ad7\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "511a7943471bd86ef5500575c71edc9d45b8992fe6d34d3311db4f6883920ff7",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\511a7943471bd86ef5500575c71edc9d45b8992fe6d34d3311db4f6883920ff7\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\511a7943471bd86ef5500575c71edc9d45b8992fe6d34d3311db4f6883920ff7\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "02f6dbe1ae1a970c6f030b6c5d321a776c62c09489251376e3892f835575ce47",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\02f6dbe1ae1a970c6f030b6c5d321a776c62c09489251376e3892f835575ce47\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\02f6dbe1ae1a970c6f030b6c5d321a776c62c09489251376e3892f835575ce47\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "078af6c99f561e6e0d2decd1013d402c471cd3763c737e617668cd09a02b7309",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\078af6c99f561e6e0d2decd1013d402c471cd3763c737e617668cd09a02b7309\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\078af6c99f561e6e0d2decd1013d402c471cd3763c737e617668cd09a02b7309\\payload.json",
+      "records": 29,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "b9d8467560b83d0c02a533eca47807822c9d762446deea7c42ce39cc52dd0d71",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b9d8467560b83d0c02a533eca47807822c9d762446deea7c42ce39cc52dd0d71\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b9d8467560b83d0c02a533eca47807822c9d762446deea7c42ce39cc52dd0d71\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "36e5c32bcaa85377aa1cfd9101ff89cb7e181c94ffb3c6f3d8f076bb9d66cefd",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\36e5c32bcaa85377aa1cfd9101ff89cb7e181c94ffb3c6f3d8f076bb9d66cefd\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\36e5c32bcaa85377aa1cfd9101ff89cb7e181c94ffb3c6f3d8f076bb9d66cefd\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "d2438316abe69d16e02926b753b48ab585de876a131e54082abd664e2ca0919a",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d2438316abe69d16e02926b753b48ab585de876a131e54082abd664e2ca0919a\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d2438316abe69d16e02926b753b48ab585de876a131e54082abd664e2ca0919a\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "ca7c9200add7eb9229744e7fe92a7b8203ab34944a4ea927946093689700fca1",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ca7c9200add7eb9229744e7fe92a7b8203ab34944a4ea927946093689700fca1\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ca7c9200add7eb9229744e7fe92a7b8203ab34944a4ea927946093689700fca1\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "19098fde9bd466f0d5266eb81eafb71e1042f840704a37f82ad29b0f0e8e4038",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\19098fde9bd466f0d5266eb81eafb71e1042f840704a37f82ad29b0f0e8e4038\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\19098fde9bd466f0d5266eb81eafb71e1042f840704a37f82ad29b0f0e8e4038\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "5831c0157161475c49c36829a5ec75049c952103d7c5eef507d48c2d4e579c9a",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5831c0157161475c49c36829a5ec75049c952103d7c5eef507d48c2d4e579c9a\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5831c0157161475c49c36829a5ec75049c952103d7c5eef507d48c2d4e579c9a\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "99ee2844c86d2bd91da8d746ad7100db0efb6604fc0893cd4baeb1f0efea0e73",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\99ee2844c86d2bd91da8d746ad7100db0efb6604fc0893cd4baeb1f0efea0e73\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\99ee2844c86d2bd91da8d746ad7100db0efb6604fc0893cd4baeb1f0efea0e73\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "e3945278f02e037853315061691c3501f3cff96b984bd04bf8a347d7e6d30f5a",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e3945278f02e037853315061691c3501f3cff96b984bd04bf8a347d7e6d30f5a\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e3945278f02e037853315061691c3501f3cff96b984bd04bf8a347d7e6d30f5a\\payload.json",
+      "records": 29,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "8f4dc543ee0dcdcfe797bb482caeb55d3e73ef115e646d2845fa9841eb28acb1",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\8f4dc543ee0dcdcfe797bb482caeb55d3e73ef115e646d2845fa9841eb28acb1\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\8f4dc543ee0dcdcfe797bb482caeb55d3e73ef115e646d2845fa9841eb28acb1\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "46141ea302e4be2d8566dae23797c233a9981cac087f35e85f17b3992780f5fd",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\46141ea302e4be2d8566dae23797c233a9981cac087f35e85f17b3992780f5fd\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\46141ea302e4be2d8566dae23797c233a9981cac087f35e85f17b3992780f5fd\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "c79cc1fdc4bc9c5fdc10ef2ebf26d9288514749636d007dc544dff67bde96261",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c79cc1fdc4bc9c5fdc10ef2ebf26d9288514749636d007dc544dff67bde96261\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c79cc1fdc4bc9c5fdc10ef2ebf26d9288514749636d007dc544dff67bde96261\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "35440938599467ff736410c0e13b3a9cb51dc885461f4ee02b92dff0ab0bc745",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\35440938599467ff736410c0e13b3a9cb51dc885461f4ee02b92dff0ab0bc745\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\35440938599467ff736410c0e13b3a9cb51dc885461f4ee02b92dff0ab0bc745\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "5173995da76a3d317b561d897add26768e84e704ea6d3c3ac0bdd1a013412535",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5173995da76a3d317b561d897add26768e84e704ea6d3c3ac0bdd1a013412535\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5173995da76a3d317b561d897add26768e84e704ea6d3c3ac0bdd1a013412535\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "6ae82dcc0441107c1bb1e870999d78fe8a8336b31b93b104a72e26f2940e941a",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6ae82dcc0441107c1bb1e870999d78fe8a8336b31b93b104a72e26f2940e941a\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6ae82dcc0441107c1bb1e870999d78fe8a8336b31b93b104a72e26f2940e941a\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "ab4abe6986d3eaa2faf9f3ff7842e1167968c37a65f2d3d28f6ceb2b9cca3f80",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ab4abe6986d3eaa2faf9f3ff7842e1167968c37a65f2d3d28f6ceb2b9cca3f80\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ab4abe6986d3eaa2faf9f3ff7842e1167968c37a65f2d3d28f6ceb2b9cca3f80\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "86c872cc3bf5b8ce5b23567ce031d375c9f74c83af2b28a8089c563f6d846078",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\86c872cc3bf5b8ce5b23567ce031d375c9f74c83af2b28a8089c563f6d846078\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\86c872cc3bf5b8ce5b23567ce031d375c9f74c83af2b28a8089c563f6d846078\\payload.json",
+      "records": 29,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "6362e495adb6b54294453b41cb9bc8f037e69330eb7469df0940a78e2d3cbf47",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6362e495adb6b54294453b41cb9bc8f037e69330eb7469df0940a78e2d3cbf47\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\6362e495adb6b54294453b41cb9bc8f037e69330eb7469df0940a78e2d3cbf47\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "4fc11adb5c216c2c56fabe1a04d46d5efc89aab05f9d71e1a3bd982743e94738",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4fc11adb5c216c2c56fabe1a04d46d5efc89aab05f9d71e1a3bd982743e94738\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4fc11adb5c216c2c56fabe1a04d46d5efc89aab05f9d71e1a3bd982743e94738\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "2aa96cdd495010f3d8d2374ac7aa58f986c4816e32e8dd299033e36b11372c94",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2aa96cdd495010f3d8d2374ac7aa58f986c4816e32e8dd299033e36b11372c94\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2aa96cdd495010f3d8d2374ac7aa58f986c4816e32e8dd299033e36b11372c94\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "91aa4e083d48d797e972b761ebfb7437f83e0935049224479bb0cec0a04de291",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\91aa4e083d48d797e972b761ebfb7437f83e0935049224479bb0cec0a04de291\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\91aa4e083d48d797e972b761ebfb7437f83e0935049224479bb0cec0a04de291\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "e0955ebbdd1dc3d7ab0b82b541b6996bfda8ca3a487b3c4cbea1f4682f3faeb8",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e0955ebbdd1dc3d7ab0b82b541b6996bfda8ca3a487b3c4cbea1f4682f3faeb8\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e0955ebbdd1dc3d7ab0b82b541b6996bfda8ca3a487b3c4cbea1f4682f3faeb8\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "b2a655cea7fb8fe149cbad5a8c299ed36696d30f488fa64de587f6ec8858eacd",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b2a655cea7fb8fe149cbad5a8c299ed36696d30f488fa64de587f6ec8858eacd\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\b2a655cea7fb8fe149cbad5a8c299ed36696d30f488fa64de587f6ec8858eacd\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "993b2bf1eb329657d44905df228fc4653dedd873f11a3506755d7ff98c9e80f0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\993b2bf1eb329657d44905df228fc4653dedd873f11a3506755d7ff98c9e80f0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\993b2bf1eb329657d44905df228fc4653dedd873f11a3506755d7ff98c9e80f0\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "9243c4b0344bd3b563f8cdff8c6f4e2619431b85e953fea93c09d006c333d270",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9243c4b0344bd3b563f8cdff8c6f4e2619431b85e953fea93c09d006c333d270\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\9243c4b0344bd3b563f8cdff8c6f4e2619431b85e953fea93c09d006c333d270\\payload.json",
+      "records": 29,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "f06822df596e19f9d342ad94eeb226618706511eec58a253824eb2ec66072adc",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f06822df596e19f9d342ad94eeb226618706511eec58a253824eb2ec66072adc\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f06822df596e19f9d342ad94eeb226618706511eec58a253824eb2ec66072adc\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "28bc2de960e87c5cc31fa3c023d8ce8402b3e8987e7d366140a7c289e839ba43",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\28bc2de960e87c5cc31fa3c023d8ce8402b3e8987e7d366140a7c289e839ba43\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\28bc2de960e87c5cc31fa3c023d8ce8402b3e8987e7d366140a7c289e839ba43\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "5bdacc0dedfdf3ae677a8dce017bd9bbcaad5fd99fbb66cf2c760a2a61ba1977",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5bdacc0dedfdf3ae677a8dce017bd9bbcaad5fd99fbb66cf2c760a2a61ba1977\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5bdacc0dedfdf3ae677a8dce017bd9bbcaad5fd99fbb66cf2c760a2a61ba1977\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "a47598640202751c1afa51d5ad959bc1162a8622253145671ebc656348573c70",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a47598640202751c1afa51d5ad959bc1162a8622253145671ebc656348573c70\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a47598640202751c1afa51d5ad959bc1162a8622253145671ebc656348573c70\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "58ed7c4c090ab30f241f12a3a3ff87234032bbe05cc1a1631b98e3858d9a5ae9",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\58ed7c4c090ab30f241f12a3a3ff87234032bbe05cc1a1631b98e3858d9a5ae9\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\58ed7c4c090ab30f241f12a3a3ff87234032bbe05cc1a1631b98e3858d9a5ae9\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "0c17b7d99c90cb3490f66c3cc9375846245c75b5433e812726f63cfb69a0b1d0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0c17b7d99c90cb3490f66c3cc9375846245c75b5433e812726f63cfb69a0b1d0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0c17b7d99c90cb3490f66c3cc9375846245c75b5433e812726f63cfb69a0b1d0\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "274f1b87340aaf1a1f9533e018d9ef279a5a63c70c39e2508ff405180050d387",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\274f1b87340aaf1a1f9533e018d9ef279a5a63c70c39e2508ff405180050d387\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\274f1b87340aaf1a1f9533e018d9ef279a5a63c70c39e2508ff405180050d387\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "842bd32d47e4c634297f96ec3afc78c855b7fd742f14f7434db7c69f5791c04d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\842bd32d47e4c634297f96ec3afc78c855b7fd742f14f7434db7c69f5791c04d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\842bd32d47e4c634297f96ec3afc78c855b7fd742f14f7434db7c69f5791c04d\\payload.json",
+      "records": 29,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "ed68d909cd1769b8ea835c8348761f2179ba39ba3c82a0b0e206c84556b6a771",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ed68d909cd1769b8ea835c8348761f2179ba39ba3c82a0b0e206c84556b6a771\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ed68d909cd1769b8ea835c8348761f2179ba39ba3c82a0b0e206c84556b6a771\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "a4a594cd84376375d0b94eb856f45783a2d6f1726871f9110a0793043f3f344d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a4a594cd84376375d0b94eb856f45783a2d6f1726871f9110a0793043f3f344d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a4a594cd84376375d0b94eb856f45783a2d6f1726871f9110a0793043f3f344d\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "0c6939dfd792e4311378b8e53c2842466643086972672d4967732fbd7ccf85a4",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0c6939dfd792e4311378b8e53c2842466643086972672d4967732fbd7ccf85a4\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0c6939dfd792e4311378b8e53c2842466643086972672d4967732fbd7ccf85a4\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "7aefec98d678ecd2c1658d557ac4a942ae8d4943a25c4edaece3fb352add5f38",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7aefec98d678ecd2c1658d557ac4a942ae8d4943a25c4edaece3fb352add5f38\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7aefec98d678ecd2c1658d557ac4a942ae8d4943a25c4edaece3fb352add5f38\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "a98708ceb0540daf5b3333c861c9cd6936473c4119d473d08e7be63f1d4e839d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a98708ceb0540daf5b3333c861c9cd6936473c4119d473d08e7be63f1d4e839d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a98708ceb0540daf5b3333c861c9cd6936473c4119d473d08e7be63f1d4e839d\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "dee1c410dfd04edbd16d54da5cce1208e002f44fc00c080e53d8aef39383082c",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\dee1c410dfd04edbd16d54da5cce1208e002f44fc00c080e53d8aef39383082c\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\dee1c410dfd04edbd16d54da5cce1208e002f44fc00c080e53d8aef39383082c\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "c245f045684928148b71aacd7b9b7428b8090a6f3d3cc8c5b3a9364c71dffd5d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c245f045684928148b71aacd7b9b7428b8090a6f3d3cc8c5b3a9364c71dffd5d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c245f045684928148b71aacd7b9b7428b8090a6f3d3cc8c5b3a9364c71dffd5d\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "812a976dbc9d8ffa5c2e051e06aa46b7f7bc0adc83252096d16fe6478acc31c8",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\812a976dbc9d8ffa5c2e051e06aa46b7f7bc0adc83252096d16fe6478acc31c8\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\812a976dbc9d8ffa5c2e051e06aa46b7f7bc0adc83252096d16fe6478acc31c8\\payload.json",
+      "records": 29,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "45c3045ecb749f39a5d3c1d77283d14ffca1cc2ee47c6f83c88a31f471c274ec",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\45c3045ecb749f39a5d3c1d77283d14ffca1cc2ee47c6f83c88a31f471c274ec\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\45c3045ecb749f39a5d3c1d77283d14ffca1cc2ee47c6f83c88a31f471c274ec\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "a5dc8cdde3201e3432ba8a8de16bdef9013acf15e758dc7897d434fd06870417",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a5dc8cdde3201e3432ba8a8de16bdef9013acf15e758dc7897d434fd06870417\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\a5dc8cdde3201e3432ba8a8de16bdef9013acf15e758dc7897d434fd06870417\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "fab0edc3a72f629c8066c8ffe85633fbc7b5feb86692450fbb6338ec4c825270",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fab0edc3a72f629c8066c8ffe85633fbc7b5feb86692450fbb6338ec4c825270\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fab0edc3a72f629c8066c8ffe85633fbc7b5feb86692450fbb6338ec4c825270\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "ea429d84b1524eb54771b5c04d210cca7cc17cc974832c2cb0fb501197f71b83",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ea429d84b1524eb54771b5c04d210cca7cc17cc974832c2cb0fb501197f71b83\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\ea429d84b1524eb54771b5c04d210cca7cc17cc974832c2cb0fb501197f71b83\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "5c5dbe1f6acbc7a83126fc8edc55a7822132bd9beaf19c9d19d84b79ac601516",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5c5dbe1f6acbc7a83126fc8edc55a7822132bd9beaf19c9d19d84b79ac601516\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5c5dbe1f6acbc7a83126fc8edc55a7822132bd9beaf19c9d19d84b79ac601516\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "09c22693e5f7c522f540031949307f836cb33ac87601972b38c607037219065c",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\09c22693e5f7c522f540031949307f836cb33ac87601972b38c607037219065c\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\09c22693e5f7c522f540031949307f836cb33ac87601972b38c607037219065c\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "1597b78779e261dc3982f5fa916396b397270984caf1919f8cccb16a13a10895",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1597b78779e261dc3982f5fa916396b397270984caf1919f8cccb16a13a10895\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\1597b78779e261dc3982f5fa916396b397270984caf1919f8cccb16a13a10895\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "fce5930b380dc95e9427d0955e1e3db29073718cb028f08e6e7d801541887f59",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fce5930b380dc95e9427d0955e1e3db29073718cb028f08e6e7d801541887f59\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\fce5930b380dc95e9427d0955e1e3db29073718cb028f08e6e7d801541887f59\\payload.json",
+      "records": 29,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "54481855cc4c1a00c8414cceb7e6a0fdcdb769da8dcf2af153de07fb130a1fee",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\54481855cc4c1a00c8414cceb7e6a0fdcdb769da8dcf2af153de07fb130a1fee\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\54481855cc4c1a00c8414cceb7e6a0fdcdb769da8dcf2af153de07fb130a1fee\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "5dae98a746bfe65a13ab20a666dc448746ce2531c0c507f8c1fc27fb92af334b",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5dae98a746bfe65a13ab20a666dc448746ce2531c0c507f8c1fc27fb92af334b\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5dae98a746bfe65a13ab20a666dc448746ce2531c0c507f8c1fc27fb92af334b\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "451ffabcbfbff12fc13478210c604247b4d8dd5cf35af1fe8f6c6112693e8026",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\451ffabcbfbff12fc13478210c604247b4d8dd5cf35af1fe8f6c6112693e8026\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\451ffabcbfbff12fc13478210c604247b4d8dd5cf35af1fe8f6c6112693e8026\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "f76fd3611044990b3087cd0ee89d5a2c1d6c6cb28906c2cee43eaa5a0582b8c6",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f76fd3611044990b3087cd0ee89d5a2c1d6c6cb28906c2cee43eaa5a0582b8c6\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f76fd3611044990b3087cd0ee89d5a2c1d6c6cb28906c2cee43eaa5a0582b8c6\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "0103c3b072b12dbcdd9aefc32b1b1734e646f05d633e8e6cd62b70d8c396c511",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0103c3b072b12dbcdd9aefc32b1b1734e646f05d633e8e6cd62b70d8c396c511\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\0103c3b072b12dbcdd9aefc32b1b1734e646f05d633e8e6cd62b70d8c396c511\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "4df5a9d65118449bdff61f0843ec8f1e2069a064fc95d66b9499c2699977010f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4df5a9d65118449bdff61f0843ec8f1e2069a064fc95d66b9499c2699977010f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4df5a9d65118449bdff61f0843ec8f1e2069a064fc95d66b9499c2699977010f\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "dcc23066535be05481172dc7afcf6575779b5d5a4ccfd50104120aaab5259ab6",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\dcc23066535be05481172dc7afcf6575779b5d5a4ccfd50104120aaab5259ab6\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\dcc23066535be05481172dc7afcf6575779b5d5a4ccfd50104120aaab5259ab6\\payload.json",
+      "records": 31,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "48aab57889d8e6e6fbb6ec125d5db0912cfe3a276b720f07554fb385a878beee",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\48aab57889d8e6e6fbb6ec125d5db0912cfe3a276b720f07554fb385a878beee\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\48aab57889d8e6e6fbb6ec125d5db0912cfe3a276b720f07554fb385a878beee\\payload.json",
+      "records": 29,
+      "state": "Iowa"
+    },
+    {
+      "cache_key": "c7edf755885f88e18040e5d238363b9d7059a6a6e1e07f6e16259726c69f0a02",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c7edf755885f88e18040e5d238363b9d7059a6a6e1e07f6e16259726c69f0a02\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c7edf755885f88e18040e5d238363b9d7059a6a6e1e07f6e16259726c69f0a02\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "272f6a4020dc993b11f8ef5726c3e9c0aa79ac62c7e8ff581c4d93b738c2834d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\272f6a4020dc993b11f8ef5726c3e9c0aa79ac62c7e8ff581c4d93b738c2834d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\272f6a4020dc993b11f8ef5726c3e9c0aa79ac62c7e8ff581c4d93b738c2834d\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "e8b8fa32c463d5609da9e119c3cd277e1c815b2ddf3c71c7719be14bef7023e8",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e8b8fa32c463d5609da9e119c3cd277e1c815b2ddf3c71c7719be14bef7023e8\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e8b8fa32c463d5609da9e119c3cd277e1c815b2ddf3c71c7719be14bef7023e8\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "4be787ac63e2449b7a9336d7c49bdc07c1964e144377c3b8eaab25e3a9312cc0",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4be787ac63e2449b7a9336d7c49bdc07c1964e144377c3b8eaab25e3a9312cc0\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4be787ac63e2449b7a9336d7c49bdc07c1964e144377c3b8eaab25e3a9312cc0\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "7de1a36b50f6862d9276eeba740c0ecb61e301c044c5b2bbfe7fcaf51abc72fb",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7de1a36b50f6862d9276eeba740c0ecb61e301c044c5b2bbfe7fcaf51abc72fb\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7de1a36b50f6862d9276eeba740c0ecb61e301c044c5b2bbfe7fcaf51abc72fb\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "d19017a73b3f120a9a93442ef69d2b74ec9f1bf26d82b84b49bf76dbd6e97a84",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d19017a73b3f120a9a93442ef69d2b74ec9f1bf26d82b84b49bf76dbd6e97a84\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\d19017a73b3f120a9a93442ef69d2b74ec9f1bf26d82b84b49bf76dbd6e97a84\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "c2eae4ea27889c767523f6d1e52bf109ed065a6ece91af570815d72007bac21e",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c2eae4ea27889c767523f6d1e52bf109ed065a6ece91af570815d72007bac21e\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\c2eae4ea27889c767523f6d1e52bf109ed065a6ece91af570815d72007bac21e\\payload.json",
+      "records": 31,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "65f737f02a0d980486918a14be493ade576ebe4ca62c6866d7c29b623427c9f6",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\65f737f02a0d980486918a14be493ade576ebe4ca62c6866d7c29b623427c9f6\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\65f737f02a0d980486918a14be493ade576ebe4ca62c6866d7c29b623427c9f6\\payload.json",
+      "records": 29,
+      "state": "Illinois"
+    },
+    {
+      "cache_key": "922034b901a919f1063cef6e68de96d0008ea38e974ea5f712e1d7314b4cfa87",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\922034b901a919f1063cef6e68de96d0008ea38e974ea5f712e1d7314b4cfa87\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\922034b901a919f1063cef6e68de96d0008ea38e974ea5f712e1d7314b4cfa87\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "31a2b675098c04844d68f73e3735bc71d16642985e5ab71e587ad855bd4791cd",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\31a2b675098c04844d68f73e3735bc71d16642985e5ab71e587ad855bd4791cd\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\31a2b675098c04844d68f73e3735bc71d16642985e5ab71e587ad855bd4791cd\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "2e571906e0ed9329791abcf562979936720d86009c4ada5dc7ee89796c1ddbfa",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2e571906e0ed9329791abcf562979936720d86009c4ada5dc7ee89796c1ddbfa\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\2e571906e0ed9329791abcf562979936720d86009c4ada5dc7ee89796c1ddbfa\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "8f148cf3cc66a6f30809355fd411c927d2ec9788e9781c08924168a41a2edf9a",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\8f148cf3cc66a6f30809355fd411c927d2ec9788e9781c08924168a41a2edf9a\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\8f148cf3cc66a6f30809355fd411c927d2ec9788e9781c08924168a41a2edf9a\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "e76b8d7c02233e218f705a9f848c30948551e2fab2660612cc4c105536def087",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e76b8d7c02233e218f705a9f848c30948551e2fab2660612cc4c105536def087\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\e76b8d7c02233e218f705a9f848c30948551e2fab2660612cc4c105536def087\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "5d1eed9880c4ca66344815a2a7ae3604970b56e1c64bf536e4da1a053cf496ae",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5d1eed9880c4ca66344815a2a7ae3604970b56e1c64bf536e4da1a053cf496ae\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\5d1eed9880c4ca66344815a2a7ae3604970b56e1c64bf536e4da1a053cf496ae\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "74f83dd4b485363ec9e7020e07184449d431a7ce0f15a53e3f77eda217359657",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\74f83dd4b485363ec9e7020e07184449d431a7ce0f15a53e3f77eda217359657\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\74f83dd4b485363ec9e7020e07184449d431a7ce0f15a53e3f77eda217359657\\payload.json",
+      "records": 31,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "7858494bb70985fc8ee8e285451f869c58c351ed0cfaeb502d4364d75ce31e6d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7858494bb70985fc8ee8e285451f869c58c351ed0cfaeb502d4364d75ce31e6d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\7858494bb70985fc8ee8e285451f869c58c351ed0cfaeb502d4364d75ce31e6d\\payload.json",
+      "records": 29,
+      "state": "Nebraska"
+    },
+    {
+      "cache_key": "112c1b4c8584ae654c642cbdc203c1e25437d1af38efd966ceaa6c97d19fb090",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\112c1b4c8584ae654c642cbdc203c1e25437d1af38efd966ceaa6c97d19fb090\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\112c1b4c8584ae654c642cbdc203c1e25437d1af38efd966ceaa6c97d19fb090\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "56a393c9d25d1906cd47625b5d3a15c7285a052d61c08e1fa7ecc0943bbaf6bf",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\56a393c9d25d1906cd47625b5d3a15c7285a052d61c08e1fa7ecc0943bbaf6bf\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\56a393c9d25d1906cd47625b5d3a15c7285a052d61c08e1fa7ecc0943bbaf6bf\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "bc051881f1d56c8ff6a955510cd17a8f9b0689451e9aa60d7984f3db5792da21",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\bc051881f1d56c8ff6a955510cd17a8f9b0689451e9aa60d7984f3db5792da21\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\bc051881f1d56c8ff6a955510cd17a8f9b0689451e9aa60d7984f3db5792da21\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "bd015941528ae12efd61b10c5e36b765eea25a55673f484979fd0691bfc1b02f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\bd015941528ae12efd61b10c5e36b765eea25a55673f484979fd0691bfc1b02f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\bd015941528ae12efd61b10c5e36b765eea25a55673f484979fd0691bfc1b02f\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "101d7b09c4ad3af369b1fe6269f2052f8cdbc52a7386b5ec7850c6be0616f09f",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\101d7b09c4ad3af369b1fe6269f2052f8cdbc52a7386b5ec7850c6be0616f09f\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\101d7b09c4ad3af369b1fe6269f2052f8cdbc52a7386b5ec7850c6be0616f09f\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "f50cc15ff0f920af35358b77c3848b97c19d0db2322b3e98bfdf8352eee3d779",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f50cc15ff0f920af35358b77c3848b97c19d0db2322b3e98bfdf8352eee3d779\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\f50cc15ff0f920af35358b77c3848b97c19d0db2322b3e98bfdf8352eee3d779\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "50542358120bffb2badd6591fa624f4fe99caff78089cb32aee92fff006a2636",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\50542358120bffb2badd6591fa624f4fe99caff78089cb32aee92fff006a2636\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\50542358120bffb2badd6591fa624f4fe99caff78089cb32aee92fff006a2636\\payload.json",
+      "records": 31,
+      "state": "Minnesota"
+    },
+    {
+      "cache_key": "4e590b8e2122aa98fbb36ba32e93d0151a4a659efda2c06702aa4c22e0f9071b",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4e590b8e2122aa98fbb36ba32e93d0151a4a659efda2c06702aa4c22e0f9071b\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\weather\\4e590b8e2122aa98fbb36ba32e93d0151a4a659efda2c06702aa4c22e0f9071b\\payload.json",
+      "records": 29,
+      "state": "Minnesota"
+    }
+  ],
+  "availability_policy": "exploratory_assumed_next_day",
+  "collection_plan_sha256": "32a29a06dbceda480b50eee154d5877f4667ee4dea641aadef04cb9b9a05fe42",
+  "config_sha256": "585ab7b1ee8744e15e04da33d6f804a75238f5361b765e39045c6fa6a7b0eefd",
+  "failures": [],
+  "record_count": 8856,
+  "request_count": 288,
+  "source": "open_meteo_archive"
+}

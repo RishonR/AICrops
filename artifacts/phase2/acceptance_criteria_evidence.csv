@@ -1,0 +1,31 @@
+criterion,status,evidence
+1,pass,Phase 2A gate explicitly records the unresolved settlement blocker.
+2,pass,Phase 1 authoritative hashes were verified and no Phase 1 file was written.
+3,pass,Rule hashes prove the sufficiency rule was frozen before new comparisons.
+4,pass,Expanded discrepancy ledger retains every unavailable or nonzero row.
+5,pass,phase2b_authorized=false and all Phase 2B outputs are absent.
+6,not_applicable_due_blocked_phase2b,Nine identities remain verified by immutable Phase 1 evidence.
+7,not_applicable_due_blocked_phase2b,No canonical or continuous series was created.
+8,pass,All 45 raw hashes match the immutable Phase 1 manifest.
+9,pass,Every compared price was validated with integer quarter-cent ticks.
+10,not_applicable_due_blocked_phase2b,No weekly origins were constructed.
+11,not_applicable_due_blocked_phase2b,No holiday-week panel was constructed.
+12,not_applicable_due_blocked_phase2b,No return targets were constructed.
+13,not_applicable_due_blocked_phase2b,No target can cross a contract boundary.
+14,not_applicable_due_blocked_phase2b,No weekly target lineage was required.
+15,not_applicable_due_blocked_phase2b,No market-derived predictors were created.
+16,not_applicable_due_blocked_phase2b,No feature dataset was created.
+17,pass,Volume and Open Interest remain blocked in readiness and no features exist.
+18,pass,Nearby/intermediate panel remains blocked and absent.
+19,not_applicable_due_blocked_phase2b,No target panel exists; unresolved settlement rows are documented.
+20,not_applicable_due_blocked_phase2b,Thursday robustness series was not authorized or created.
+21,pass,Repeated execution produced an identical manifest SHA-256.
+22,pass,All Phase 2 outputs and reference documents are SHA-256 hashed.
+23,pass,"Phase 0, Phase 1, sealed sample, and raw hashes remain unchanged."
+24,pass,Automated blocking-result validation passes.
+25,pass,Manifest and validator confirm no model training occurred.
+26,pass,Manifest and validator confirm no weather or satellite processing occurred.
+27,pass,Manifest and validator confirm no significance calculation occurred.
+28,pass,No scientific-result interpretation was performed.
+29,pass,Phase 3 was not started.
+30,pass,Readiness decision explicitly blocks Phase 3.

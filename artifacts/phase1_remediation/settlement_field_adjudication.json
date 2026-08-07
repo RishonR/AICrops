@@ -1,0 +1,16 @@
+{
+  "actual_nonzero_discrepancies_present": false,
+  "contract_identity_validated": true,
+  "historical_applicability_supported": "pass_with_documented_limitations",
+  "independent_tick_validation_sufficient": true,
+  "price_integrity_validated": true,
+  "prohibited_terminology": [
+    "official_CME_settlement",
+    "fully_independently_verified_CME_settlement"
+  ],
+  "provider_documentation_supports_settlement_adjustment": true,
+  "reason": "Approved amendment accepts the combined evidence of first-party settlement-adjusted semantics, 27 exact independent comparisons spanning six years and all strata, zero observed discrepancies, preserved integrity, and explicit archival limitations.",
+  "schema_version": 1,
+  "session_close_conflict_present": false,
+  "terminology_authorized": "kinetick_settlement_adjusted_close"
+}

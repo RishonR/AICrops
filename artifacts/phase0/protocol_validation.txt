@@ -1,0 +1,8 @@
+PHASE0_PROTOCOL_VALIDATION=PASS
+required_files=7
+markdown_sections=25
+yaml_invariants=passed
+checklist_rows=49
+evidence_rows=36
+unresolved_rows=8
+manifest=consistent

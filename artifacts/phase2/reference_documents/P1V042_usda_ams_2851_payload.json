@@ -1,0 +1,46 @@
+{
+  "records": [
+    {
+      "contract": "ZCU25",
+      "date": "2025-08-06",
+      "report_slug": "2851",
+      "settlement_cents_per_bushel": 379.75
+    },
+    {
+      "contract": "ZCZ25",
+      "date": "2025-08-06",
+      "report_slug": "2851",
+      "settlement_cents_per_bushel": 401.25
+    },
+    {
+      "contract": "ZCH26",
+      "date": "2025-08-06",
+      "report_slug": "2851",
+      "settlement_cents_per_bushel": 419.25
+    },
+    {
+      "contract": "ZCK26",
+      "date": "2025-08-06",
+      "report_slug": "2851",
+      "settlement_cents_per_bushel": 429.75
+    },
+    {
+      "contract": "ZCN26",
+      "date": "2025-08-06",
+      "report_slug": "2851",
+      "settlement_cents_per_bushel": 437.0
+    },
+    {
+      "contract": "ZCU26",
+      "date": "2025-08-06",
+      "report_slug": "2851",
+      "settlement_cents_per_bushel": 436.25
+    },
+    {
+      "contract": "ZCZ26",
+      "date": "2025-08-06",
+      "report_slug": "2851",
+      "settlement_cents_per_bushel": 444.25
+    }
+  ]
+}

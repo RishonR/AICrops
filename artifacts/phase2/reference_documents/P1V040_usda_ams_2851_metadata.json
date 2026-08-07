@@ -1,0 +1,22 @@
+{
+  "availability_policy": "conservative_next_utc_day_report_date_only",
+  "availability_time": "2024-07-09T00:00:00+00:00",
+  "official_settlement": false,
+  "payload_sha256": "91f951d92dd1a8549e0c9693759fd81c656702feb69e1e45059493f73c8a656b",
+  "price_field": "direct_futures_settlement_reported_in_usda_market_news",
+  "provider": "usda_mars_my_market_news_report_file",
+  "record_count": 7,
+  "report_slug": "2851",
+  "request": {
+    "end": "2024-07-09T00:00:00+00:00",
+    "max_records": 12,
+    "parameters": {
+      "report_date": "2024-07-08",
+      "report_slug": "2851"
+    },
+    "source": "finance",
+    "start": "2024-07-08T00:00:00+00:00"
+  },
+  "schema_version": 1,
+  "source": "finance"
+}

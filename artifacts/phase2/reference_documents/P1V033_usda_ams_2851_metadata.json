@@ -1,0 +1,22 @@
+{
+  "availability_policy": "conservative_next_utc_day_report_date_only",
+  "availability_time": "2023-10-12T00:00:00+00:00",
+  "official_settlement": false,
+  "payload_sha256": "b8ab667d36b18ac7d0a41c1b5e2257d7bd305b79aef9186f3e3a476615dd926b",
+  "price_field": "direct_futures_settlement_reported_in_usda_market_news",
+  "provider": "usda_mars_my_market_news_report_file",
+  "record_count": 7,
+  "report_slug": "2851",
+  "request": {
+    "end": "2023-10-12T00:00:00+00:00",
+    "max_records": 12,
+    "parameters": {
+      "report_date": "2023-10-11",
+      "report_slug": "2851"
+    },
+    "source": "finance",
+    "start": "2023-10-11T00:00:00+00:00"
+  },
+  "schema_version": 1,
+  "source": "finance"
+}

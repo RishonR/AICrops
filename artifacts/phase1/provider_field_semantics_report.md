@@ -1,0 +1,3 @@
+# Provider field semantics report
+
+Open, High, Low, and Close are NinjaTrader daily BarsRequest fields formed under the selected provider and trading-hours template. The exporter does not preserve enough exchange documentation to classify Open/High/Low as official exchange fields. Close is a provider daily-close candidate; available independent comparisons matched, but coverage is incomplete. Volume is contract-specific in each exported row, but its timing, corrections, and session semantics are not documented. Open Interest is unavailable. The date is a provider daily-bar date; exact session-boundary meaning depends on the runtime `CBOT Agriculturals ETH` template selection. Values may not be described as official exchange fields.

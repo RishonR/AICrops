@@ -1,0 +1,16 @@
+phase0_unchanged=true
+phase1_unchanged=true
+raw_contracts_unchanged=45
+phase1_sample_sha256=247ab256f9d5c8288c9f8a5ea6c2c530302aa7156d39cec6f87f169072c8ee2a
+new_references=18
+expanded_rows=45
+expanded_exact_matches=27
+nonzero_discrepancies=0
+unresolved_rows=18
+phase2b_authorized=false
+phase2b_outputs_absent=true
+no_model_weather_satellite_statistics_outputs=true
+PHASE2_FUTURES_PANEL_VALIDATION=PASS
+manifest_outputs=56
+phase2_manifest_sha256=e80c499259155a97f99e5b451d90f34f7991883e36ebdf31b5a0f77dcc329422
+manifest_consistent=true

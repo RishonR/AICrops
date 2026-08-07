@@ -1,0 +1,64 @@
+{
+  "artifacts": [
+    {
+      "cache_key": "8064ee90ad93f0609710b23a5733e3cdb0866328e3e22f5a2c8ae2cd3d4faf69",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\8064ee90ad93f0609710b23a5733e3cdb0866328e3e22f5a2c8ae2cd3d4faf69\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\8064ee90ad93f0609710b23a5733e3cdb0866328e3e22f5a2c8ae2cd3d4faf69\\payload.json",
+      "records": 172
+    },
+    {
+      "cache_key": "617a1162ff8063d2b41d3008a89fcba11286aa2c3891155113fd6ef1aaa4163d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\617a1162ff8063d2b41d3008a89fcba11286aa2c3891155113fd6ef1aaa4163d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\617a1162ff8063d2b41d3008a89fcba11286aa2c3891155113fd6ef1aaa4163d\\payload.json",
+      "records": 172
+    },
+    {
+      "cache_key": "189eff84d821882b9b5991120d374980b5850c214e115ed29ea730a964b7a2ff",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\189eff84d821882b9b5991120d374980b5850c214e115ed29ea730a964b7a2ff\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\189eff84d821882b9b5991120d374980b5850c214e115ed29ea730a964b7a2ff\\payload.json",
+      "records": 172
+    },
+    {
+      "cache_key": "430a71a5e25631768513a1380b3e6eb605bca34edd2ce1e00dc4d7b59b3864ea",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\430a71a5e25631768513a1380b3e6eb605bca34edd2ce1e00dc4d7b59b3864ea\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\430a71a5e25631768513a1380b3e6eb605bca34edd2ce1e00dc4d7b59b3864ea\\payload.json",
+      "records": 171
+    },
+    {
+      "cache_key": "323bccc4107254c96272a39d281068c09f99b9c2d0b089b3f3ffb50649ecef91",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\323bccc4107254c96272a39d281068c09f99b9c2d0b089b3f3ffb50649ecef91\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\323bccc4107254c96272a39d281068c09f99b9c2d0b089b3f3ffb50649ecef91\\payload.json",
+      "records": 172
+    },
+    {
+      "cache_key": "85fcf8ca7042764535add71fe9b6a2706c214fdd621efe119eb8c9caf52ad653",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\85fcf8ca7042764535add71fe9b6a2706c214fdd621efe119eb8c9caf52ad653\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\85fcf8ca7042764535add71fe9b6a2706c214fdd621efe119eb8c9caf52ad653\\payload.json",
+      "records": 171
+    },
+    {
+      "cache_key": "5c3c3b753e6cf067097d3b06f238f12772c153bb973e2ad97a253c403d3cfdcf",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\5c3c3b753e6cf067097d3b06f238f12772c153bb973e2ad97a253c403d3cfdcf\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\5c3c3b753e6cf067097d3b06f238f12772c153bb973e2ad97a253c403d3cfdcf\\payload.json",
+      "records": 171
+    },
+    {
+      "cache_key": "3fdf954b0b4923f4fcec4a53fa43d7a83716abe57ba2cd46ab36c62118f4682d",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\3fdf954b0b4923f4fcec4a53fa43d7a83716abe57ba2cd46ab36c62118f4682d\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\3fdf954b0b4923f4fcec4a53fa43d7a83716abe57ba2cd46ab36c62118f4682d\\payload.json",
+      "records": 171
+    },
+    {
+      "cache_key": "f5b282fdb59b0b430bade7e43f913de7ea16d5593c6d17924eddb27af223e1f9",
+      "metadata": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\f5b282fdb59b0b430bade7e43f913de7ea16d5593c6d17924eddb27af223e1f9\\metadata.json",
+      "payload": "C:\\Users\\Agents\\AICrops\\data\\raw\\research_proxy\\finance\\f5b282fdb59b0b430bade7e43f913de7ea16d5593c6d17924eddb27af223e1f9\\payload.json",
+      "records": 170
+    }
+  ],
+  "collection_plan_sha256": "32a29a06dbceda480b50eee154d5877f4667ee4dea641aadef04cb9b9a05fe42",
+  "config_sha256": "585ab7b1ee8744e15e04da33d6f804a75238f5361b765e39045c6fa6a7b0eefd",
+  "official_settlement": false,
+  "record_count": 1542,
+  "request_count": 9,
+  "source": "yahoo_finance_chart_exploratory"
+}

@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "artifacts": 9,
+      "manifest": "data/metadata/research_proxy_finance_collection.json",
+      "manifest_sha256": "e9fbbabf3d39e4f85a11990756cc69a33c8dd81c4782b18acc477b0c51d1abe0",
+      "records": 1542,
+      "source": "finance",
+      "status": "verified"
+    },
+    {
+      "artifacts": 288,
+      "manifest": "data/metadata/research_proxy_weather_collection.json",
+      "manifest_sha256": "91acbb70e52856f566a016769b9b694a032cad5ce42c787c8941cba92ba5b16f",
+      "records": 8856,
+      "source": "weather",
+      "status": "verified"
+    },
+    {
+      "artifacts": 189,
+      "manifest": "data/metadata/research_proxy_esmis_collection.json",
+      "manifest_sha256": "b10133c4c6b2ce4a448f23653189fb94b379190855067e5a12f4682da150bab5",
+      "records": 756,
+      "source": "crop_progress",
+      "status": "verified"
+    }
+  ],
+  "status": "verified",
+  "total_artifacts": 486,
+  "total_records": 11154,
+  "verified_utc": "2026-07-18T21:33:34.635704+00:00"
+}

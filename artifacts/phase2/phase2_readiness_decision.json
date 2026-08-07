@@ -1,0 +1,17 @@
+{
+  "daily_december_dataset": "pass_with_documented_limitations",
+  "lineage": "pass",
+  "market_feature_leakage": "pass",
+  "market_feature_timing": "pass",
+  "nearby_intermediate_spreads": "blocked",
+  "open_interest_feature": "blocked",
+  "phase3_authorization": "pass_with_documented_limitations",
+  "return_targets_1w": "pass",
+  "return_targets_2w": "pass",
+  "return_targets_4w": "pass",
+  "rights_documentation": "pass",
+  "scope": "financial-target side only; does not authorize model training",
+  "volume_feature": "blocked",
+  "weekly_december_dataset": "pass_with_documented_limitations",
+  "weekly_price_selection": "pass"
+}

@@ -1,0 +1,1 @@
+validation_id,crop_year,contract_symbol,trade_date,stratum,kinetick_close_cents,kinetick_close_ticks,reference_close_raw,reference_close_cents,reference_close_ticks,tick_difference,cent_difference,exact_match,reference_id,source_class,field_definition,adjudication_status,notes

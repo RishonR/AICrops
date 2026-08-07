@@ -1,0 +1,4 @@
+horizon_weeks,valid_count,contract_mismatch_count,endpoint_not_after_origin_count,implausible_return_count_abs_gt_1,extreme_return_count_abs_gt_0_2
+1,233,0,0,0,0
+2,224,0,0,0,0
+4,206,0,0,0,0

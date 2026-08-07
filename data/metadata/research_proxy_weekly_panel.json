@@ -1,0 +1,17 @@
+{
+  "config_sha256": "585ab7b1ee8744e15e04da33d6f804a75238f5361b765e39045c6fa6a7b0eefd",
+  "features": [
+    "finance_close",
+    "weather_tmax_c_mean",
+    "weather_precip_mm_sum",
+    "crop_progress_pct_mean",
+    "week_sin",
+    "week_cos"
+  ],
+  "first_cutoff": "2017-06-02T23:59:59.999999999+00:00",
+  "last_cutoff": "2025-11-07T23:59:59.999999999+00:00",
+  "official_settlement": false,
+  "rows": 299,
+  "scientific_status": "exploratory_proxy_assumed_next_day_availability_not_realtime",
+  "target": "one_week_forward_yahoo_proxy_log_return"
+}

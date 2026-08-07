@@ -1,0 +1,53 @@
+{
+  "applicable_to_historical_futures_data": "not_established",
+  "can_be_study_settlement_price_target": false,
+  "different_semantics_across_years_evidence": "no_empirical_difference_observed_but_documentary_stability_unresolved",
+  "exact_comparisons_corroborate_behavior": "yes_for_27_available_contract_dates_only",
+  "is_daily_close_documented_as_settlement_adjusted": "not_established_by_direct_provider_documentation",
+  "official_documentation_evidence": [
+    {
+      "adjudication": "establishes historical EOD availability but does not define Close as settlement or settlement-adjusted",
+      "quote": "Kinetick\u2019s streaming real time & historical EOD market data service is optimized for use with NinjaTrader\u2019s charting software.",
+      "source": "Kinetick product page",
+      "url": "https://kinetick.com/NinjaTrader"
+    },
+    {
+      "adjudication": "defines a historical bar-close collection but contains no settlement definition or provider-specific rule",
+      "quote": "A collection of historical bar close prices.",
+      "source": "NinjaTrader Desktop SDK \u2014 Close",
+      "url": "https://developer.ninjatrader.com/docs/desktop/close"
+    },
+    {
+      "adjudication": "no settlement definition or Kinetick-specific daily-close provenance rule located",
+      "quote": "",
+      "source": "NinjaTrader Desktop SDK \u2014 BarsRequest",
+      "url": "https://developer.ninjatrader.com/docs/desktop/barsrequest"
+    },
+    {
+      "adjudication": "documents sessions, holidays, partial holidays, and timezone concepts but not Kinetick native-daily Close construction",
+      "quote": "",
+      "source": "NinjaTrader Desktop SDK \u2014 Trading Hours",
+      "url": "https://developer.ninjatrader.com/docs/desktop/tradinghours"
+    }
+  ],
+  "permitted_terminology": "kinetick_provider_daily_close_candidate",
+  "prohibited_terminology": [
+    "official_CME_settlement",
+    "kinetick_settlement_adjusted_close"
+  ],
+  "reason": "Exact comparisons are favorable, but direct provider documentation, historical applicability, and stable session semantics remain unresolved.",
+  "repository_configuration_evidence": [
+    "individual provider-resolved ZC contracts",
+    "one-day BarsRequest",
+    "MergePolicy.DoNotMerge",
+    "trading-hours runtime selection implemented"
+  ],
+  "repository_configuration_limitations": [
+    "exact runtime trading-hours template/version not serialized per row",
+    "README and exporter-history documentation drift",
+    "no provider execution log or screenshot proving loaded exporter/DLL"
+  ],
+  "repository_configuration_supported": "partial",
+  "schema_version": 1,
+  "settlement_semantics_status": "blocked"
+}

@@ -1,0 +1,3 @@
+source_file,raw_row_number,contract_symbol,trade_date,reason,raw_open,raw_high,raw_low,raw_close,raw_volume,previous_trade_date,previous_close,absolute_change_cents,relative_change,gap_calendar_days,stretch_start,stretch_length
+ZC_09_2022_daily.csv,177,ZCU22,2020-09-11,constant_close_stretch_at_least_5_observations,391,391,390.75,390.75,136,,,,,,2020-09-04,5
+ZC_09_2024_daily.csv,10,ZCU24,2022-01-13,constant_close_stretch_at_least_5_observations,508,508,508,508,0,,,,,,2022-01-07,5

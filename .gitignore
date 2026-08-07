@@ -1,0 +1,61 @@
+# Python build and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Project environments and local configuration
+.venv/
+.env
+.env.*
+!.env.example
+
+# Credentials and private service state
+credentials/
+*.pem
+*.key
+service-account*.json
+earthengine/
+
+# Generated data, caches, models, and experiment outputs
+data/raw/
+data/validated/
+data/processed/
+data/features/
+data/datasets/
+data/embeddings/
+data/cache/
+data/sentinel/
+data/patches/
+data/finance/
+data/weather/
+data/manifests/cme_*
+cache/
+models/
+results/
+figures/
+logs/
+*.log
+*.token
+*.tokens
+oauth*.json
+*.part
+checkpoints/
+benchmarks/
+outputs/
+experiments/*/
+!experiments/.gitkeep
+
+# Notebook checkpoints and OS/editor artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,45 @@
+{
+  "authorization_reason": "Phase 2B is blocked: the 45-row frozen expectation is incomplete, direct provider documentation is absent, historical/session semantics remain unresolved, and the necessary archival-coverage amendment is unapproved.",
+  "expanded_exact_matches": 27,
+  "expanded_reference_count": 27,
+  "new_references_found": 18,
+  "nonzero_discrepancies": 0,
+  "phase1_exact_matches": 9,
+  "phase1_sample_size": 45,
+  "phase2b_authorized": false,
+  "protocol_amendment_required": true,
+  "protocol_amendment_status": "proposed_not_approved",
+  "provider_documentation_status": "blocked_missing_direct_historical_settlement_adjusted_close_documentation",
+  "session_semantics_status": "blocked_exact_runtime_template_and_historical_stability_unresolved",
+  "settlement_semantics_status": "blocked",
+  "strata_with_validation": {
+    "early_growing_season": 5,
+    "high_volatility": 5,
+    "holiday_adjacent_or_shortened_week": 5,
+    "late_growing_season": 6,
+    "mid_growing_season": 6
+  },
+  "unresolved_sample_rows": 18,
+  "validation_criteria": {
+    "all_strata_at_least_two": true,
+    "direct_provider_documentation": false,
+    "every_lawfully_validatable_year": true,
+    "exact_agreement_rate_100_percent": true,
+    "frozen_protocol_45_rows_compared_or_approved_amendment": false,
+    "historical_futures_applicability": false,
+    "minimum_six_years": true,
+    "references_settlement_specific": true,
+    "session_semantics_stable": false,
+    "three_nonoverlapping_periods": true,
+    "zero_nonzero_discrepancies": true
+  },
+  "validation_rule_status": "failed",
+  "years_with_validation": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ]
+}

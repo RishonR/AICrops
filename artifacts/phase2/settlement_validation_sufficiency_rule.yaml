@@ -1,0 +1,45 @@
+schema_version: 1
+status: frozen_before_phase2_additional_reference_comparison
+protocol_version: 1.0.0-phase0
+seed: 1729
+prior_evidence_known:
+  sample_size: 45
+  exact_matches: 9
+  nonzero_discrepancies: 0
+  reference_unavailable: 36
+sample:
+  sealed_validation_ids_required: P1V001_through_P1V045
+  replacement_prohibited: true
+comparison:
+  tick_size_cents: "0.25"
+  arithmetic: integer_quarter_cent_ticks
+  tolerance_ticks: 0
+  averaging_prohibited: true
+  infer_from_surrounding_dates_prohibited: true
+  allowed_reference_field: explicit_contract_specific_settlement
+criteria:
+  zero_unresolved_nonzero_discrepancies: true
+  exact_tick_agreement_rate: 1.0
+  minimum_crop_years: 6
+  every_lawfully_validatable_crop_year_required: true
+  minimum_nonoverlapping_two_year_periods: 3
+  required_strata:
+    early_growing_season: {minimum_exact: 2}
+    mid_growing_season: {minimum_exact: 2}
+    late_growing_season: {minimum_exact: 2}
+    holiday_adjacent_or_shortened_week: {minimum_exact: 2}
+    high_volatility: {minimum_exact: 2}
+  references_settlement_specific: true
+  direct_provider_documentation_required: true
+  historical_futures_applicability_required: true
+  repository_configuration_evidence_required: true
+  no_semantic_regime_change_evidence: true
+  frozen_protocol_requirement:
+    phase0_sample_rows_expected_compared: 45
+    archival_subset_requires_approved_append_only_amendment: true
+    proposed_amendment_is_not_approval: true
+decision:
+  require_all_criteria: true
+  strongest_allowed_term_if_pass: kinetick_settlement_adjusted_close
+  term_if_any_failure: kinetick_provider_daily_close_candidate
+  official_cme_settlement_term_prohibited_without_direct_warrant: true

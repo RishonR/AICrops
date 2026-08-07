@@ -1,0 +1,11 @@
+field,classification,documented_meaning,observed_evidence,unresolved
+Open,provider_session_dependent,NinjaTrader BarsRequest daily bar open,OHLC range checks only,not validated as official exchange open
+High,provider_session_dependent,NinjaTrader BarsRequest daily bar high,OHLC range checks only,not validated as official exchange high
+Low,provider_session_dependent,NinjaTrader BarsRequest daily bar low,OHLC range checks only,not validated as official exchange low
+Close,insufficient_evidence,Kinetick/NinjaTrader provider daily close candidate,available exact-tick USDA comparisons match; coverage incomplete,settlement-adjusted semantics not validated
+Volume,documented_provider_field,BarsRequest volume for named contract,present as integer; deferred zero values common,"session, revision, and availability timing"
+Open Interest,not_available,not exported by BarsRequest path,column absent in all raw files,requires separate lawful source
+date/time,provider_session_dependent,daily bar date,one ISO date per row,timezone/session mapping not serialized
+session boundary,provider_session_dependent,runtime TradingHours template,exporter selects CBOT Agriculturals ETH fallback chain,exact loaded template/version not serialized per row
+trading-hours template,documented_provider_field,CBOT Agriculturals ETH preferred; CBOT Agricultur*; Default 24x7 fallback,exporter source,actual selected value absent from raw rows/manifest
+settlement adjustment,insufficient_evidence,export label is candidate only,close_metadata label,provider adjustment/revision method

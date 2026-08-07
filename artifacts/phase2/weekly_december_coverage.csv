@@ -1,0 +1,10 @@
+crop_year,weekly_origins,holiday_adjusted_origins,missing_origin_weeks,valid_1w_targets,valid_2w_targets,valid_4w_targets,missing_1w_targets,missing_2w_targets,missing_4w_targets
+2017,27,1,0,26,25,23,1,2,4
+2018,27,1,0,26,25,23,1,2,4
+2019,27,1,0,26,25,23,1,2,4
+2020,27,1,0,26,25,23,1,2,4
+2021,26,0,0,25,24,22,1,2,4
+2022,27,1,0,26,25,23,1,2,4
+2023,27,1,0,26,25,23,1,2,4
+2024,27,1,0,26,25,23,1,2,4
+2025,27,1,0,26,25,23,1,2,4

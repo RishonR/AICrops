@@ -1,0 +1,1 @@
+source_file,raw_row_number,contract_symbol,trade_date,reason,raw_open,raw_high,raw_low,raw_close,raw_volume,previous_trade_date,previous_close,absolute_change_cents,relative_change,gap_calendar_days,stretch_start,stretch_length

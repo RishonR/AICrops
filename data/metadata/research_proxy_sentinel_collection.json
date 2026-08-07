@@ -1,0 +1,298 @@
+{
+  "artifacts": [
+    {
+      "bytes": 5355,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\iowa_2017.csv",
+      "season": 2017,
+      "sha256": "121b97761abc02622d00a28eb8110da9c25f39389e1c850ffa4e5dfc5cfe1293",
+      "state": "Iowa",
+      "state_fips": "19"
+    },
+    {
+      "bytes": 5006,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\illinois_2017.csv",
+      "season": 2017,
+      "sha256": "23a6eb2bacf3f89f9ec008d03017bf1e29337fa8ee0d9fd8b6b65ae0cfc4b1c9",
+      "state": "Illinois",
+      "state_fips": "17"
+    },
+    {
+      "bytes": 5663,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\nebraska_2017.csv",
+      "season": 2017,
+      "sha256": "d34b7e7dc6930590c8788f9aa73d1b0418a1b553d4cecfd41504011eb304e9b2",
+      "state": "Nebraska",
+      "state_fips": "31"
+    },
+    {
+      "bytes": 5478,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\minnesota_2017.csv",
+      "season": 2017,
+      "sha256": "fe7f7823a3e69dadbbc5adcceb2d92c4a16df4ef4fffaea8a1b7e0ec00494150",
+      "state": "Minnesota",
+      "state_fips": "27"
+    },
+    {
+      "bytes": 5564,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\iowa_2018.csv",
+      "season": 2018,
+      "sha256": "ed0055281c2c2254a92bf7d34c9414c84d6b9c3b42054d94ac2f7ccf6dfd8325",
+      "state": "Iowa",
+      "state_fips": "19"
+    },
+    {
+      "bytes": 5878,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\illinois_2018.csv",
+      "season": 2018,
+      "sha256": "7fceb6b51c7c53d851307ae309efe07ec2aac49ed2b5bea746c196ebf42c1950",
+      "state": "Illinois",
+      "state_fips": "17"
+    },
+    {
+      "bytes": 5678,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\nebraska_2018.csv",
+      "season": 2018,
+      "sha256": "68ae1611f40df152ba0d639cb788d6693c6f32b2e9aebe95f45311ec05e23722",
+      "state": "Nebraska",
+      "state_fips": "31"
+    },
+    {
+      "bytes": 5914,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\minnesota_2018.csv",
+      "season": 2018,
+      "sha256": "66fea76da20c7480e73e94341a851add5aef62fc6559347a4d6b8cb0b6040d46",
+      "state": "Minnesota",
+      "state_fips": "27"
+    },
+    {
+      "bytes": 5775,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\iowa_2019.csv",
+      "season": 2019,
+      "sha256": "0a066b466517cd40efe8e01a785467782a3aef146ed71d8f8e7572dcc1c88701",
+      "state": "Iowa",
+      "state_fips": "19"
+    },
+    {
+      "bytes": 5882,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\illinois_2019.csv",
+      "season": 2019,
+      "sha256": "fec06a89c671cde527c786b552d0104027f90286e70f0fe7c0a4dde47623d852",
+      "state": "Illinois",
+      "state_fips": "17"
+    },
+    {
+      "bytes": 5883,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\nebraska_2019.csv",
+      "season": 2019,
+      "sha256": "ecc3871652a67f2d73203f66f158c6fe68d56419349defb604d6996f37fdb1c5",
+      "state": "Nebraska",
+      "state_fips": "31"
+    },
+    {
+      "bytes": 5906,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\minnesota_2019.csv",
+      "season": 2019,
+      "sha256": "96113ad5ef5a81fab71b4befece9a172efaa2cb8a871abcb4cb0ab028b3f2af2",
+      "state": "Minnesota",
+      "state_fips": "27"
+    },
+    {
+      "bytes": 5782,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\iowa_2020.csv",
+      "season": 2020,
+      "sha256": "2c01e56ab4170e88d204cea7e1ca3cd7a37b364b110a86d452229aa83ffc95ef",
+      "state": "Iowa",
+      "state_fips": "19"
+    },
+    {
+      "bytes": 5874,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\illinois_2020.csv",
+      "season": 2020,
+      "sha256": "b26410b73650d2f615273ccf96c187ec8ea4d0d7211ddaf8b099658d4dccf298",
+      "state": "Illinois",
+      "state_fips": "17"
+    },
+    {
+      "bytes": 5892,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\nebraska_2020.csv",
+      "season": 2020,
+      "sha256": "dd522268a5fb39f88f8a331675f9e7ef0af5fdc6de951f62385f457d84d3e054",
+      "state": "Nebraska",
+      "state_fips": "31"
+    },
+    {
+      "bytes": 5918,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\minnesota_2020.csv",
+      "season": 2020,
+      "sha256": "ac8f5c5f85b90da2e6538a29f38016a53cab1f858b3739ecdd22b02f696e25dc",
+      "state": "Minnesota",
+      "state_fips": "27"
+    },
+    {
+      "bytes": 5773,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\iowa_2021.csv",
+      "season": 2021,
+      "sha256": "f3d4d007136d73a58e26fb0fe5dffa051ed4c95829ac608ee1fcc696bf217702",
+      "state": "Iowa",
+      "state_fips": "19"
+    },
+    {
+      "bytes": 5884,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\illinois_2021.csv",
+      "season": 2021,
+      "sha256": "6af6bc1d83e341739fb7168e82cbbc5cb36be9fd995e48a54386c092c119906e",
+      "state": "Illinois",
+      "state_fips": "17"
+    },
+    {
+      "bytes": 5885,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\nebraska_2021.csv",
+      "season": 2021,
+      "sha256": "a3a46bc2eaa3e3be95e2a75d1177291969000d6ab66f1e1276aa45897b8342ff",
+      "state": "Nebraska",
+      "state_fips": "31"
+    },
+    {
+      "bytes": 5916,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\minnesota_2021.csv",
+      "season": 2021,
+      "sha256": "f5c5cc9aa285827298d0a1be63c9a55ec41d57722a2c054f39cf2112944c717f",
+      "state": "Minnesota",
+      "state_fips": "27"
+    },
+    {
+      "bytes": 5777,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\iowa_2022.csv",
+      "season": 2022,
+      "sha256": "e2446064823a7a1f5794d375d5f31df0e0f18a4d539b06b6676be55fdffa2865",
+      "state": "Iowa",
+      "state_fips": "19"
+    },
+    {
+      "bytes": 5874,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\illinois_2022.csv",
+      "season": 2022,
+      "sha256": "96ab038c9a97b4eb7e64196c0cf4edcce728e1960949d7776cee3d9b7eaf1a9e",
+      "state": "Illinois",
+      "state_fips": "17"
+    },
+    {
+      "bytes": 5897,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\nebraska_2022.csv",
+      "season": 2022,
+      "sha256": "a3960c3b57f9eb3564bf918a301ad884d09b666fefc038eda65b016e99d9f449",
+      "state": "Nebraska",
+      "state_fips": "31"
+    },
+    {
+      "bytes": 5913,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\minnesota_2022.csv",
+      "season": 2022,
+      "sha256": "ddeb15e68dd9d043d6a8c854fcff83b20157f6a989c4d6debad00d3799d4cbb2",
+      "state": "Minnesota",
+      "state_fips": "27"
+    },
+    {
+      "bytes": 5776,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\iowa_2023.csv",
+      "season": 2023,
+      "sha256": "cbb8c4c4ee1bd4b8afd5741dd252b183d15ee62623f8112d2d1ff14801258b27",
+      "state": "Iowa",
+      "state_fips": "19"
+    },
+    {
+      "bytes": 5875,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\illinois_2023.csv",
+      "season": 2023,
+      "sha256": "d27ce12c43f2a24c777e31f85f59938c44bb856fb33e4a98ecb15954e87b5764",
+      "state": "Illinois",
+      "state_fips": "17"
+    },
+    {
+      "bytes": 5885,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\nebraska_2023.csv",
+      "season": 2023,
+      "sha256": "e3231f25320005d7221dca00d62d1b8656ca77ce12dc87ed6a8c6feb09557fd9",
+      "state": "Nebraska",
+      "state_fips": "31"
+    },
+    {
+      "bytes": 5701,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\minnesota_2023.csv",
+      "season": 2023,
+      "sha256": "510eafc62c6bf66b8bf472972fccf8fd4557a7a4ba29b6d23143e2ea3ce454fe",
+      "state": "Minnesota",
+      "state_fips": "27"
+    },
+    {
+      "bytes": 5768,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\iowa_2024.csv",
+      "season": 2024,
+      "sha256": "d60759354baa43745a6c5d54b1fae8e78d1c8a482f53a3c9555e0736d3b481bb",
+      "state": "Iowa",
+      "state_fips": "19"
+    },
+    {
+      "bytes": 5665,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\illinois_2024.csv",
+      "season": 2024,
+      "sha256": "fa446b073b54b3fc25d16614d7f5f74132521237c9be91853a2b9aec579dc52f",
+      "state": "Illinois",
+      "state_fips": "17"
+    },
+    {
+      "bytes": 5899,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\nebraska_2024.csv",
+      "season": 2024,
+      "sha256": "23341bafbaac61f8cbd30aba4de421dad3d05839a16c0217e45839a9e3d44eb7",
+      "state": "Nebraska",
+      "state_fips": "31"
+    },
+    {
+      "bytes": 5926,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\minnesota_2024.csv",
+      "season": 2024,
+      "sha256": "fc04934749cc413140c8744fdc30ac2fcf8351504b9a6a34f8dcb4042166dc17",
+      "state": "Minnesota",
+      "state_fips": "27"
+    },
+    {
+      "bytes": 5568,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\iowa_2025.csv",
+      "season": 2025,
+      "sha256": "27416c0f5f32258c91a2b88cbb4a6d0814c07210d209bedb5f9ea013443fe1e1",
+      "state": "Iowa",
+      "state_fips": "19"
+    },
+    {
+      "bytes": 5660,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\illinois_2025.csv",
+      "season": 2025,
+      "sha256": "5db415f60e0a1aad226443b5fee2b08f85f23d66003137a2fb403e31a5cf9259",
+      "state": "Illinois",
+      "state_fips": "17"
+    },
+    {
+      "bytes": 5681,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\nebraska_2025.csv",
+      "season": 2025,
+      "sha256": "7f0b3cd3a96094db3d683b5ecf375de1b88f4803dfbc601222ec23118c0677c1",
+      "state": "Nebraska",
+      "state_fips": "31"
+    },
+    {
+      "bytes": 5710,
+      "path": "C:\\Users\\Agents\\AICrops\\data\\features\\sentinel_state_weekly\\minnesota_2025.csv",
+      "season": 2025,
+      "sha256": "d1a00c6927485f9b8172cf8cd9bf4f378406873675ced8a7883117c9868fc62d",
+      "state": "Minnesota",
+      "state_fips": "27"
+    }
+  ],
+  "availability_status": "retrospective_current_archive_not_realtime",
+  "collection": "COPERNICUS/S2_SR_HARMONIZED",
+  "config_sha256": "585ab7b1ee8744e15e04da33d6f804a75238f5361b765e39045c6fa6a7b0eefd",
+  "failures": [],
+  "mask_policy": "prior_year_cdl_corn_class_1",
+  "scale_meters": 1000
+}

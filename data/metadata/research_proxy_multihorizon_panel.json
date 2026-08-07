@@ -1,0 +1,13 @@
+{
+  "config_sha256": "585ab7b1ee8744e15e04da33d6f804a75238f5361b765e39045c6fa6a7b0eefd",
+  "official_settlement": false,
+  "rows": 1446,
+  "rows_by_horizon": {
+    "1": 299,
+    "3": 298,
+    "5": 295,
+    "10": 286,
+    "20": 268
+  },
+  "scientific_status": "preliminary_conventional_only_no_satellite_not_paper_result"
+}

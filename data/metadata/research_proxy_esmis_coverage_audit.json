@@ -1,0 +1,81 @@
+{
+  "by_season": {
+    "2017": {
+      "first_report_date": "2017-05-30",
+      "last_report_date": "2017-10-30",
+      "records": 88,
+      "reports": 22,
+      "unmatched_planner_weeks": 13
+    },
+    "2018": {
+      "first_report_date": "2018-05-29",
+      "last_report_date": "2018-10-22",
+      "records": 88,
+      "reports": 22,
+      "unmatched_planner_weeks": 13
+    },
+    "2019": {
+      "first_report_date": "2019-06-10",
+      "last_report_date": "2019-11-04",
+      "records": 88,
+      "reports": 22,
+      "unmatched_planner_weeks": 13
+    },
+    "2020": {
+      "first_report_date": "2020-05-26",
+      "last_report_date": "2020-10-19",
+      "records": 88,
+      "reports": 22,
+      "unmatched_planner_weeks": 13
+    },
+    "2021": {
+      "first_report_date": "2021-06-01",
+      "last_report_date": "2021-10-18",
+      "records": 84,
+      "reports": 21,
+      "unmatched_planner_weeks": 14
+    },
+    "2022": {
+      "first_report_date": "2022-06-06",
+      "last_report_date": "2022-10-17",
+      "records": 80,
+      "reports": 20,
+      "unmatched_planner_weeks": 15
+    },
+    "2023": {
+      "first_report_date": "2023-05-30",
+      "last_report_date": "2023-10-16",
+      "records": 84,
+      "reports": 21,
+      "unmatched_planner_weeks": 14
+    },
+    "2024": {
+      "first_report_date": "2024-06-03",
+      "last_report_date": "2024-10-15",
+      "records": 80,
+      "reports": 20,
+      "unmatched_planner_weeks": 15
+    },
+    "2025": {
+      "first_report_date": "2025-05-27",
+      "last_report_date": "2025-09-29",
+      "records": 76,
+      "reports": 19,
+      "unmatched_planner_weeks": 15
+    }
+  },
+  "interpretation": "Planner spans April-November; unmatched weeks are candidate schedule gaps and are not automatically provider failures. Panel uses only successfully archived dated reports.",
+  "publication_status": "requires explicit sample-selection disclosure",
+  "record_count": 756,
+  "report_count": 189,
+  "source": "usda_esmis_crop_progress_archived_text",
+  "unmatched_by_month": {
+    "03": 2,
+    "04": 39,
+    "05": 32,
+    "06": 1,
+    "07": 1,
+    "10": 14,
+    "11": 36
+  }
+}

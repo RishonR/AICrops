@@ -1,0 +1,5 @@
+column_name,missing_count,row_count
+lagged_return_1w,9,242
+lagged_return_2w,18,242
+lagged_return_4w,36,242
+rolling_volatility_4w,36,242

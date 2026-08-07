@@ -1,0 +1,10 @@
+daily_rows=6695
+weekly_origins=242
+valid_1w_targets=233
+valid_2w_targets=224
+valid_4w_targets=206
+leakage_checks=pass
+lineage=pass
+blocked_features=preserved
+no_phase3_outputs=true
+PHASE2_FUTURES_PANEL_VALIDATION=PASS

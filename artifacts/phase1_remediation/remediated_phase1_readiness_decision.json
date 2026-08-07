@@ -1,0 +1,42 @@
+{
+  "approval_date": "2026-08-07",
+  "approver": "user",
+  "authorization_reason": "Approved combined-evidence amendment is satisfied: provider settlement-adjustment semantics, broad exact validation, zero observed discrepancies, preserved integrity, and explicit archival/historical limitations.",
+  "authorized_close_field_name": "kinetick_settlement_adjusted_close",
+  "crop_years_independently_validated": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "exact_match_count": 27,
+  "new_reference_count": 18,
+  "nonzero_discrepancy_count": 0,
+  "original_phase1_status": "blocked",
+  "phase1_reference_count": 9,
+  "phase2_primary_panel_authorization": "pass",
+  "primary_december_contract_identity": "pass",
+  "primary_december_date_coverage": "pass_with_documented_limitations",
+  "primary_december_price_integrity": "pass",
+  "primary_december_settlement_validation": "pass_with_documented_limitations",
+  "protocol_amendment_status": "approved",
+  "protocol_amendment_version": "1.0.1-phase1b-settlement-amendment",
+  "provider_semantics_status": "pass_with_documented_limitations",
+  "reference_conflict_count": 0,
+  "results_viewed_before_approval": true,
+  "schema_version": 1,
+  "sealed_sample_size": 45,
+  "strata_independently_validated": [
+    "early_growing_season",
+    "high_volatility",
+    "holiday_adjacent_or_shortened_week",
+    "late_growing_season",
+    "mid_growing_season"
+  ],
+  "total_reference_count": 27,
+  "unresolved_reference_count": 18,
+  "user_approval_required": false,
+  "validation_requirement_status": "pass_under_approved_combined_evidence_amendment"
+}

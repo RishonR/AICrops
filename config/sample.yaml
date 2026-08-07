@@ -1,0 +1,15 @@
+# Bounded offline/sample configuration. Network adapters remain opt-in.
+run_mode: sample
+study:
+  states:
+    - Iowa
+    - Illinois
+    - Nebraska
+    - Minnesota
+  start_year: 2024
+  end_year: 2024
+  observation_frequency: weekly
+  forecast_horizons: [1, 5, 10, 20]
+paths:
+  data_root: ../data
+  experiment_root: ../experiments

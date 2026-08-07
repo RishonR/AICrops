@@ -1,0 +1,85 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aicrops"
+version = "0.1.0"
+description = "Reproducible geospatial forecasting research for corn futures."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "AICrops contributors" }]
+dependencies = [
+  "numpy>=2.0,<2.5",
+  "pandas>=2.2,<4",
+  "PyYAML>=6.0,<7",
+  "scikit-learn>=1.5,<2",
+  "pypdf>=5,<7",
+  "python-dotenv>=1.0,<2",
+  "requests>=2.32,<3",
+  "pyarrow>=18,<24",
+]
+
+[project.optional-dependencies]
+geo = [
+  "earthengine-api>=1.5,<2",
+  "geemap>=0.36,<1",
+  "geopandas>=1.0,<2",
+  "rasterio>=1.4,<2",
+]
+modeling = [
+  "xgboost>=2,<4",
+  "lightgbm>=4,<5",
+]
+embeddings = [
+  "torch>=2.5,<3",
+  "transformers>=4.48,<6",
+  "torchvision>=0.20,<1",
+  "Pillow>=10,<12",
+]
+viz = [
+  "matplotlib>=3.9,<4",
+  "seaborn>=0.13,<1",
+  "shap>=0.46,<1",
+]
+dev = [
+  "mypy>=1.13,<2",
+  "pytest>=8.3,<9",
+  "ruff>=0.8,<1",
+  "types-PyYAML>=6.0.12,<7",
+  "pandas-stubs>=2.2.3,<3",
+  "scikit-learn-stubs>=0.0.3,<1",
+]
+geospatial = [
+    "earthengine-api>=1.7.35",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aicrops"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+  "network: requires authenticated external network services",
+  "hardware: requires an optional hardware backend",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src/aicrops"]
+mypy_path = ["src"]
+explicit_package_bases = true
+warn_unused_configs = true
+warn_return_any = true
+warn_unused_ignores = true
+strict = true
