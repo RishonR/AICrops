@@ -1,0 +1,106 @@
+{
+  "approved_phase1_amendment_version": "1.0.1-phase1b-settlement-amendment",
+  "base_protocol_version": "1.0.0-phase0",
+  "current_frozen_geography": [
+    "Iowa",
+    "Illinois",
+    "Nebraska",
+    "Minnesota"
+  ],
+  "hard_boundaries": {
+    "amendment_approved": false,
+    "no_model_training": true,
+    "no_satellite_processing": true,
+    "no_significance_testing": true,
+    "no_target_return_selection": true,
+    "no_target_return_weight_fitting": true,
+    "no_weather_processing": true,
+    "phase3_started": false,
+    "user_approval_required": true
+  },
+  "phase": "pre_phase3_global_scope_review",
+  "prior_phase_manifest_hashes": {
+    "phase0": "ae1686b582b7d786cfba62743f76c58785c57bcbcddc5885196a870db6826d61",
+    "phase1": "7ccde334a8ea00ce695af5d3d1a78dd1644e724a8b39e735c5d1b0a0cad74384",
+    "phase1b": "51102dce85561b6f59c32206f2c6e9dc5e43974d752b0ef293b9d521238002cd",
+    "phase2": "947a2f74f311907b3cfe721c3bc486c5ea70096d5ad414838af2172786e2e318"
+  },
+  "proposed_US_top10": [
+    "Iowa",
+    "Illinois",
+    "Nebraska",
+    "Minnesota",
+    "Indiana",
+    "South Dakota",
+    "Kansas",
+    "Ohio",
+    "Wisconsin",
+    "Missouri"
+  ],
+  "provisional_global_geographies": [
+    "United States",
+    "China",
+    "Brazil",
+    "European Union",
+    "Argentina",
+    "Ukraine"
+  ],
+  "repository_branch": "research",
+  "repository_head": "75605222323c684aba04b86afd4cfcd6c7011578",
+  "review_file_hashes": {
+    "artifacts/global_scope_review/computational_feasibility.md": "c7abfd5eb6c8b71708bdcccd1ac5ac5ca2e6cf2a34fc9a0bf4ed680ed1853659",
+    "artifacts/global_scope_review/crop_calendar_design.md": "6d423f792f324bf6e96c3e07057dc62ca3efbbbac7b5aff3c5f37c255cc27216",
+    "artifacts/global_scope_review/design_comparison.md": "89ff634c967c83ef0f932c91d05ac36ba68e02d5a0f96994b4aaba29995f853c",
+    "artifacts/global_scope_review/dimensionality_budget.md": "6e353a515b3115a4365af8a9a8f478d0dbddb0720c8011e06a4318c43c6977d8",
+    "artifacts/global_scope_review/global_control_framework.md": "08c7da631fd3f1e3bc6605668cb6ef841e11b40aad9390cec85ecf171411420a",
+    "artifacts/global_scope_review/global_corn_crop_calendars.csv": "8f7a83818195fee0067a910005c5fd0559c45f526aef8bd0ecf99d9affe10543",
+    "artifacts/global_scope_review/global_corn_market_inventory.csv": "b5e5a56481e3526f99d489513826a6587e803427e2e494a0c8ee22361cd84b36",
+    "artifacts/global_scope_review/global_maize_mask_feasibility.csv": "650b60c87ce1e964828a8de751ab69253a4a0e778bc4f6892d03f249090dbbf1",
+    "artifacts/global_scope_review/global_maize_mask_report.md": "3b79cc8979c4153d2396f11474e586e15874b952d27a4cb89750d52a45a1c348",
+    "artifacts/global_scope_review/global_scope_review_report.md": "fc7149b4ca16577328974bc744c38d02b2ec542bd81e44694ee1e2c57ca4aa44",
+    "artifacts/global_scope_review/international_subregions.csv": "6aa37d195e1f6435b24cca1b3ad563b718ad13ee604f16f970b1e7465c9f8544",
+    "artifacts/global_scope_review/market_relevance_framework.md": "41c79613a99670f66d5a3e72535a68a32e06fde001c6baad57594722edbcf58c",
+    "artifacts/global_scope_review/pre_review_verification.txt": "51e2529ce7115f132b32eff2ffd0efa95345c591f428b34d00707a611071517b",
+    "artifacts/global_scope_review/proposed_selection_rule.yaml": "9cbc30b49d09bd49e21f6f3cfb65a7892747fb976c746c30bda248d92fce2e24",
+    "artifacts/global_scope_review/recommended_global_design.md": "e279f2553901beb295226aeec7d2a9e0073b19c695a4407c4d9c3287ad811568",
+    "artifacts/global_scope_review/region_feasibility_matrix.csv": "7802611dd7cfb561c3033d7c3302f8c96826bf86b2e3041488e68d223d9d7542",
+    "artifacts/global_scope_review/satellite_sampling_framework.md": "b87981804ffa40908c8d35583cf95db07bc3918734b4bf00382b0c606fee25e2",
+    "artifacts/global_scope_review/us_corn_state_coverage.csv": "948f6ceb833dcf6371e2da7e47ecd4ea77254634ee967afaa4f6511e12e24648",
+    "artifacts/global_scope_review/weight_learning_design.md": "87d7c6968c55ad91a22d3a28dfbdcd6a5e3de354e7775afa5f24aad04b17b5be",
+    "configs/global_scope_amendment_PROPOSED.yaml": "28e6f32f5efcd6d7b70528335239864d8f468437988d92dffcee96a2c6bd9058",
+    "docs/protocol_amendments/global_geography_and_weighting_amendment_PROPOSED.md": "8d301cb70f197e5b0a0f1012b56e77a16c2561e4989dec38602fc4ac41a5ca4b",
+    "scripts/build_global_scope_review.py": "31b9827ca7b7d2e04231cb68d568f93362d9afd67f6899871aac965519d9950b",
+    "scripts/validate_global_scope_review.py": "bd70ec35149fca64d337485938459dbc59d9e03120550c72f704137e6876ec92"
+  },
+  "schema_version": 1,
+  "selection_metrics": {
+    "US_top10_2015_share": 0.8285828939480185,
+    "US_top15_2015_share": 0.9236090820823284,
+    "US_top4_2015_share": 0.5616894923520708,
+    "export_threshold": 0.8,
+    "production_threshold": 0.7,
+    "revised_feasibility_TY_export_share": 0.8523297084,
+    "revised_feasibility_TY_import_share": 0.1463769227,
+    "revised_feasibility_production_share": 0.7813835462
+  },
+  "status": "PROPOSED_UNAPPROVED",
+  "table_counts": {
+    "US_state_rows": 41,
+    "international_subregion_rows": 15,
+    "market_inventory_countries": 19,
+    "market_inventory_rows": 171,
+    "market_inventory_years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "region_feasibility_rows": 15
+  },
+  "validation_command": "uv run python scripts/validate_global_scope_review.py"
+}

@@ -1,0 +1,100 @@
+schema_version: 1
+amendment_id: global_geography_and_weighting
+status: PROPOSED_UNAPPROVED
+base_protocol_version: 1.0.0-phase0
+approved_phase1_amendment_version: 1.0.1-phase1b-settlement-amendment
+selection_rule:
+  source: USDA FAS PSD December 2016 archived snapshot
+  baseline_marketing_years: [2013, 2014, 2015]
+  method: union_of_cumulative_production_and_standardized_TY_export_rules
+  target_outcomes_permitted: false
+countries:
+  provisional_pending_december_2016_replay:
+    - United States
+    - China
+    - Brazil
+    - European Union
+    - Argentina
+    - Ukraine
+US_states:
+  primary_expanded: [Iowa, Illinois, Nebraska, Minnesota, Indiana, South Dakota, Kansas, Ohio, Wisconsin, Missouri]
+  original_robustness: [Iowa, Illinois, Nebraska, Minnesota]
+subregions:
+  source: artifacts/global_scope_review/international_subregions.csv
+  EU_rule: never treat the EU as one homogeneous satellite region; use frozen France/Romania producing strata
+production_threshold: 0.70
+export_threshold: 0.80
+mask_requirements:
+  US_primary: prior-year USDA CDL Corn class
+  foreign_primary: frozen pre-study crop-specific static maize-density support; MapSPAM 2010 candidate
+  generic_cropland_is_maize_mask: false
+  post_origin_maps_primary: false
+  annual_products: sensitivity only unless historical availability and license pass
+crop_calendar_rules:
+  alignment: crop_stage_not_calendar_week
+  required_fields: [crop_season_id, days_since_typical_planting, fraction_of_growing_season, crop_stage_bin]
+  Brazil_cycles: [first_crop, safrinha]
+  Argentina_cycles: [early, late]
+  China_cycles: [northeast_spring, north_china_plain_summer, southwest_mixed]
+sampling_rules:
+  density_role: spatial sampling and within-region aggregation only
+  strata: [producing_subregion, maize_density_quantile, spatial_tile]
+  ordinary_indices: broad server-side aggregation preferred; deterministic probability sample only if bounded compute pilot requires
+  Prithvi: deterministic repeated patch sites; minimum per stratum plus square-root maize-area allocation and cap
+  patch_count_selection: target-blind cloud-coverage/variance/compute pilot only
+fixed_weight_rules:
+  primary: fixed December-2016-vintage 2013-2015 mean shares
+  production_and_export_separate: true
+  realized_2017_2025_values_allowed: false
+  equal_weight_sensitivity: true
+  lagged_annual: secondary only after as-of release ledger
+learned_weight_policy:
+  status: exploratory_secondary
+  form: softmax(log(w0) + delta)
+  training_fold_only: true
+  max_abs_delta: log(1.5)
+  strong_regularization: true
+  may_select_regions: false
+weather_scope:
+  common_candidate: ERA5-Land
+  stage_alignment: true
+  as_of_limitations_must_be_documented: true
+satellite_scope:
+  common_candidate: NASA HLS v2 surface reflectance
+  direct_Sentinel2_SR_2017_2018_warning: global L2 coverage incomplete
+  full_archive_processing_authorized: false
+M2_changes:
+  max_new_features: 16
+  add: [release-timed WASDE/PSD world production, ending stocks, stocks-to-use, U.S. exports, competitor exports, major-import demand, selected-region weather]
+M3_changes:
+  max_satellite_features: 32
+  retain_country_identity: true
+  global_summaries: [GLOBAL_PRODUCTION_CONDITION, GLOBAL_EXPORTER_CONDITION]
+M4_changes:
+  max_embedding_components: 24
+  all_pixel_embeddings: prohibited
+  stratified_patch_sampling: required
+robustness_design:
+  - original four-state subset
+  - expanded U.S. top-10
+  - selective global
+  - leave-one-country-out
+  - leave-one-region-out
+  - crop-stage ablation
+  - production aggregate ablation
+  - exporter aggregate ablation
+blocked_items:
+  - Phase 3 weather outputs
+  - Phase 4 satellite outputs
+  - Prithvi embedding extraction
+  - M0-M4 training
+  - predictive performance
+  - statistical significance
+  - target-return-driven selection or weights
+preconditions:
+  - freeze and checksum December 2016 PSD snapshot and replay selection
+  - audit rights and exact masks for every selected region
+  - run target-blind HLS/Sentinel metadata coverage pilot before Phase 4
+  - approve this amendment explicitly
+user_approval_required: true
+approved: false

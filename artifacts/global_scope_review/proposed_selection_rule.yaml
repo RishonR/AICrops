@@ -1,0 +1,32 @@
+schema_version: 1
+status: proposed_unapproved
+selection_information_cutoff: '2016-12-31'
+selection_source_required: USDA_FAS_PSD_December_2016_archived_snapshot
+selection_source_current_status: required_snapshot_not_yet_sealed
+production_threshold: 0.70
+export_threshold: 0.80
+selection_rule:
+  production: select descending geographies until cumulative three_year_mean_2013_2015 production_share reaches_or_exceeds 0.70
+  exporters: select descending geographies until cumulative three_year_mean_2013_2015 TY_export_share reaches_or_exceeds 0.80
+  union: include the union of production and exporter selections
+  minimum_history: at least 2 of 3 pre-study marketing years
+  outcome_prohibition: no futures returns, model scores, correlations, or significance tests
+  feasibility_gate: each admitted satellite region requires crop-specific annual support or a frozen pre-study static maize-density support plus at least two producing strata
+provisional_current_revised_feasibility_result:
+  warning: not timing-safe for final selection; must be rerun from December 2016 vintage
+  geographies: [United States, China, Brazil, European Union, Argentina, Ukraine]
+  production_share: 0.7813835462
+  TY_export_share: 0.8523297084
+  TY_import_share: 0.1463769227
+US_state_rule:
+  source: USDA NASS Crop Production Annual Summary released 2016-01-12
+  statistic: 2015 corn_for_grain_production_1000_bushels
+  rule: top 10 states
+  coverage: 0.8285828939
+  states: [Iowa, Illinois, Nebraska, Minnesota, Indiana, South Dakota, Kansas, Ohio, Wisconsin, Missouri]
+robustness:
+  original_four_states: [Iowa, Illinois, Nebraska, Minnesota]
+  expanded_US_only: required
+  top_12_and_top_15_US: secondary
+user_approval_required: true
+phase3_authorized: false
