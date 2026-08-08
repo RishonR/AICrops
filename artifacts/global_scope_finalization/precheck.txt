@@ -1,0 +1,34 @@
+AICROPS GLOBAL-SCOPE FINALIZATION PRECHECK
+captured_at_local=2026-08-07T17:37:44-05:00
+repository_root=C:\Users\Agents\AICrops
+branch=research
+head=e2cb8cc8fcd34411f086f7f777e421b2cbda93df
+initial_worktree=clean
+initial_porcelain_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+GOVERNING_FILES_READ_COMPLETELY
+- docs/frozen_research_protocol.md
+- configs/research_protocol.yaml
+- docs/protocol_amendments/phase1_settlement_validation_amendment_APPROVED.md
+- docs/protocol_amendments/global_geography_and_weighting_amendment_PROPOSED.md
+- configs/global_scope_amendment_PROPOSED.yaml
+- all 21 files in artifacts/global_scope_review/
+
+INVARIANCE_PRECHECK
+- global_scope_review_manifest_replay=PASS
+- phase0_manifest_identity=PASS
+- phase1_manifest_identity=PASS
+- phase1_remediation_manifest_identity=PASS
+- phase2_manifest_identity=PASS
+- original_global_scope_manifest_sha256=bdc9cc02d5b31958c480924096027b406da3bd4c6d6f4d090ef13dfa7157d9ce
+
+HARD_BOUNDARIES
+- no Phase 3 execution
+- no authoritative weather processing
+- no authoritative satellite processing
+- no Prithvi extraction
+- no predictive model training or scoring
+- no target-return correlations
+- no futures outcomes used for selection
+- no sealed prior-phase artifact modification
+- original global-scope proposal and packet preserved as audit history

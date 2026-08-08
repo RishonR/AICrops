@@ -1,0 +1,46 @@
+schema_version: 1
+snapshot_of: configs/global_scope_amendment_v3_APPROVED.yaml
+protocol_version: 1.0.2-global-scope-v3
+status: APPROVED
+approver: user
+approval_date: "2026-08-07"
+primary_satellite_tests:
+  us_top10:
+    status: primary_confirmatory
+    activation: unconditional
+  selective_global:
+    status: conditional_co_primary
+    activation_gate: foreign_satellite_feasibility_gate
+failure_behavior:
+  selective_global: secondary_or_exploratory
+primary_horizons: [1, 2, 4]
+multiplicity:
+  correction: Holm_family_wise_error_rate
+  if_global_activated:
+    primary_family_size: 6
+  otherwise:
+    primary_family_size: 3
+global_economic_universe: [United States, China, Brazil, European Union, Argentina, Ukraine]
+frozen_coverage:
+  production: 0.7803987966835623
+  ty_exports: 0.8555945778048374
+foreign_gate_thresholds:
+  minimum_active_stage_week_coverage: 0.80
+  maximum_consecutive_missing_vegetative_or_reproductive_weeks: 4
+  minimum_retained_static_maize_support_weight: 0.70
+required_robustness:
+  original_four_states: [Iowa, Illinois, Nebraska, Minnesota]
+dimensionality_limits:
+  global_M2_additions: 16
+  M3_satellite_increment: 32
+  M4_reduced_embedding_block: 24
+  maximum_new_non_market_variables_confirmatory_fit: 48
+hard_boundaries:
+  phase3_started: false
+  authoritative_weather_processed: false
+  authoritative_satellite_processed: false
+  satellite_features_produced: false
+  Prithvi_embeddings_extracted: false
+  predictive_models_trained: false
+  predictive_metrics_calculated: false
+  significance_tests_calculated: false

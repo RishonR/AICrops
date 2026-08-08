@@ -1,0 +1,56 @@
+{
+  "approval_date": "2026-08-07",
+  "approver": "user",
+  "file_hashes": {
+    "artifacts/global_scope_v3_approval/approval_record.md": "4ceab7c610d8427632eba699b3b07f38a03e975a4e9780d8df8a4cfea27a64f6",
+    "artifacts/global_scope_v3_approval/methodology_delta.md": "677e615e5d94e2fc2870931f30135214de6d1bcc768a66b762105055c27cce8e",
+    "artifacts/global_scope_v3_approval/multiplicity_update.md": "96bb0463f04208becbd76c55a4b331d5e199cf307c89f318aada6035ee7b2a85",
+    "artifacts/global_scope_v3_approval/protocol_authority_snapshot.yaml": "169685ca4b99db2b0b903cc65d0eccf87e49d360a2d5a233d6adb46033c2fe09",
+    "artifacts/global_scope_v3_approval/validation_report.md": "2997c05752d1e166db4ebba45a70d1a2558ec2c20f62c34a210677bbe560aafe",
+    "configs/global_scope_amendment_v3_APPROVED.yaml": "a4823d6b05775347d1afaf286104d6a4133d94574d58ceca6bbc15f272dda255",
+    "configs/global_scope_amendment_v3_PROPOSED.yaml": "8b5cbdabe4d04c0a7f87c507323ad6ac1a3a83cdbc372fe0e67de886eb4eac43",
+    "docs/protocol_amendments/global_geography_and_weighting_amendment_v3_APPROVED.md": "33b87cd9f3dd262555186f29b199a99de55e8a922fbc8bbb2e0872eb0071b9c4",
+    "docs/protocol_amendments/global_geography_and_weighting_amendment_v3_PROPOSED.md": "35a90ccd55d33539b0f763ec53e6df18eee6eb5932b56c54b3ca95dcf4cbe1b1",
+    "scripts/validate_global_scope_v3_approval.py": "60987900609d65705f57b64ac4f7d6aab77e38460eabd3f23bbe403bbd3f094b"
+  },
+  "hard_boundaries": {
+    "Prithvi_embeddings_extracted": false,
+    "authoritative_satellite_processed": false,
+    "authoritative_weather_processed": false,
+    "phase3_started": false,
+    "predictive_metrics_calculated": false,
+    "predictive_models_trained": false,
+    "satellite_features_produced": false,
+    "significance_tests_calculated": false,
+    "target_return_correlations_inspected": false
+  },
+  "initial_repository_state_sha256": "c4bba39090d2d2cd485d9c980573b80c4adc6a1af2c39216ec04c43512c10d1d",
+  "methodology": {
+    "failed_global_gate": "secondary_or_exploratory",
+    "multiplicity": "Holm_family_wise_error_rate",
+    "primary_family_size_if_global": 6,
+    "primary_family_size_otherwise": 3,
+    "primary_horizons": [
+      1,
+      2,
+      4
+    ],
+    "selective_global": "conditional_co_primary",
+    "us_top10": "unconditional_primary_confirmatory"
+  },
+  "phase": "pre_phase3_global_scope_v3_methodology_approval",
+  "prior_manifest_hashes": {
+    "global_scope_finalization": "cb44bd27e7c0762fd17350712015e020654809b0d0400e14a4e0072f83de8d2a",
+    "global_scope_review": "bdc9cc02d5b31958c480924096027b406da3bd4c6d6f4d090ef13dfa7157d9ce",
+    "phase0": "ae1686b582b7d786cfba62743f76c58785c57bcbcddc5885196a870db6826d61",
+    "phase1": "7ccde334a8ea00ce695af5d3d1a78dd1644e724a8b39e735c5d1b0a0cad74384",
+    "phase1b": "51102dce85561b6f59c32206f2c6e9dc5e43974d752b0ef293b9d521238002cd",
+    "phase2": "947a2f74f311907b3cfe721c3bc486c5ea70096d5ad414838af2172786e2e318"
+  },
+  "protocol_version": "1.0.2-global-scope-v3",
+  "repository_branch": "research",
+  "repository_head": "e2cb8cc8fcd34411f086f7f777e421b2cbda93df",
+  "schema_version": 1,
+  "status": "APPROVED",
+  "validation_command": "uv run python scripts/validate_global_scope_v3_approval.py"
+}

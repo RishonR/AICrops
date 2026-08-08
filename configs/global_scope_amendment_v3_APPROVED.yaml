@@ -1,0 +1,197 @@
+schema_version: 1
+amendment_id: global_geography_and_weighting_v3
+protocol_version: 1.0.2-global-scope-v3
+status: APPROVED
+approved: true
+active: true
+approver: user
+approval_date: "2026-08-07"
+approval_record: explicit_user_approval_in_Hermes_before_Phase_3_and_before_predictive_modeling
+approved_proposal: configs/global_scope_amendment_v3_PROPOSED.yaml
+human_approved_amendment: docs/protocol_amendments/global_geography_and_weighting_amendment_v3_APPROVED.md
+base_protocol: configs/research_protocol.yaml
+preserved_history:
+  - configs/global_scope_amendment_PROPOSED.yaml
+  - configs/global_scope_amendment_v2_PROPOSED.yaml
+  - configs/global_scope_amendment_v3_PROPOSED.yaml
+change_class: methodological_classification
+change_scope: selective_global_satellite_experiment_status_and_conditional_multiplicity
+outcome_blind: true
+methodology_authority_active: true
+phase3_authorized_by_this_approval: false
+
+financial_target:
+  exchange: CBOT
+  commodity: Corn
+  maturity: individual_December_contracts
+  source: Kinetick_NinjaTrader
+  continuous_or_back_adjusted_substitution_prohibited: true
+
+primary_satellite_tests:
+  us_top10:
+    label: Primary Test A
+    status: primary_confirmatory
+    activation: unconditional
+    states: [Iowa, Illinois, Nebraska, Minnesota, Indiana, South Dakota, Kansas, Ohio, Wisconsin, Missouri]
+    pre_study_us_production_coverage_approx: 0.8286
+    preferred_annual_mask: USDA_CDL_Corn
+  selective_global:
+    label: Primary Test B
+    status: conditional_co_primary
+    activation_gate: foreign_satellite_feasibility_gate
+    activation_must_precede: M3_M4_outcome_modeling
+    geographies: [United States, China, Brazil, Argentina, Ukraine, approved_EU_producing_strata]
+    aggregate_EU_satellite_region_prohibited: true
+
+conditional_activation_rule:
+  if_gate_passes_before_outcome_modeling:
+    us_top10: primary_confirmatory
+    selective_global: co_primary_confirmatory
+  otherwise:
+    us_top10: primary_confirmatory
+    selective_global: secondary_or_exploratory
+  permitted_basis: data_quality_and_feasibility_only
+  prohibited_basis: [futures_returns, price_correlations, RMSE, significance, directional_accuracy, predictive_results]
+
+failure_behavior:
+  selective_global: secondary_or_exploratory
+  automatic: true
+  favorable_outcome_override_prohibited: true
+
+foreign_satellite_feasibility_gate:
+  execution_timing: before_any_M3_or_M4_outcome_modeling
+  region_requirements: [crop_map_quality, map_identity_and_checksum, reproducibility, satellite_catalogue_availability, temporal_coverage_2017_2025, active_stage_usable_observation_coverage, cloud_coverage, snow_coverage, spatial_representation, legal_and_access_status, bounded_compute_feasibility]
+  minimum_active_stage_week_coverage: 0.80
+  maximum_consecutive_missing_vegetative_or_reproductive_weeks: 4
+  minimum_retained_static_maize_support_weight: 0.70
+  activation_requirements:
+    - every admitted macrostratum passes every region requirement
+    - every selected foreign economic geography has prespecified qualifying representation
+    - at least two approved producing macrostrata per foreign economic geography where defined
+    - exact admitted set and exclusions sealed before outcome modeling
+  target_outcomes_permitted: false
+
+mask_semantics:
+  classes: [ANNUAL_CORN_MASK, PRESTUDY_STATIC_MAIZE_SUPPORT, GENERIC_CROPLAND_ONLY, UNUSABLE]
+  static_support_language: satellite condition of historically maize-intensive producing landscapes
+  static_support_annual_field_claim_prohibited: true
+  future_crop_map_backfill_prohibited: true
+  EU_economic_aggregate_retained: true
+  EU_homogeneous_satellite_region_prohibited: true
+
+global_economic_universe: [United States, China, Brazil, European Union, Argentina, Ukraine]
+frozen_psd_source:
+  vintage: USDA_FAS_PSD_2016_12
+  archive_sha256: df2d7f2629168fab415eed516defef402def560465b61cbaa69d13042a19bfaa
+  production_coverage: 0.7803987966835623
+  ty_export_coverage: 0.8555945778048374
+fixed_production_weights:
+  United States: 0.4571023009614346
+  China: 0.28465680025926327
+  Brazil: 0.10024846062439235
+  European Union: 0.08609743977530518
+  Argentina: 0.0361672248028519
+  Ukraine: 0.035727773576752726
+fixed_export_weights:
+  United States: 0.43020332834823566
+  Brazil: 0.2294842014828014
+  Ukraine: 0.16274367437380133
+  Argentina: 0.1532150987714675
+  European Union: 0.024240881465560884
+  China: 0.00011281555813327856
+weight_policy:
+  production_and_export_separate: true
+  fixed_pre_study_weights_confirmatory_primary: true
+  current_or_revised_PSD_recomputation_prohibited: true
+  learned_adjustment:
+    status: exploratory_only
+    form: softmax(log(w_i^0) + delta_i)
+    training_fold_only: true
+    maximum_absolute_delta: log(1.5)
+    strong_regularization: true
+    fixed_country_membership: true
+    test_or_future_data_prohibited: true
+
+primary_horizons: [1, 2, 4]
+multiplicity:
+  correction: Holm_family_wise_error_rate
+  if_global_activated:
+    primary_family: [us_top10_M3_vs_M2_1w, us_top10_M3_vs_M2_2w, us_top10_M3_vs_M2_4w, selective_global_M3_vs_M2_1w, selective_global_M3_vs_M2_2w, selective_global_M3_vs_M2_4w]
+    primary_family_size: 6
+  otherwise:
+    primary_family: [us_top10_M3_vs_M2_1w, us_top10_M3_vs_M2_2w, us_top10_M3_vs_M2_4w]
+    primary_family_size: 3
+  report_best_without_adjustment_prohibited: true
+  p_values_calculated_by_this_amendment: false
+
+required_robustness:
+  original_four_states: [Iowa, Illinois, Nebraska, Minnesota]
+  status: required_prespecified
+
+model_hierarchy:
+  M0: naive_baseline
+  M1: market_only
+  M2: [market, weather, seasonality, crop_stage_context, historically_available_global_public_agricultural_information]
+  M3: M2_plus_interpretable_satellite_information
+  M4: M2_plus_frozen_Prithvi_representations
+  primary_satellite_comparison: M3_vs_M2
+  M4_vs_M2_status: secondary_representation_comparison
+  model_training_authorized: false
+
+M2_global_controls:
+  maximum_additions: 16
+  permitted: [world_corn_production_expectations, ending_stock_expectations, stocks_to_use, major_exporter_production_and_export_expectations, major_importer_demand_expectations, selected_region_weather_after_separate_gate, latest_pre_origin_WASDE_PSD]
+  release_vintage_integrity_required: true
+  revised_hindsight_values_prohibited: true
+
+satellite_condition_framework:
+  families: [ABSOLUTE_CONDITION, EXPECTED_CONDITION, CONDITION_ANOMALY]
+  anomaly_definition: observed_condition_minus_expected_region_crop_season_crop_stage_condition
+  absolute_condition_retained: true
+  expectation_outer_training_years_only: true
+  training_rows_leave_one_crop_year_out: true
+  heldout_rows_training_expectation_only: true
+  full_sample_2017_2025_climatology_prohibited: true
+  minimum_eligible_training_crop_years: 3
+  smoothing_target_blind_and_fold_only: true
+
+placebos:
+  expected_condition_only: mandatory_later
+  same_region_same_stage_wrong_year: mandatory_later
+  within_region_stage_crop_year_shuffle: {status: mandatory_later, seed: 1729}
+  executed_by_this_amendment: false
+
+Prithvi:
+  encoder: frozen
+  end_to_end_finetuning_prohibited: true
+  dimensionality_reduction: training_fold_only
+  optional_embedding_centering: training_fold_only
+  expectation_group: region_x_crop_season_x_crop_stage
+  training_expectation: leave_one_training_year_out
+  embeddings_extracted_by_this_amendment: false
+
+crop_calendars:
+  global_US_calendar_imposition_prohibited: true
+  required_systems: [US_crop_season, China_regional_maize, Brazil_first_crop, Brazil_safrinha, Argentina_early_crop, Argentina_late_crop, Ukraine, EU_producing_strata, cross_calendar_year_crop_seasons]
+
+dimensionality_limits:
+  global_M2_additions: 16
+  M3_satellite_increment: 32
+  M4_reduced_embedding_block: 24
+  maximum_new_non_market_variables_confirmatory_fit: 48
+
+approval_timing:
+  after: [Phase_2_financial_target_construction, target_blind_global_scope_feasibility_research]
+  before: [authoritative_weather_processing, authoritative_satellite_processing, foreign_feasibility_gate_execution, M0_M1_M2_M3_M4_model_training, predictive_results, significance_testing]
+  futures_outcomes_used_for_global_co_primary_decision: false
+
+hard_boundaries:
+  phase3_started: false
+  authoritative_weather_processed: false
+  authoritative_satellite_processed: false
+  satellite_features_produced: false
+  Prithvi_embeddings_extracted: false
+  predictive_models_trained: false
+  predictive_metrics_calculated: false
+  significance_tests_calculated: false
+  target_return_correlations_inspected: false

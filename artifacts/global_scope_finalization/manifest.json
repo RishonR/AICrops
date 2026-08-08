@@ -1,0 +1,94 @@
+{
+  "design": {
+    "global_extension": "high_priority_secondary_subject_to_target_blind_gate",
+    "learned_reweighting": "exploratory_only",
+    "primary_satellite_geography": [
+      "Iowa",
+      "Illinois",
+      "Nebraska",
+      "Minnesota",
+      "Indiana",
+      "South Dakota",
+      "Kansas",
+      "Ohio",
+      "Wisconsin",
+      "Missouri"
+    ],
+    "required_robustness": [
+      "Iowa",
+      "Illinois",
+      "Nebraska",
+      "Minnesota"
+    ]
+  },
+  "file_hashes": {
+    "artifacts/global_scope_finalization/dec2016_psd_source_audit.md": "a53b1a8482a83753b4e70232ad724537c82c54adfc7aa6914192412cf85c1870",
+    "artifacts/global_scope_finalization/finalization_report.md": "57cd2af34b8db63ee0691c35bb04b4a0aa7e43c8cc28f8a513d6735c61a526cf",
+    "artifacts/global_scope_finalization/foreign_mask_gate.csv": "b19cd3c9fdccf15d9629d292c89d50a7f03cb638fcec9e8efee71a03bdb3e251",
+    "artifacts/global_scope_finalization/foreign_mask_policy.md": "d42dc821a7d68ceacf295a86f6ab796bbe7adb2990c59b7acb84ad12a7fc127f",
+    "artifacts/global_scope_finalization/frozen_export_weights.csv": "34a94a4369eb6673072a5f54739d7b9ba4b3b0974eae93785a6d010b3e40f488",
+    "artifacts/global_scope_finalization/frozen_global_selection.csv": "c10ca2342282b11e70055bd47f830ef468c834a0ac877b81171853153498f8b4",
+    "artifacts/global_scope_finalization/frozen_production_weights.csv": "222351dc98a614a8d3e122ef014ef9855a11048f82d554ba48885945c7c771e1",
+    "artifacts/global_scope_finalization/precheck.txt": "c3b1ce50b1af8ea2f871d1e2b889ceb74274453a9b171abf96e65cb5ef5f1b5c",
+    "artifacts/global_scope_finalization/revised_geographic_hierarchy.md": "434245ac60e46b99b4f07fae89bf393f219871cad5c4fb9356780e254fd8b8fe",
+    "artifacts/global_scope_finalization/satellite_normal_anomaly_design.md": "4c7cf68faa94719ad97ec99166d65686f2e6905af37367361ae0f8a5a95ec87a",
+    "artifacts/global_scope_finalization/satellite_placebo_design.md": "a5be2f6b61e27d7354caf9132bad93b132c6079ef21f5ec2e97068321cf65030",
+    "configs/global_scope_amendment_v2_PROPOSED.yaml": "d37008b32c99e5f7273cd96b36645020c045119ecea991839f0b1b96bd4b5dd0",
+    "docs/protocol_amendments/global_geography_and_weighting_amendment_v2_PROPOSED.md": "eae0dd9518218aafc4796ce6c8fdafc42ea8f1c7ac30751d2faaa7b1245a4791",
+    "scripts/build_global_scope_finalization.py": "7f9ec50e6747685cb4f0a22780b25ec0388b5888b061aee7dce0c8867f483f16",
+    "scripts/validate_global_scope_finalization.py": "a10aafe91dcb7f18e31fbc2be924ad4086ab30d6b362d21edb725991619e93f8"
+  },
+  "hard_boundaries": {
+    "amendment_approved": false,
+    "authoritative_satellite_processed": false,
+    "authoritative_weather_processed": false,
+    "futures_outcomes_used_for_selection": false,
+    "phase3_started": false,
+    "predictive_model_trained": false,
+    "predictive_performance_calculated": false,
+    "prithvi_embeddings_extracted": false,
+    "satellite_features_produced": false,
+    "target_return_correlations_inspected": false,
+    "user_approval_required": true
+  },
+  "original_global_scope_manifest_sha256": "bdc9cc02d5b31958c480924096027b406da3bd4c6d6f4d090ef13dfa7157d9ce",
+  "phase": "final_pre_phase3_global_scope_finalization",
+  "prior_phase_manifest_hashes": {
+    "phase0": "ae1686b582b7d786cfba62743f76c58785c57bcbcddc5885196a870db6826d61",
+    "phase1": "7ccde334a8ea00ce695af5d3d1a78dd1644e724a8b39e735c5d1b0a0cad74384",
+    "phase1_remediation": "51102dce85561b6f59c32206f2c6e9dc5e43974d752b0ef293b9d521238002cd",
+    "phase2": "947a2f74f311907b3cfe721c3bc486c5ea70096d5ad414838af2172786e2e318"
+  },
+  "repository_branch": "research",
+  "repository_head": "e2cb8cc8fcd34411f086f7f777e421b2cbda93df",
+  "schema_version": 1,
+  "selection": {
+    "baseline_market_years": [
+      2013,
+      2014,
+      2015
+    ],
+    "minimum_valid_years": 2,
+    "production_coverage": 0.7803987966835623,
+    "production_threshold": 0.7,
+    "ty_export_coverage": 0.8555945778048374,
+    "ty_export_threshold": 0.8,
+    "union": [
+      "United States",
+      "China",
+      "Brazil",
+      "European Union",
+      "Argentina",
+      "Ukraine"
+    ]
+  },
+  "source": {
+    "immutable_fallback_url": "https://web.archive.org/web/20250217083028id_/https://apps.fas.usda.gov/psdonline/downloads/archives/2016/12/psd_grains_pulses_csv.zip",
+    "last_modified_utc": "2016-12-09T17:05:49Z",
+    "name": "USDA FAS PSD December 2016 grains archive",
+    "official_url": "https://apps.fas.usda.gov/psdonline/downloads/archives/2016/12/psd_grains_pulses_csv.zip",
+    "sha256": "df2d7f2629168fab415eed516defef402def560465b61cbaa69d13042a19bfaa"
+  },
+  "status": "PROPOSED_UNAPPROVED",
+  "validation_command": "uv run python scripts/validate_global_scope_finalization.py"
+}

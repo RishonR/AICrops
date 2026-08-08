@@ -1,0 +1,171 @@
+schema_version: 1
+amendment_id: global-geography-weighting-v2
+status: PROPOSED_UNAPPROVED
+active: false
+created_at: '2026-08-07'
+information_cutoff: '2016-12-31'
+supersedes_if_approved: global-geography-weighting-v1-proposal
+prohibitions:
+  phase3_execution: true
+  authoritative_weather_processing: true
+  authoritative_satellite_processing: true
+  prithvi_extraction: true
+  model_training_or_scoring: true
+  target_return_correlation_inspection: true
+  outcome_based_geography_or_weight_selection: true
+primary_satellite_geography:
+  role: guaranteed_confirmatory_primary
+  authority: pre2017_usda_nass_top10_rule
+  approximate_us_production_coverage: 0.8286
+  states:
+    - {name: Iowa, fips: '19'}
+    - {name: Illinois, fips: '17'}
+    - {name: Nebraska, fips: '31'}
+    - {name: Minnesota, fips: '27'}
+    - {name: Indiana, fips: '18'}
+    - {name: South Dakota, fips: '46'}
+    - {name: Kansas, fips: '20'}
+    - {name: Ohio, fips: '39'}
+    - {name: Wisconsin, fips: '55'}
+    - {name: Missouri, fips: '29'}
+  mask: annual_usda_cdl_corn_where_available_under_frozen_protocol
+required_robustness:
+  role: prespecified_required
+  states: [Iowa, Illinois, Nebraska, Minnesota]
+required_geographic_comparisons:
+  - original_four_state_us
+  - primary_expanded_us_top10
+  - gate_passing_selective_global_extension
+global_economic_selection:
+  source_url: https://apps.fas.usda.gov/psdonline/downloads/archives/2016/12/psd_grains_pulses_csv.zip
+  immutable_fallback_url: https://web.archive.org/web/20250217083028id_/https://apps.fas.usda.gov/psdonline/downloads/archives/2016/12/psd_grains_pulses_csv.zip
+  source_sha256: df2d7f2629168fab415eed516defef402def560465b61cbaa69d13042a19bfaa
+  source_last_modified_utc: '2016-12-09T17:05:49Z'
+  baseline_market_years: [2013, 2014, 2015]
+  minimum_valid_baseline_years: 2
+  production_threshold: 0.70
+  ty_export_threshold: 0.80
+  selected_union: [United States, China, Brazil, European Union, Argentina, Ukraine]
+  union_production_coverage: 0.7803987966835623
+  union_ty_export_coverage: 0.8555945778048374
+  fixed_production_weights_file: artifacts/global_scope_finalization/frozen_production_weights.csv
+  fixed_export_weights_file: artifacts/global_scope_finalization/frozen_export_weights.csv
+  aggregate_names:
+    production: GLOBAL_PRODUCTION_CONDITION
+    exports: GLOBAL_EXPORTER_CONDITION
+  keep_aggregates_separate: true
+selective_global_satellite_extension:
+  role: prespecified_high_priority_secondary
+  default_status: PENDING_NOT_ADMITTED
+  gate_file: artifacts/global_scope_finalization/foreign_mask_gate.csv
+  all_gate_components_must_pass: true
+  no_outcome_override: true
+  failed_region_fallback: release_timed_m2_controls_where_defensible
+  eu_aggregate_is_satellite_region: false
+mask_policy:
+  allowed_classes:
+    - ANNUAL_CORN_MASK
+    - PRESTUDY_STATIC_MAIZE_SUPPORT
+    - GENERIC_CROPLAND_ONLY
+    - UNUSABLE
+  satellite_admission_classes:
+    - ANNUAL_CORN_MASK
+    - PRESTUDY_STATIC_MAIZE_SUPPORT
+  static_support_permitted_uses:
+    - spatial_sampling_probability
+    - maize_density_exposure_weight
+    - producing_macrostrata
+  static_support_required_language: satellite condition of historically maize-intensive producing landscapes
+  static_support_annual_field_claim: false
+  future_crop_map_historical_backfill: false
+foreign_feasibility_gate:
+  components:
+    - crop_map_quality
+    - source_identity_and_reproducibility
+    - satellite_observation_availability
+    - cloud_and_snow_coverage
+    - spatial_representation
+    - temporal_coverage
+    - legal_and_access_status
+    - bounded_compute_feasibility
+  temporal_active_week_coverage_minimum: 0.80
+  maximum_consecutive_missing_vegetative_reproductive_weeks: 4
+  retained_composite_static_support_coverage_minimum: 0.70
+  target_variables_forbidden: true
+m2_context:
+  global_addition_limit: 16
+  deterministic_context:
+    - week_and_season
+    - crop_stage
+    - crop_season_identity
+    - country_or_region_identity_as_appropriate
+    - market_information
+    - authoritative_weather_after_separate_gate
+    - release_timed_global_public_agricultural_information
+  global_controls:
+    - world_corn_balance_sheet_expectations
+    - major_exporter_production_and_export_expectations
+    - major_importer_demand_expectations
+    - world_and_competitor_stocks_or_stocks_to_use
+    - selected_region_weather_after_separate_gate
+    - latest_preorigin_wasde_psd_vintage
+  same_release_or_revised_leakage: prohibited
+satellite_feature_families:
+  - ABSOLUTE_CONDITION
+  - EXPECTED_CONDITION
+  - CONDITION_ANOMALY
+expected_condition:
+  fit_data: outer_training_crop_years_only
+  grouping: [region, crop_season_identity, crop_stage]
+  minimum_training_years: 3
+  training_row_method: leave_one_crop_year_out
+  heldout_method: all_eligible_outer_training_years
+  full_sample_climatology: prohibited
+  insufficient_history: anomaly_missing_absolute_retained
+  optional_stage_smoothing: training_fold_only_fixed_penalized_cubic_spline
+placebos:
+  tests:
+    - expected_condition_only
+    - same_region_same_stage_wrong_year
+    - within_region_stage_year_shuffle
+  shuffle_seed: 1729
+m3:
+  definition: M2_plus_interpretable_current_satellite_information
+  satellite_increment_limit: 32
+m4:
+  definition: M2_plus_frozen_prithvi_representations
+  prithvi_fine_tuning: prohibited
+  reduced_embedding_limit: 24
+  optional_shortcut_control: training_fold_region_cropseason_stage_embedding_centering
+  all_centering_pca_or_learned_transforms: training_fold_only
+dimensionality:
+  global_m2_additions_max: 16
+  m3_satellite_increment_max: 32
+  m4_reduced_embedding_block_max: 24
+  confirmatory_new_nonmarket_variables_max: 48
+  country_band_stage_week_explosion: prohibited
+weighting:
+  production_and_export_weights_separate: true
+  corn_density_is_economic_weight: false
+  fixed_preperiod_weights_primary: true
+  learned_adjustment:
+    status: exploratory_only
+    form: w_i = softmax(log(w_i^0) + delta_i)
+    fixed_membership: true
+    training_fold_only: true
+    strong_shrinkage: true
+    delta_absolute_bound: log(1.5)
+crop_calendars:
+  crop_stage_distinct_from_calendar_week: true
+  required_systems:
+    - Brazil_first_crop
+    - Brazil_safrinha
+    - Argentina_early_and_late
+    - China_regional_planting_systems
+    - Ukraine_spring_maize
+    - EU_producing_strata
+    - cross_calendar_year_crop_seasons
+approval:
+  required: true
+  approved: false
+  activation_condition: explicit_user_approval_and_governing_protocol_integration
