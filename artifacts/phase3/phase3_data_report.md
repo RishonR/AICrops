@@ -1,0 +1,3 @@
+# Phase 3 non-satellite controls report
+
+Built 55,908 daily and 4,338 weekly region-weather rows for 18 prespecified point proxies and 242 Phase 2 origins. NASA POWER is authoritative NASA-hosted, reproducible retrospective reanalysis, not a historical first-release weather feed and not a crop-area-weighted surface. The exact-vintage USDA public-release ledger contains 108 monthly candidates, all explicitly blocked because exact archive bytes/values are not locally cached and parsed; no current-revised substitution occurred. No satellite data, financial targets/returns, model, prediction, metric, correlation, p-value, or significance calculation was loaded or produced.

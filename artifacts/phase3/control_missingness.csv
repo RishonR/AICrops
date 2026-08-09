@@ -1,0 +1,10 @@
+year,geography,crop_season,feature,missing_reason,row_count
+2017,US_TOP10,2017,public_controls,release_unavailable,27
+2018,US_TOP10,2018,public_controls,release_unavailable,27
+2019,US_TOP10,2019,public_controls,release_unavailable,27
+2020,US_TOP10,2020,public_controls,release_unavailable,27
+2021,US_TOP10,2021,public_controls,release_unavailable,26
+2022,US_TOP10,2022,public_controls,release_unavailable,27
+2023,US_TOP10,2023,public_controls,release_unavailable,27
+2024,US_TOP10,2024,public_controls,release_unavailable,27
+2025,US_TOP10,2025,public_controls,release_unavailable,27

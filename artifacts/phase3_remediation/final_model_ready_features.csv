@@ -1,0 +1,14 @@
+feature_name,family,model_ready_status,scientific_basis,availability_classification,included
+us_top10_mean_tmax_c,weather,model_ready,NASA POWER retrospective reanalysis; U.S. top-10 point-proxy aggregate,RETROSPECTIVE_REANALYSIS,True
+us_top10_precip_sum_mm,weather,model_ready,NASA POWER retrospective reanalysis; U.S. top-10 point-proxy aggregate,RETROSPECTIVE_REANALYSIS,True
+us_top10_gdd_c_days,weather,model_ready,NASA POWER retrospective reanalysis; U.S. top-10 point-proxy aggregate,RETROSPECTIVE_REANALYSIS,True
+us_top10_extreme_heat_days,weather,model_ready,NASA POWER retrospective reanalysis; U.S. top-10 point-proxy aggregate,RETROSPECTIVE_REANALYSIS,True
+crop_stage_bin,crop_stage,model_ready,frozen typical calendar context; not observed phenology,HISTORICALLY_OBSERVED_AND_AVAILABLE,True
+growing_season_fraction,crop_stage,model_ready,frozen typical calendar context; not observed phenology,HISTORICALLY_OBSERVED_AND_AVAILABLE,True
+days_since_typical_planting,crop_stage,model_ready,frozen typical calendar context; not observed phenology,HISTORICALLY_OBSERVED_AND_AVAILABLE,True
+psd_six_geography_production_1000mt,public_psd,model_ready,exact historical archive; same marketing year/vintage; month-end conservative availability,HISTORICALLY_OBSERVED_WITH_CONSERVATIVE_AVAILABILITY,True
+psd_six_geography_ending_stocks_1000mt,public_psd,model_ready,exact historical archive; same marketing year/vintage; month-end conservative availability,HISTORICALLY_OBSERVED_WITH_CONSERVATIVE_AVAILABILITY,True
+psd_six_geography_stocks_to_use,public_psd,model_ready,exact historical archive; same marketing year/vintage; month-end conservative availability,HISTORICALLY_OBSERVED_WITH_CONSERVATIVE_AVAILABILITY,True
+psd_us_production_1000mt,public_psd,model_ready,exact historical archive; same marketing year/vintage; month-end conservative availability,HISTORICALLY_OBSERVED_WITH_CONSERVATIVE_AVAILABILITY,True
+psd_us_ty_exports_1000mt,public_psd,model_ready,exact historical archive; same marketing year/vintage; month-end conservative availability,HISTORICALLY_OBSERVED_WITH_CONSERVATIVE_AVAILABILITY,True
+psd_brazil_ty_exports_1000mt,public_psd,model_ready,exact historical archive; same marketing year/vintage; month-end conservative availability,HISTORICALLY_OBSERVED_WITH_CONSERVATIVE_AVAILABILITY,True

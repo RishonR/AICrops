@@ -1,0 +1,19 @@
+{
+  "crop_stage": "pass_with_documented_limitations",
+  "leakage": "pass",
+  "lineage": "pass_with_documented_limitations",
+  "model_ready_feature_count": 13,
+  "phase2_join": "pass",
+  "phase3_core_controls": "pass_with_documented_limitations",
+  "phase3_global_controls": "pass_with_documented_limitations",
+  "phase3_us_controls": "pass_with_documented_limitations",
+  "phase4_global_note": "Non-satellite precondition only; foreign satellite feasibility gate remains mandatory and unexecuted.",
+  "phase4_global_precondition_status": "pass_with_documented_limitations",
+  "phase4_us_authorization": "pass_with_documented_limitations",
+  "protocol_version": "1.0.2-global-scope-v3",
+  "public_global_controls": "pass_with_documented_limitations",
+  "public_missing_origins": 0,
+  "release_vintage_integrity": "pass",
+  "rights": "pass_with_documented_limitations",
+  "weather": "pass_with_documented_limitations"
+}

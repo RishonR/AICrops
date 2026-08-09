@@ -1,0 +1,26 @@
+{
+  "decision_basis": "Phase 4 blocked: point-proxy retrospective weather is not publication-grade crop-area exposure and historical USDA values are not parsed; affected features remain non-model-ready.",
+  "protocol_version": "1.0.2-global-scope-v3",
+  "statuses": {
+    "availability_integrity": "pass_with_documented_limitations",
+    "crop_calendar_controls": "pass_with_documented_limitations",
+    "crop_stage_controls": "pass_with_documented_limitations",
+    "export_weighted_controls": "pass_with_documented_limitations",
+    "extreme_heat_controls": "pass_with_documented_limitations",
+    "four_state_weather_recoverability": "pass_with_documented_limitations",
+    "gdd_controls": "pass_with_documented_limitations",
+    "international_weather": "pass_with_documented_limitations",
+    "lineage": "pass_with_documented_limitations",
+    "phase2_join_compatibility": "pass_with_documented_limitations",
+    "phase4_authorization": "blocked",
+    "precipitation_controls": "pass_with_documented_limitations",
+    "production_weighted_controls": "pass_with_documented_limitations",
+    "psd_controls": "blocked",
+    "release_vintage_integrity": "pass",
+    "rights": "pass_with_documented_limitations",
+    "temperature_controls": "pass_with_documented_limitations",
+    "us_top10_weather": "pass_with_documented_limitations",
+    "wasde_controls": "blocked",
+    "weather_anomalies": "blocked"
+  }
+}

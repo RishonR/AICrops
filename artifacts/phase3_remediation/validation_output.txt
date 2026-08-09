@@ -1,0 +1,7 @@
+phase0_through_phase3_replay=pass
+manifest_and_prior_invariance=pass
+readiness_and_feature_budget=pass
+public_vintage_timing_and_phase2_join=pass
+same_vintage_and_scientific_boundaries=pass
+inventory_lineage_rights_documents=pass
+PHASE3_REMEDIATION_VALIDATION=PASS

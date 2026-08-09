@@ -1,0 +1,3 @@
+source,outputs,source_identifier,availability_classification,checksum_status,limitations
+NASA POWER,state/international daily and weekly weather,data/raw/phase3/nasa_power,RETROSPECTIVE_REANALYSIS,checksums sealed in manifest,point proxy; retrospective
+USDA FAS PSD,global public controls,official monthly archive candidates,AVAILABILITY_UNRESOLVED,no local archive,blocked

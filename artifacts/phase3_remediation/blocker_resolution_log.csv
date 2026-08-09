@@ -1,0 +1,8 @@
+blocker_id,readiness_field,resolution_status,resolution
+B001,psd_controls,resolved_with_limitations,"Exact official monthly archives cached privately, checksummed, parsed by same marketing year, and carried only after a conservative month-end cutoff."
+B002,wasde_controls,excluded_optional,Exact PSD vintages provide the compact major supply-demand block; unparsed WASDE candidates remain excluded.
+B003,weather_anomalies,excluded_optional,No anomaly is required by minimum M2; unsafe expectations are excluded.
+B004,us_top10_weather,accepted_with_limitations,Retained only as broad retrospective state point-proxy meteorology; no crop-area/field claim.
+B005,international_weather,conditional_global_limitation,Does not block U.S.; global path remains limited pending its separate Phase 4 gate.
+B006,phase4_authorization,resolved_by_path_separation,U.S. authorization separated from conditional-global precondition.
+B007,rights,accepted_with_limitations,Raw archives remain ignored/local; only attributed derived tables and checksums are versioned.

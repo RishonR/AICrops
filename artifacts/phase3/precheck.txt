@@ -1,0 +1,6 @@
+git_head=33b6f7456d6a4f838ba73d7e8bf09c6293c3c5e0
+branch=research
+initial_index_state_hash=e6a430590a7235fa1d120f9b1f2af9d901c9b4f3
+initial_worktree=clean
+protocol_version=1.0.2-global-scope-v3
+prior_manifest_replay=pass_with_historical_boundary_validator_notes

@@ -1,0 +1,9 @@
+governing_v3_authority=pass
+prior_artifact_invariance=pass
+manifest_and_weights=pass
+weather_schema_quality_timing=pass
+phase2_join_and_boundaries=pass
+public_vintage_fail_closed=pass
+crop_calendar_identity=pass
+lineage_rights_missingness_readiness=pass
+PHASE3_CONTROL_DATA_VALIDATION=PASS

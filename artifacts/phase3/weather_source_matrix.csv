@@ -1,0 +1,5 @@
+source,geography,resolution,coverage,availability_classification,decision,notes
+NASA POWER MERRA-2/GEOS FP,global,daily ~0.5 degree point,1981-present,RETROSPECTIVE_REANALYSIS,selected with limitations,official NASA API; reproducible; retrospective; no contemporaneous vintage
+ERA5-Land,global,hourly 0.1 degree,1950-present,RETROSPECTIVE_REANALYSIS,evaluated not selected,higher spatial quality but CDS access/compute overhead
+NOAA GHCN-Daily,station,daily station,varies,HISTORICALLY_OBSERVED_WITH_CONSERVATIVE_AVAILABILITY,evaluated not selected,station completeness and international representation uneven
+Open-Meteo archive,global,daily model/reanalysis blend,1940-present,RETROSPECTIVE_REVISED_PRODUCT,not authoritative,convenience API; provider-latest reconstruction

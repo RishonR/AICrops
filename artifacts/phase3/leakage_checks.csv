@@ -1,0 +1,4 @@
+check,violations,status
+weather_observation_not_after_origin,0,pass
+weather_availability_not_after_origin,0,pass
+no_satellite_model_or_target_columns,0,pass

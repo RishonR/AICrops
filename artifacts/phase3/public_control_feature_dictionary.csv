@@ -1,0 +1,2 @@
+feature_name,definition,units,source,geography,aggregation,availability_rule,revision_classification,primary_or_secondary,model_ready,limitations
+world_corn_production_expectation,Same-vintage historical USDA expectation,1000 MT,USDA WASDE/FAS PSD,World,latest safe release carry-forward,release time no later than origin,AVAILABILITY_UNRESOLVED,primary,False,blocked: exact values not parsed

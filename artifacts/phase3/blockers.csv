@@ -1,0 +1,4 @@
+component,status,reason,effect
+historical_USDA_PSD_WASDE_values,BLOCKED,108 exact monthly archived vintages are not cached and parsed; revised current PSD substitution prohibited,public agricultural controls remain absent/not model-ready
+weather_first_release_vintages,LIMITED,NASA POWER is retrospective reanalysis without historical publication vintages,usable only as explicit retrospective weather sensitivity/control proxy
+spatial_weather_representation,LIMITED,one prespecified point per state/macrostratum; no crop-area gridded weighting,"engineering/integration complete, not publication-grade weather exposure"

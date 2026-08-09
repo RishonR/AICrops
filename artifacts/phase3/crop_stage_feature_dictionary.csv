@@ -1,0 +1,4 @@
+feature_name,definition,units,source,geography,aggregation,availability_rule,revision_classification,primary_or_secondary,model_ready,limitations
+crop_stage_bin,crop stage bin,category,Frozen typical crop calendar,US top-10,deterministic calendar mapping,known before study,HISTORICALLY_OBSERVED_AND_AVAILABLE,primary,True,"expected agronomic stage, not observed phenology"
+growing_season_fraction,growing season fraction,fraction,Frozen typical crop calendar,US top-10,deterministic calendar mapping,known before study,HISTORICALLY_OBSERVED_AND_AVAILABLE,primary,True,"expected agronomic stage, not observed phenology"
+days_since_typical_planting,days since typical planting,days,Frozen typical crop calendar,US top-10,deterministic calendar mapping,known before study,HISTORICALLY_OBSERVED_AND_AVAILABLE,primary,True,"expected agronomic stage, not observed phenology"
