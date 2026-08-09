@@ -1,0 +1,91 @@
+state,year,query_longitude,query_latitude,hls_granule_count,earliest_observation,latest_observation,catalogue_coverage_pass,coverage_semantics
+Iowa,2017,-93.5,42.0,78,2017-01-07T16:53:49.840Z,2017-12-31T17:17:12.460Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Iowa,2018,-93.5,42.0,134,2018-01-01T16:59:34.270Z,2018-12-23T17:12:03.090Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Iowa,2019,-93.5,42.0,132,2019-01-02T17:12:05.060Z,2019-12-23T17:12:01.590Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Iowa,2020,-93.5,42.0,151,2020-01-02T17:12:01.781Z,2020-12-30T17:22:03.563Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Iowa,2021,-93.5,42.0,149,2021-01-02T16:53:54.522Z,2021-12-27T17:12:02.849Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Iowa,2022,-93.5,42.0,191,2022-01-04T17:00:05.625Z,2022-12-30T17:22:02.423Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Iowa,2023,-93.5,42.0,183,2023-01-01T17:12:05.969Z,2023-12-30T17:22:04.676Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Iowa,2024,-93.5,42.0,184,2024-01-02T16:59:31.453Z,2024-12-28T16:53:40.208Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Iowa,2025,-93.5,42.0,210,2025-01-03T17:22:03.615Z,2025-12-31T17:12:14.465Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Illinois,2017,-89.0,40.0,35,2017-02-03T16:35:30.923Z,2017-12-27T16:47:08.450Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Illinois,2018,-89.0,40.0,64,2018-01-05T16:35:37.241Z,2018-12-23T16:35:22.404Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Illinois,2019,-89.0,40.0,67,2019-01-06T16:52:27.190Z,2019-12-26T16:35:44.715Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Illinois,2020,-89.0,40.0,60,2020-01-01T16:52:23.811Z,2020-12-31T16:52:28.910Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Illinois,2021,-89.0,40.0,73,2021-01-13T16:35:41.012Z,2021-12-26T16:52:30.294Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Illinois,2022,-89.0,40.0,86,2022-01-05T16:52:30.376Z,2022-12-31T16:52:21.232Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Illinois,2023,-89.0,40.0,89,2023-01-05T16:52:26.624Z,2023-12-26T16:52:25.767Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Illinois,2024,-89.0,40.0,75,2024-01-05T16:52:25.074Z,2024-12-30T16:52:29.529Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Illinois,2025,-89.0,40.0,97,2025-01-04T16:52:28.993Z,2025-12-30T16:52:28.052Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Nebraska,2017,-99.9,41.5,116,2017-01-03T17:18:10.005Z,2017-12-28T17:24:42.723Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Nebraska,2018,-99.9,41.5,173,2018-01-01T17:37:22.460Z,2018-12-24T17:18:14.289Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Nebraska,2019,-99.9,41.5,183,2019-01-01T17:42:26.980Z,2019-12-27T17:42:24.489Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Nebraska,2020,-99.9,41.5,202,2020-01-01T17:42:15.703Z,2020-12-31T17:42:27.641Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Nebraska,2021,-99.9,41.5,205,2021-01-05T17:24:23.520Z,2021-12-31T17:42:31.065Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Nebraska,2022,-99.9,41.5,287,2022-01-09T17:18:12.852Z,2022-12-31T17:42:28.215Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Nebraska,2023,-99.9,41.5,255,2023-01-03T17:24:59.767Z,2023-12-30T17:18:39.917Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Nebraska,2024,-99.9,41.5,277,2024-01-06T17:24:46.127Z,2024-12-31T17:24:35.831Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Nebraska,2025,-99.9,41.5,291,2025-01-01T17:18:03.446Z,2025-12-30T17:42:36.680Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Minnesota,2017,-94.5,46.0,102,2017-01-03T17:30:23.060Z,2017-12-31T17:17:12.460Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Minnesota,2018,-94.5,46.0,208,2018-01-03T17:27:11.450Z,2018-12-29T17:31:03.620Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Minnesota,2019,-94.5,46.0,222,2019-01-03T17:30:46.830Z,2019-12-31T17:21:05.379Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Minnesota,2020,-94.5,46.0,236,2020-01-05T17:20:50.548Z,2020-12-31T17:05:05.251Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Minnesota,2021,-94.5,46.0,242,2021-01-02T17:30:52.723Z,2021-12-30T17:21:06.141Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Minnesota,2022,-94.5,46.0,282,2022-01-02T17:30:48.398Z,2022-12-30T17:21:09.218Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Minnesota,2023,-94.5,46.0,279,2023-01-06T17:04:48.787Z,2023-12-28T17:30:49.493Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Minnesota,2024,-94.5,46.0,280,2024-01-04T17:20:52.537Z,2024-12-29T17:21:11.241Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Minnesota,2025,-94.5,46.0,339,2025-01-01T17:30:52.570Z,2025-12-29T17:31:27.540Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Indiana,2017,-86.1,40.0,36,2017-01-04T16:23:20.195Z,2017-12-19T16:36:57.460Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Indiana,2018,-86.1,40.0,64,2018-01-18T16:36:11.450Z,2018-12-25T16:23:00.757Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Indiana,2019,-86.1,40.0,59,2019-01-03T16:42:15.260Z,2019-12-24T16:42:19.233Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Indiana,2020,-86.1,40.0,66,2020-01-08T16:42:19.586Z,2020-12-18T16:42:23.031Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Indiana,2021,-86.1,40.0,69,2021-01-12T16:42:24.393Z,2021-12-23T16:42:26.131Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Indiana,2022,-86.1,40.0,79,2022-01-07T16:42:20.890Z,2022-12-28T16:42:23.547Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Indiana,2023,-86.1,40.0,87,2023-01-07T16:42:23.619Z,2023-12-18T16:42:24.977Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Indiana,2024,-86.1,40.0,84,2024-01-08T16:23:14.285Z,2024-12-22T16:42:26.156Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Indiana,2025,-86.1,40.0,100,2025-01-01T16:42:25.275Z,2025-12-22T16:42:32.446Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+South Dakota,2017,-100.0,44.5,67,2017-01-10T17:23:55.484Z,2017-12-28T17:23:54.953Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+South Dakota,2018,-100.0,44.5,91,2018-01-13T17:23:48.565Z,2018-12-25T17:51:23.510Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+South Dakota,2019,-100.0,44.5,78,2019-01-01T17:41:29.700Z,2019-12-22T17:41:26.331Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+South Dakota,2020,-100.0,44.5,97,2020-01-03T17:23:57.134Z,2020-12-31T17:41:30.362Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+South Dakota,2021,-100.0,44.5,88,2021-01-05T17:23:59.638Z,2021-12-31T17:41:33.796Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+South Dakota,2022,-100.0,44.5,110,2022-01-05T17:41:28.150Z,2022-12-31T17:41:30.936Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+South Dakota,2023,-100.0,44.5,93,2023-01-05T17:41:31.074Z,2023-12-31T17:41:29.094Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+South Dakota,2024,-100.0,44.5,111,2024-01-13T17:51:20.966Z,2024-12-31T17:23:48.058Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+South Dakota,2025,-100.0,44.5,102,2025-01-09T17:41:32.110Z,2025-12-30T17:41:39.438Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Kansas,2017,-98.5,38.5,43,2017-01-03T17:30:23.060Z,2017-12-30T17:13:08.241Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Kansas,2018,-98.5,38.5,74,2018-01-03T17:27:11.450Z,2018-12-29T17:33:10.070Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Kansas,2019,-98.5,38.5,72,2019-01-02T17:12:50.819Z,2019-12-19T17:33:06.958Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Kansas,2020,-98.5,38.5,76,2020-01-03T17:33:07.984Z,2020-12-28T17:33:10.795Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Kansas,2021,-98.5,38.5,79,2021-01-02T17:33:13.332Z,2021-12-28T17:33:14.634Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Kansas,2022,-98.5,38.5,104,2022-01-02T17:13:15.447Z,2022-12-28T17:33:12.182Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Kansas,2023,-98.5,38.5,97,2023-01-05T17:13:25.888Z,2023-12-28T17:33:10.112Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Kansas,2024,-98.5,38.5,97,2024-01-02T17:33:13.619Z,2024-12-27T17:33:14.696Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Kansas,2025,-98.5,38.5,115,2025-01-01T17:33:13.182Z,2025-12-29T17:33:33.984Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Ohio,2017,-82.8,40.3,39,2017-01-06T16:10:58.158Z,2017-12-21T16:27:00.460Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Ohio,2018,-82.8,40.3,59,2018-01-05T16:26:44.450Z,2018-12-27T16:10:39.055Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Ohio,2019,-82.8,40.3,64,2019-01-05T16:32:11.990Z,2019-12-26T16:32:12.357Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Ohio,2020,-82.8,40.3,58,2020-01-15T16:10:56.842Z,2020-12-30T16:32:15.366Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Ohio,2021,-82.8,40.3,68,2021-01-09T16:32:16.546Z,2021-12-30T16:32:18.940Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Ohio,2022,-82.8,40.3,88,2022-01-04T16:11:01.199Z,2022-12-30T16:32:16.239Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Ohio,2023,-82.8,40.3,88,2023-01-09T16:32:13.813Z,2023-12-30T16:32:14.321Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Ohio,2024,-82.8,40.3,80,2024-01-14T16:32:15.885Z,2024-12-14T16:32:17.499Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Ohio,2025,-82.8,40.3,99,2025-01-03T16:32:16.401Z,2025-12-22T16:11:11.353Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Wisconsin,2017,-89.8,44.5,53,2017-01-04T16:57:00.450Z,2017-12-27T16:40:39.505Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Wisconsin,2018,-89.8,44.5,81,2018-01-03T16:46:48.018Z,2018-12-30T16:40:21.392Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Wisconsin,2019,-89.8,44.5,75,2019-01-04T17:01:11.490Z,2019-12-15T17:01:11.558Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Wisconsin,2020,-89.8,44.5,81,2020-01-02T16:40:41.501Z,2020-12-24T17:01:16.145Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Wisconsin,2021,-89.8,44.5,83,2021-01-13T17:01:17.785Z,2021-12-29T17:01:18.570Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Wisconsin,2022,-89.8,44.5,119,2022-01-03T17:01:09.455Z,2022-12-25T16:40:52.598Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Wisconsin,2023,-89.8,44.5,116,2023-01-01T16:47:04.816Z,2023-12-29T17:01:14.008Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Wisconsin,2024,-89.8,44.5,107,2024-01-13T16:40:36.627Z,2024-12-30T16:40:31.831Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Wisconsin,2025,-89.8,44.5,123,2025-01-02T17:01:16.611Z,2025-12-23T17:01:15.866Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Missouri,2017,-92.5,38.5,67,2017-01-04T17:02:14.330Z,2017-12-20T16:57:14.450Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Missouri,2018,-92.5,38.5,122,2018-01-02T17:07:08.460Z,2018-12-25T17:02:57.860Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Missouri,2019,-92.5,38.5,117,2019-01-04T17:02:59.770Z,2019-12-25T17:03:00.272Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Missouri,2020,-92.5,38.5,116,2020-01-02T17:12:55.622Z,2020-12-27T17:13:00.808Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Missouri,2021,-92.5,38.5,126,2021-01-01T17:12:59.547Z,2021-12-27T17:12:56.706Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Missouri,2022,-92.5,38.5,151,2022-01-01T17:13:02.841Z,2022-12-29T17:03:04.271Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Missouri,2023,-92.5,38.5,155,2023-01-01T16:48:40.354Z,2023-12-19T17:03:01.333Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Missouri,2024,-92.5,38.5,153,2024-01-03T17:03:05.557Z,2024-12-28T17:03:06.761Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA
+Missouri,2025,-92.5,38.5,184,2025-01-05T17:12:58.922Z,2025-12-31T17:13:08.320Z,True,bounded representative-point catalogue metadata; not crop-support pixel QA

@@ -1,0 +1,22 @@
+{
+  "absolute_expected_anomaly_spec": "pass",
+  "blockers": [
+    "foreign support-wide HLS Fmask cloud/snow reductions are not complete",
+    "foreign >=70% retained static-maize-support representation is unresolved"
+  ],
+  "foreign_compute_gate": "pass_with_documented_limitations",
+  "foreign_coverage_gate": "blocked",
+  "foreign_map_identity": "pass",
+  "foreign_rights_gate": "pass_with_documented_limitations",
+  "interpretable_feature_spec": "pass",
+  "no_predictive_modeling": true,
+  "no_prithvi_extraction": true,
+  "phase4b_authorization": "pass_with_documented_limitations",
+  "protocol_version": "1.0.2-global-scope-v3",
+  "satellite_source_authority": "pass",
+  "satellite_timing": "pass",
+  "selective_global_activation_status": "BLOCKED_PENDING_REQUIRED_EVIDENCE",
+  "us_cdl_authority": "pass",
+  "us_satellite_authorization": "pass_with_documented_limitations",
+  "us_top10_mask_coverage": "pass"
+}

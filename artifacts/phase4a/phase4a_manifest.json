@@ -1,0 +1,87 @@
+{
+  "file_hashes": {
+    "artifacts/phase4a/crop_stage_coverage.csv": "4507942aaf0ab651337e7794b7899da3dcf80f093d24a3b8a6a8314ebed1964c",
+    "artifacts/phase4a/foreign_map_identity_ledger.csv": "5dcedd060f86ddf6fe3515bebc0489812347d79086644a9aaaabda310256261e",
+    "artifacts/phase4a/foreign_satellite_gate.csv": "75260b4985806a87d5c850376dad05a789d2e1bcc1c10412b94b4f91a8ed8a0f",
+    "artifacts/phase4a/global_activation_decision.md": "0cee0d92c8f2fc9d793cb6e1cc798f360f3ae7b6a97bc229e753d86cb527ad5e",
+    "artifacts/phase4a/interpretable_satellite_feature_spec.md": "197fa2ff6cf5f82a05dbdc149ae6c945ffbb055bf8c0b6eb198ade8233422bad",
+    "artifacts/phase4a/phase4a_data_report.md": "a0517fda767fea9b17e6986776d10d68e28ad81d86077ea4281f205cd2398c80",
+    "artifacts/phase4a/phase4a_readiness_decision.json": "2619aabf04eb619aa67e8359c607b1484c0b9f9177d2b17dd2afbdd424297d99",
+    "artifacts/phase4a/precheck.txt": "a0a1c704794b395b9725482748e8df0798630190d4eb3f54fcb1ab97f5ddcad3",
+    "artifacts/phase4a/prithvi_sampling_plan.md": "9ba52bfb366878b293bcc7217feb771249cc9fabb49a914b67cd5600b8f370f2",
+    "artifacts/phase4a/satellite_normal_anomaly_spec.md": "bccc87921ee7ce14b93f812bb30058f8c29a4faad1455678dc735b358194bdd4",
+    "artifacts/phase4a/satellite_source_audit.md": "1b9d7504efdaaeb7bb1ea28b8905e1704e90292ceb8e0f01a8b4ee513b39b36d",
+    "artifacts/phase4a/satellite_source_matrix.csv": "5d45c41d0aa9aa15a6db89834083d457979822f7b5492c05c2973b8a374a43a4",
+    "artifacts/phase4a/satellite_timing_specification.md": "40ca099c0bc2bcc4d44067507430f12f8c34d23ef7d507038c0a41c3fc0a07b1",
+    "artifacts/phase4a/satellite_timing_windows.csv": "6b946045971be2ec2d37585d8fd2b667de6a9633f82fdfc658850a7cafb607aa",
+    "artifacts/phase4a/source_lineage.csv": "f466120f6587a3149683dbc0a03bc743898cdc067d64915fc6c7149e9aee38b8",
+    "artifacts/phase4a/source_rights_ledger.csv": "19764ff4697e45865b397b241cab294b073b904a8fcbf6f46011581f13550a1f",
+    "artifacts/phase4a/spatial_sampling_specification.md": "3397b49b7dc2d6499dc0df7f7c8681fe162f465390d42c8c41d3f6f169acbcf0",
+    "artifacts/phase4a/us_cdl_authority_audit.md": "ab753f7c0e4cf0aa734de0331a9d45027b81a16a24ad0c9d6bb88e4c5395781c",
+    "artifacts/phase4a/us_corn_mask_coverage.csv": "248bb991bfbcd4910cb5750e6dd0bbb30fa84dca623cf0f4058b9e96722b75d6",
+    "artifacts/phase4a/us_hls_catalogue_coverage.csv": "ca6750823ca7ccd948f3600e15729e073a507b6ccf21c852c4d3ad8e674575b9",
+    "data/raw/phase4a/cdl_croplandcros_histograms.json": "0e18f9306786356939807bac231b33b02adb7b03e526c603ac10031fc3ce596b",
+    "data/raw/phase4a/hls_cmr_metadata_pilot.json": "de5769c0d1b73120b4662234dec400c28051205d8706c50f0dc257a87f0155f2",
+    "data/raw/phase4a/spam2010V2r0_global_H_MAIZ_A.tif": "412ae5e4f05348c18a25e83cd106f70c95111c49ce404856ccf07489ec859903",
+    "data/raw/phase4a/spam2010v2r0_global_harv_area.geotiff.zip": "3fc0d52e075cad00dfc857ca033d54e44326fd4c57ae8da7bc14f9f0ba3f3dc6",
+    "scripts/run_phase4a_satellite_feasibility.py": "25586f9f8cd3637f0872149439dfa7fc28e5d163b3b13a4924234dc517ac479c",
+    "scripts/validate_phase4a_satellite_feasibility.py": "eeca8c1b947bf57aad36c68008ab07c7ae55868916129f52e78054fb9e981937",
+    "tests/phase4a/test_phase4a_satellite_feasibility.py": "15b91e16952036027e163c27fa3fcf77de631ce828066faeb9530953554e9f90"
+  },
+  "hard_boundaries": {
+    "Prithvi_embeddings_extracted": false,
+    "full_global_imagery_archive_processed": false,
+    "futures_outcomes_used": false,
+    "predictive_metrics_calculated": false,
+    "predictive_models_trained": false,
+    "significance_tests_calculated": false,
+    "target_correlations_inspected": false
+  },
+  "phase": "4A",
+  "phase4b_authorization": "pass_with_documented_limitations",
+  "prior_manifest_replay": {
+    "global_scope_finalization": {
+      "manifest_sha256": "cb44bd27e7c0762fd17350712015e020654809b0d0400e14a4e0072f83de8d2a",
+      "mismatches": [],
+      "payload_count": 15,
+      "status": "pass"
+    },
+    "global_scope_review": {
+      "manifest_sha256": "bdc9cc02d5b31958c480924096027b406da3bd4c6d6f4d090ef13dfa7157d9ce",
+      "mismatches": [],
+      "payload_count": 23,
+      "status": "pass"
+    },
+    "global_scope_v3_approval": {
+      "manifest_sha256": "efe6ed90b29b5628832f06d54fa47d08a2d8c5891f1108c94fed6c1dd692e246",
+      "mismatches": [],
+      "payload_count": 10,
+      "status": "pass"
+    },
+    "phase2": {
+      "manifest_sha256": "947a2f74f311907b3cfe721c3bc486c5ea70096d5ad414838af2172786e2e318",
+      "mismatches": [],
+      "payload_count": 29,
+      "status": "pass"
+    },
+    "phase3": {
+      "manifest_sha256": "28a1e6fa52e84b15e0a772dfff47e3a8a29be63e8d9b48fe2b3d958b5c7e2afb",
+      "mismatches": [],
+      "payload_count": 26,
+      "status": "pass"
+    },
+    "phase3_remediation": {
+      "manifest_sha256": "86097c1357867b8b6de1cecf0d397bada98e2be84629ca8c6c2bbe9094ce7ba4",
+      "mismatches": [],
+      "payload_count": 21,
+      "status": "pass"
+    }
+  },
+  "protocol_version": "1.0.2-global-scope-v3",
+  "repository_branch": "research",
+  "repository_head_before_phase4a": "e2f96d01f71f15db7ae38f8a60771f8cb4791a5b",
+  "repository_state_sha256": "cce8daeda8ffb33964e2d505a85d4e034957f2e64b0e06292222eeba8012832d",
+  "schema_version": 1,
+  "seed": 1729,
+  "selective_global_activation_status": "BLOCKED_PENDING_REQUIRED_EVIDENCE"
+}
