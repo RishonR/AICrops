@@ -1,0 +1,49 @@
+{
+  "authority_precedence": "This v2.0.0 freeze is the newest approved direction for listed superseded choices; earlier frozen artifacts remain immutable audit history.",
+  "components": {
+    "evaluation_contract.json": "e2dde57480966fef06f0f78e122f760b8bbad18128596a197ab01b952b33e088",
+    "feature_contract.json": "28bffee1d7978897d9c6ed63e861c1ae5e9d3081435509d1de2b8168c38623ce",
+    "global_crop_mask_availability_ledger.json": "293fdc5c3caf99a292b97c947839cecf60677688d524de651be2fe624b13fe13",
+    "global_scope_rule.json": "ba651534699e643acdb5b71c3c56684b4aa83fe0575b00f744c5e614a7f2189f",
+    "model_contract.json": "3ea1dfe46ea6c2f346ce14e2272d25a0e50113ec1d3734084904a9e8b6df0533",
+    "prithvi_contract.json": "426f6eb040044cfb44382abde44a63e637da2edc55109185f5069771f4fae350",
+    "reconciliation.json": "85a5f12b034c2eebb132f31ead32138c4afb8108059f2cb7ee1f495cdb3046e3",
+    "reporting_contract.json": "04231b6bd4dcf684def92f69d6c15489a574c46bc85d4ea8c6fde1bd9cac9785",
+    "statistics_contract.json": "abb3657a2d7e06c8ccb59e981d8a231d18668c6c28fa8a41141b4781d9db0ace",
+    "timeline.json": "20c558db358641deea72cb115ee3c1ee45a1846dd07480f2cb24c8f36a044c76"
+  },
+  "freeze_timestamp_utc": "2026-09-04T02:36:00Z",
+  "repository": {
+    "branch": "protocol-freeze",
+    "dirty_paths": [
+      "?? artifacts/protocol_freeze/",
+      "?? docs/PROJECT_TIMELINE.md",
+      "?? docs/PROTOCOL_CHANGE_POLICY.md",
+      "?? docs/RESEARCH_PROTOCOL_FREEZE.md",
+      "?? scripts/build_protocol_freeze.py",
+      "?? scripts/validate_protocol_freeze.py",
+      "?? tests/test_protocol_freeze.py"
+    ],
+    "head": "47ab8fbd143b983af8defe305fb103b3e30752f7"
+  },
+  "schema": "aicrops-authoritative-protocol-freeze-v2",
+  "statement": "Final predictive results were not used to choose the frozen scientific protocol.",
+  "status": "FROZEN_PRE_ANALYSIS",
+  "validation": {
+    "required": [
+      "parse",
+      "component_hash_replay",
+      "no_final_results",
+      "final_holdout_protection",
+      "feature_nesting",
+      "point_in_time_usda",
+      "causal_satellite",
+      "fold_safe_anomaly",
+      "causal_lag",
+      "global_target_blindness",
+      "prithvi_target_blindness",
+      "adversarial_review"
+    ]
+  },
+  "version": "2.0.0"
+}

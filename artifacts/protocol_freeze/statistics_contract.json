@@ -1,0 +1,53 @@
+{
+  "alpha": 0.05,
+  "confidence_interval": {
+    "level": 0.95,
+    "method": "paired non-circular moving-block bootstrap within crop season; block starts must not cross season boundaries"
+  },
+  "lag_family_weeks": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "marginal_reporting": {
+    "allowed_words": [
+      "suggestive",
+      "marginal",
+      "weak evidence"
+    ],
+    "forbidden": [
+      "significant"
+    ],
+    "range": "0.05 <= p < 0.10"
+  },
+  "multiple_comparison": {
+    "family": "the four pre-specified satellite lags",
+    "method": "Holm",
+    "report": [
+      "raw_p_value",
+      "holm_adjusted_p_value",
+      "effect_size",
+      "95_percent_interval"
+    ]
+  },
+  "primary_effect": "matched Delta MAE = MAE_M2 - MAE_M3 and relative improvement = (MAE_M2 - MAE_M3) / MAE_M2",
+  "primary_metric": "MAE",
+  "primary_test": {
+    "comparison": "M2_vs_M3",
+    "loss": "absolute_error",
+    "name": "Diebold-Mariano",
+    "serial_dependence": "HAC/Newey-West with maximum lag at least horizon_weeks - 1; preserve validated small-sample correction when implemented"
+  },
+  "schema": "aicrops-statistics-contract-v2",
+  "secondary_families": [
+    "M2_vs_M4",
+    "M3_vs_M5"
+  ],
+  "secondary_metrics": [
+    "RMSE",
+    "OOS_R2_relative_to_matched_M2",
+    "directional_accuracy"
+  ],
+  "status": "FROZEN"
+}

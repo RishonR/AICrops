@@ -1,0 +1,16 @@
+{
+  "current_critical_path": "Phase 4B primary handcrafted satellite feature completion and immutable/final-input validation; Phase 4B telemetry projected 2742.9 hours at its then-measured rate.",
+  "current_estimated_buffer_days": -88,
+  "current_eta": "2026-12-27T08:36:00Z",
+  "eta_evidence": {
+    "calculation_anchor_utc": "2026-09-04T02:36:00Z",
+    "eta_hours": 2742.9046149099095,
+    "observed_updated_utc": "2026-09-04T02:31:36.444969+00:00",
+    "status_artifact": "C:/Users/Agents/AICrops-phase4b-fast/artifacts/phase4b_fast/PHASE4B_CALENDAR_DECISION.json"
+  },
+  "hard_publication_deadline": "2026-09-30",
+  "internal_release_candidate": "2026-09-25",
+  "recovery_policy": "Cut optional scope before scientific validity: optional visualizations/SHAP variants/model families/sweeps/extra robustness/95-percent global sensitivity/trading strategy/synthetic imagery, then incomplete Prithvi. Never cut PIT controls, provenance, time OOS, M2-v-M3, DM, 95% paired interval, lags, honest reporting, reproducibility, or final isolation.",
+  "schedule_status": "BEHIND",
+  "schema": "aicrops-project-timeline-v1"
+}

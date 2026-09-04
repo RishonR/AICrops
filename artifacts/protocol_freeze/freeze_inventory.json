@@ -1,0 +1,81 @@
+{
+  "entries": [
+    {
+      "bytes": 1383,
+      "path": "artifacts/protocol_freeze/evaluation_contract.json",
+      "sha256": "e2dde57480966fef06f0f78e122f760b8bbad18128596a197ab01b952b33e088"
+    },
+    {
+      "bytes": 2800,
+      "path": "artifacts/protocol_freeze/feature_contract.json",
+      "sha256": "28bffee1d7978897d9c6ed63e861c1ae5e9d3081435509d1de2b8168c38623ce"
+    },
+    {
+      "bytes": 23366,
+      "path": "artifacts/protocol_freeze/global_crop_mask_availability_ledger.json",
+      "sha256": "293fdc5c3caf99a292b97c947839cecf60677688d524de651be2fe624b13fe13"
+    },
+    {
+      "bytes": 85391,
+      "path": "artifacts/protocol_freeze/global_scope_rule.json",
+      "sha256": "ba651534699e643acdb5b71c3c56684b4aa83fe0575b00f744c5e614a7f2189f"
+    },
+    {
+      "bytes": 1604,
+      "path": "artifacts/protocol_freeze/model_contract.json",
+      "sha256": "3ea1dfe46ea6c2f346ce14e2272d25a0e50113ec1d3734084904a9e8b6df0533"
+    },
+    {
+      "bytes": 2204,
+      "path": "artifacts/protocol_freeze/prithvi_contract.json",
+      "sha256": "426f6eb040044cfb44382abde44a63e637da2edc55109185f5069771f4fae350"
+    },
+    {
+      "bytes": 2253,
+      "path": "artifacts/protocol_freeze/protocol.json",
+      "sha256": "91c40c341d11270963867d1bf836b527c1053e25ca1f4569a7c024591b661461"
+    },
+    {
+      "bytes": 5466,
+      "path": "artifacts/protocol_freeze/reconciliation.json",
+      "sha256": "85a5f12b034c2eebb132f31ead32138c4afb8108059f2cb7ee1f495cdb3046e3"
+    },
+    {
+      "bytes": 1256,
+      "path": "artifacts/protocol_freeze/reporting_contract.json",
+      "sha256": "04231b6bd4dcf684def92f69d6c15489a574c46bc85d4ea8c6fde1bd9cac9785"
+    },
+    {
+      "bytes": 14440,
+      "path": "artifacts/protocol_freeze/source_data/faostat_maize_2012_2016_country_baseline.csv",
+      "sha256": "85b9a7e77789bcddca311b3f3d2e5b863ccfd816cd8ec9e294e3de6a34e09be6"
+    },
+    {
+      "bytes": 1322,
+      "path": "artifacts/protocol_freeze/statistics_contract.json",
+      "sha256": "abb3657a2d7e06c8ccb59e981d8a231d18668c6c28fa8a41141b4781d9db0ace"
+    },
+    {
+      "bytes": 1120,
+      "path": "artifacts/protocol_freeze/timeline.json",
+      "sha256": "20c558db358641deea72cb115ee3c1ee45a1846dd07480f2cb24c8f36a044c76"
+    },
+    {
+      "bytes": 44931,
+      "path": "scripts/build_protocol_freeze.py",
+      "sha256": "61108c763e9c9d5b5d0edfae4b02fe9ecbff1d6ddaddeae4ab13a70e192ae769"
+    },
+    {
+      "bytes": 9118,
+      "path": "scripts/validate_protocol_freeze.py",
+      "sha256": "4f093d17e81d49a88ae4d3f5e346e03f651f3841ff2c4d82fe80c7a6ac5ae552"
+    },
+    {
+      "bytes": 1939,
+      "path": "tests/test_protocol_freeze.py",
+      "sha256": "d1ed121e9472ed70db0db041a3708029da2cc17f09236343c4de67641b0a965d"
+    }
+  ],
+  "schema": "aicrops-protocol-freeze-inventory-v1",
+  "top_level_sha256": "8a5cccf8c01a94d959dcabd2e93f2418966576cc2757fb69436088dfcc675301"
+}

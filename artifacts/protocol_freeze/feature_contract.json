@@ -1,0 +1,63 @@
+{
+  "handcrafted_satellite": {
+    "aggregation": "Existing validated Phase 4B weekly corn-mask-only summary schema; raw observed values and quality/missingness remain distinct.",
+    "anomaly": "Phase 5 fold-indexed expected condition/anomaly: use only eligible outer-training prior crop years, at least three distinct prior years; no full-sample climatology or test/final observations; insufficient history stays missing with an indicator.",
+    "availability": "Complete-week causal windows must have observation_timestamp < allowed_cutoff <= forecast_origin and be source-availability valid.",
+    "indices": [
+      "NDVI",
+      "EVI",
+      "NDMI",
+      "NBR2"
+    ],
+    "lags_weeks": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "missingness": "No future imagery, bidirectional smoothing, or target-informed fill. Primary analysis is matched complete case; invalid causal observations are missing/ineligible. Any permitted median imputation and indicators are fitted within the training fold only."
+  },
+  "market": {
+    "blocked_features": [
+      "nearby_to_december_spread",
+      "intermediate_to_december_spread",
+      "volume",
+      "open_interest"
+    ],
+    "features": [
+      "lagged_return_1w",
+      "lagged_return_2w",
+      "lagged_return_4w",
+      "rolling_volatility_4w",
+      "week_of_year",
+      "week_sin",
+      "week_cos",
+      "days_to_first_notice",
+      "days_to_last_trade"
+    ],
+    "nearby_exposure_policy": "A distinct nearby exact-contract panel is currently not validated. It is not replaced by a continuous series and is excluded from the confirmatory primary target pending a separately frozen and validated contract panel.",
+    "source_contract": "Phase 2 individual December CBOT Corn settlement-adjusted close ledger",
+    "target_identity": "individual December ZCZ17 through ZCZ25; continuous/merged/back-adjusted contracts prohibited for confirmatory primary target"
+  },
+  "schema": "aicrops-feature-contract-v2",
+  "status": "FROZEN",
+  "usda_controls": {
+    "features": [
+      "us_top10_mean_tmax_c",
+      "us_top10_precip_sum_mm",
+      "us_top10_gdd_c_days",
+      "us_top10_extreme_heat_days",
+      "crop_stage_bin",
+      "growing_season_fraction",
+      "days_since_typical_planting",
+      "psd_six_geography_production_1000mt",
+      "psd_six_geography_ending_stocks_1000mt",
+      "psd_six_geography_stocks_to_use",
+      "psd_us_production_1000mt",
+      "psd_us_ty_exports_1000mt",
+      "psd_brazil_ty_exports_1000mt"
+    ],
+    "source_contract": "Phase 3B leakage-safe remediated control contract; first-release/as-of vintage only",
+    "vintage_rule": "Each control uses only a documented first-release/as-of vintage with availability_time <= forecast-origin cutoff. Revised/latest values cannot be backfilled."
+  }
+}

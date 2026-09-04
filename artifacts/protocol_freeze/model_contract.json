@@ -1,0 +1,38 @@
+{
+  "exploratory": "An all-information model is permitted only as clearly labeled point-in-time exploratory/practical upper bound and cannot replace M2 versus M3 attribution.",
+  "learner_policy": {
+    "primary": "Elastic Net / regularized linear family",
+    "robustness": "one approved nonlinear HistGradientBoostingRegressor family",
+    "selection": "bounded train-only chronological inner validation; no model zoo and no final-holdout selection."
+  },
+  "models": {
+    "M0": {
+      "features": [],
+      "forecast": "zero expected return/change; train-only seasonal naive is a documented secondary naive.",
+      "name": "NAIVE"
+    },
+    "M1": {
+      "features": "market contract only",
+      "name": "MARKET"
+    },
+    "M2": {
+      "features": "M1 plus frozen Phase 3B USDA/control contract",
+      "name": "MARKET_PLUS_USDA_CONTROLS"
+    },
+    "M3": {
+      "features": "M2 plus exactly NDVI/EVI/NDMI/NBR2 raw/anomaly/quality family under the feature budget",
+      "name": "MARKET_PLUS_USDA_CONTROLS_PLUS_HANDCRAFTED_SATELLITE"
+    },
+    "M4": {
+      "features": "M2 plus frozen Prithvi features; secondary and non-blocking",
+      "name": "MARKET_PLUS_USDA_CONTROLS_PLUS_PRITHVI"
+    },
+    "M5": {
+      "features": "M3 plus frozen Prithvi features; secondary",
+      "name": "MARKET_PLUS_USDA_CONTROLS_PLUS_HANDCRAFTED_SATELLITE_PLUS_PRITHVI"
+    }
+  },
+  "nested_feature_family_rule": "M0/M1/M2 must reject any satellite variable; M3 must include the exact matched M2 controls before satellite variables are added.",
+  "schema": "aicrops-model-contract-v2",
+  "status": "FROZEN"
+}

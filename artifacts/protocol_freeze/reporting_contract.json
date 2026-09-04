@@ -1,0 +1,19 @@
+{
+  "amendments": "Append-only new protocol version with reason, timestamp, affected sections, prior-result exposure, and an explicit declaration whether affected final results were consulted. Exploratory work never rewrites confirmatory choices.",
+  "classes": [
+    "PRIMARY",
+    "SECONDARY",
+    "ROBUSTNESS",
+    "EXPLORATORY"
+  ],
+  "final_holdout": "One-way door: after final evaluation begins, only correctness defects can cause reruns; each needs a defect record, affected outputs, commit identity, non-optimization evidence, and complete affected-comparison rerun.",
+  "interpretation": {
+    "causal_language": "forbidden; importance is predictive/descriptive, not causal.",
+    "permutation_importance": "OOS/fold-level descriptive importance using the exact evaluated realization",
+    "shap": "permitted where technically appropriate"
+  },
+  "null_results": "All primary comparisons and all lag results are reported regardless of sign or statistical significance. Negative years/results are never deleted.",
+  "practical_meaning": "Always report absolute and relative MAE/RMSE change, OOS R2, and year stability. No trading-profit claim follows from forecast error alone.",
+  "schema": "aicrops-reporting-contract-v2",
+  "status": "FROZEN"
+}

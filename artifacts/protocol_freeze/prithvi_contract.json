@@ -1,0 +1,33 @@
+{
+  "aggregation": "primary element-wise mean of valid fixed repeated-site 192-d embeddings; persist expected/valid site count, coverage fraction, exclusions, reasons, and vector for every geography × crop-year × origin.",
+  "four_frame": "Use the already validated causal Phase 4A/current implementation four-frame ordering, search window, availability cutoff, cloud policy, substitution/gap policy, and missing-frame policy. Every frame must be available at the forecast origin.",
+  "global_authority": "The target-blind country universe, subnational boundaries/support, mask availability ledger, fixed site manifests, and causal source rule must all be frozen and eligible before global Prithvi production. Otherwise state BLOCKED without substituting sites.",
+  "independence": "Mandatory runtime rejection of the mutable Phase4B cache root; only immutable provenance-verified source acquisition/handoffs are admissible.",
+  "model": {
+    "checkpoint_sha256": "d47326db9bad502b611f73e3e3f3a0e68b7b82640d67c22c795417f7209f8d70",
+    "embedding_width": 192,
+    "id": "ibm-nasa-geospatial/Prithvi-EO-2.0-tiny-TL",
+    "revision": "335eadc2c45ad5abe7bd307223e1c48c5b60c41b"
+  },
+  "observation": "geography × crop year × forecast origin; repeated patches/sites are inputs to one regional representation and never independent futures observations.",
+  "role": "Secondary; inability to finish Prithvi does not block M2 versus M3 handcrafted-satellite publication.",
+  "schema": "aicrops-prithvi-contract-v2",
+  "sites": {
+    "candidates_per_macrostratum": [
+      24,
+      32,
+      48
+    ],
+    "prohibited_inputs": [
+      "futures_targets",
+      "returns",
+      "correlations",
+      "model_performance",
+      "DM_tests",
+      "forecast_error"
+    ],
+    "selection": "target-blind, fixed after selection, boundary/mask tied, reused through time",
+    "stability_rule": "For each N versus next larger candidate, select the smallest N only if median cosine similarity of 192-d regional mean embeddings >= 0.99 and median relative L2 difference <= 0.05. Report lower tail and valid-stack coverage. If 24 fails compare 32 vs 48; if unavailable, BLOCKED."
+  },
+  "status": "FROZEN_SECONDARY"
+}

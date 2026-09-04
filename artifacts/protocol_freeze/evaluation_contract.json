@@ -1,0 +1,62 @@
+{
+  "forecast_frequency": "weekly",
+  "partitions": [
+    "development",
+    "final"
+  ],
+  "preprocessing": "Scaling, centering, imputation, anomaly references, dimensionality reduction, feature selection, and tuning are fitted only inside the relevant training fold.",
+  "prohibited": [
+    "random_train_test_split",
+    "final_outcomes_in_development_input",
+    "test_set_feature_selection",
+    "full_sample_scaler",
+    "future_fold_imputation",
+    "final_holdout_model_selection"
+  ],
+  "research_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "schema": "aicrops-evaluation-contract-v2",
+  "split": {
+    "design": "expanding window; purge any training target whose target_end reaches the first test cutoff",
+    "development_oos": [
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "final_terminal_holdout": [
+      2025
+    ],
+    "initial_train": [
+      2017,
+      2018,
+      2019,
+      2020
+    ]
+  },
+  "status": "FROZEN",
+  "target": {
+    "identity_fields": [
+      "forecast_origin",
+      "information_cutoff",
+      "contract_identity",
+      "target_start",
+      "target_end",
+      "evaluation_partition"
+    ],
+    "primary": "next-week individual-contract CBOT Corn return/change under the Phase 2 settlement construction",
+    "secondary_horizons_weeks": [
+      2,
+      4
+    ]
+  }
+}

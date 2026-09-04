@@ -1,0 +1,110 @@
+{
+  "implementation_alignment_required_before_confirmatory_execution": [
+    "Current final-modeling implementation reports RMSE paired summaries and must be aligned to the frozen MAE/absolute-loss DM/Holm/paired-block specification before a confirmatory run.",
+    "Current final-modeling learner and fold configuration must be instantiated from this frozen contract rather than selected from pre-freeze defaults.",
+    "Executable OOS permutation-importance identity and bounded robustness outputs must be added/verified against the evaluated fitted models before final interpretation.",
+    "Final experiment provenance must bind the complete frozen component set, upstream source artifacts, masks, panel rows, and output inventory under an immutable run identity."
+  ],
+  "rules": [
+    {
+      "repository_state": "MATCHES",
+      "resolution": "Retained.",
+      "topic": "2017-2025 period and 2025 terminal season"
+    },
+    {
+      "repository_state": "MATCHES",
+      "resolution": "Retained as confirmatory primary; nearby continuous proxy remains prohibited/unvalidated.",
+      "topic": "individual December settlement/contract semantics"
+    },
+    {
+      "repository_state": "SUPERSEDED",
+      "resolution": "Earlier six-economy conditional-global rule is superseded by this target-blind FAOSTAT 2012-2016 >=90% production/cost rule.",
+      "topic": "global scope country rule"
+    },
+    {
+      "repository_state": "MATCHES",
+      "resolution": "Phase 3B point-in-time USDA/control contract retained.",
+      "topic": "M2 controls"
+    },
+    {
+      "repository_state": "MATCHES",
+      "resolution": "Retain NDVI/EVI/NDMI/NBR2 and Phase 4B weekly schema.",
+      "topic": "handcrafted indices and weekly semantics"
+    },
+    {
+      "repository_state": "MATCHES",
+      "resolution": "Retain fold-indexed prior-year causal expected-condition/anomaly rule.",
+      "topic": "anomaly construction"
+    },
+    {
+      "repository_state": "MATCHES",
+      "resolution": "Retained; site stability thresholds are superseded below.",
+      "topic": "Prithvi identity/mean 192-d aggregation"
+    },
+    {
+      "repository_state": "SUPERSEDED",
+      "resolution": "Existing target-blind 24/32/48 candidate protocol remains, but this freeze supersedes its lower stability thresholds with median cosine >=0.99 and relative L2 <=5%.",
+      "topic": "Prithvi site-count stability threshold"
+    },
+    {
+      "repository_state": "SUPERSEDED",
+      "resolution": "The original 1/2/4 co-primary horizon framing is superseded: next-week is primary; 2/4 week targets are secondary robustness.",
+      "topic": "primary target/horizons"
+    },
+    {
+      "repository_state": "SUPERSEDED",
+      "resolution": "Original RMSE/Clark-West/horizon-Holm authority is superseded by MAE/absolute-loss Diebold-Mariano/lag-family Holm. Existing implementation must be amended before confirmatory execution.",
+      "topic": "primary loss/inference/multiplicity"
+    },
+    {
+      "repository_state": "MATCHES",
+      "resolution": "2025 remains terminal final; development must reject it before outcome loading.",
+      "topic": "final holdout protection"
+    },
+    {
+      "repository_state": "CONFLICT_LIMITATION_DISCLOSED",
+      "resolution": "Existing frozen protocol records that prior Yahoo-proxy/post-hoc work opened 2024-2025 outcomes. This freeze did not consult those results and the individual-contract confirmatory panel remains computationally sealed, but no claim of investigator-naivete to all legacy-period information is permitted.",
+      "topic": "legacy proxy exposure to 2024-2025 outcomes"
+    },
+    {
+      "repository_state": "MATCHES",
+      "resolution": "Prohibited.",
+      "topic": "random split"
+    },
+    {
+      "repository_state": "SUPERSEDED",
+      "resolution": "This freeze permits bounded Elastic Net primary plus one approved nonlinear robustness learner; any runner using other candidates must be aligned before use.",
+      "topic": "model learner choices"
+    }
+  ],
+  "schema": "aicrops-protocol-reconciliation-v1",
+  "section_classification": {
+    "A_study_scope": "MATCHES",
+    "B_global_country_inclusion": "SUPERSEDED",
+    "C_deadline_contingency": "MATCHES",
+    "D_crop_mask_spatial_eligibility": "MATCHES",
+    "E_handcrafted_feature_freeze": "MATCHES",
+    "F_market_usda_contract": "MATCHES",
+    "G_prithvi_scientific_freeze": "SUPERSEDED",
+    "H_model_hierarchy": "SUPERSEDED",
+    "I_target_horizon": "SUPERSEDED",
+    "J_out_of_sample_design": "SUPERSEDED",
+    "K_preprocessing_model_selection": "CONFLICT_IMPLEMENTATION_ALIGNMENT_REQUIRED",
+    "L_lag_information_incorporation": "SUPERSEDED",
+    "M_primary_metrics": "SUPERSEDED",
+    "N_statistical_inference": "CONFLICT_IMPLEMENTATION_ALIGNMENT_REQUIRED",
+    "O_practical_economic_meaning": "MATCHES",
+    "P_interpretability": "ABSENT_EXECUTABLE_FINAL_REALIZATION",
+    "Q_ablations": "MATCHES",
+    "R_robustness": "ABSENT_EXECUTABLE_FINAL_SUITE",
+    "S_null_reporting": "MATCHES",
+    "T_artifact_provenance": "CONFLICT_IMPLEMENTATION_ALIGNMENT_REQUIRED",
+    "U_final_holdout_governance": "MATCHES",
+    "V_publication_timeline": "ABSENT_BEFORE_THIS_FREEZE",
+    "W_hard_milestones": "ABSENT_BEFORE_THIS_FREEZE",
+    "X_schedule_recovery": "ABSENT_BEFORE_THIS_FREEZE",
+    "Y_deferred_scope_creep": "MATCHES",
+    "Z_required_freeze_artifacts": "ABSENT_BEFORE_THIS_FREEZE"
+  },
+  "status": "COMPLETE_NO_UNRESOLVED_SCIENTIFIC_CONFLICT"
+}
