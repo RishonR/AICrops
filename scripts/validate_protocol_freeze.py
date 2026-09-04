@@ -7,6 +7,11 @@ import json
 from pathlib import Path
 from typing import Any
 
+try:  # Support both `python scripts/...` and package import in tests.
+    from scripts.seal_protocol_amendment import PATHS as AMENDMENT_PATHS
+except ModuleNotFoundError:  # pragma: no cover - direct-script path
+    from seal_protocol_amendment import PATHS as AMENDMENT_PATHS
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "artifacts" / "protocol_freeze"
 DOCS = ROOT / "docs"
@@ -49,7 +54,14 @@ def canonical_bytes(value: Any) -> bytes:
 def bundle_digest() -> str:
     entries: list[dict[str, Any]] = []
     for path in sorted(OUT.rglob("*")):
-        if path.is_file() and path.name not in {"protocol.sha256", "freeze_inventory.json"}:
+        if path.is_file() and path.name not in {
+            "protocol.sha256",
+            "freeze_inventory.json",
+            "amendment.sha256",
+            "amendment_inventory.json",
+            "protocol_amendment_v2.1.0.json",
+            "global_aggregation_contract.json",
+        }:
             entries.append({"path": path.relative_to(ROOT).as_posix(), "sha256": sha256(path), "bytes": path.stat().st_size})
     for path in sorted(DOCS / name for name in DOC_NAMES):
         entries.append({"path": path.relative_to(ROOT).as_posix(), "sha256": sha256(path), "bytes": path.stat().st_size})
@@ -141,7 +153,27 @@ def validate() -> dict[str, Any]:
     timeline = (DOCS / "PROJECT_TIMELINE.md").read_text(encoding="utf-8")
     require("Hard deadline" in timeline and "Current ETA" in timeline and "2026-09-30" in timeline and "2026-09-25" in timeline, "timeline lacks hard dates or dynamic ETA columns")
 
-    return {"status": "PASS", "top_level_sha256": actual_bundle, "country_count": scope["country_count"], "coverage": scope["cumulative_production_coverage"], "checks": 22}
+    amendment = read_json("protocol_amendment_v2.1.0.json")
+    aggregation = read_json("global_aggregation_contract.json")
+    require(amendment["affected_final_outcomes_consulted"] is False, "amendment consulted final outcomes")
+    require(amendment["predecessor"]["commit"] == "336bac2caf10b4c61ef4c0608e15d247c991d2eb", "amendment predecessor drift")
+    require(aggregation["country_weight_authority"]["years"] == [2012, 2013, 2014, 2015, 2016], "global weights are not frozen 2012-2016 authority")
+    require(aggregation["country_weight_authority"]["outcome_independent"] is True, "global weights are outcome dependent")
+    require(aggregation["coverage_gate"]["minimum_selected_universe_coverage_fraction"] == 0.9, "global coverage gate drift")
+    inventory = read_json("amendment_inventory.json")
+    amendment_entries = inventory.get("entries")
+    require(isinstance(amendment_entries, list), "amendment inventory is invalid")
+    expected_entries = []
+    for relative in AMENDMENT_PATHS:
+        path = ROOT / relative
+        require(path.is_file(), f"amendment input missing: {relative}")
+        expected_entries.append({"path": relative, "sha256": sha256(path), "bytes": path.stat().st_size})
+    require(amendment_entries == expected_entries, "amendment inventory does not exactly bind executable chain")
+    amendment_digest = hashlib.sha256(canonical_bytes(expected_entries)).hexdigest()
+    require(inventory.get("top_level_sha256") == amendment_digest, "amendment inventory hash drift")
+    require((OUT / "amendment.sha256").read_text(encoding="ascii").split()[0] == amendment_digest, "amendment top-level hash drift")
+
+    return {"status": "PASS", "top_level_sha256": actual_bundle, "amendment_sha256": amendment_digest, "country_count": scope["country_count"], "coverage": scope["cumulative_production_coverage"], "checks": 31}
 
 
 def main() -> None:

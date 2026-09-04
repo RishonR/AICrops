@@ -8,6 +8,7 @@ artifact with SHA-256.
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import os
@@ -66,6 +67,14 @@ ID_COLUMNS = [
 
 def main() -> None:
     """Execute collection verification, training, inference, and artifact sealing."""
+    parser = argparse.ArgumentParser(description="Deprecated Yahoo-proxy exploratory runner")
+    parser.add_argument("--legacy-exploratory", action="store_true")
+    args = parser.parse_args()
+    if not args.legacy_exploratory:
+        raise RuntimeError(
+            "DEPRECATED: this is Yahoo ZC=F exploratory history, not confirmatory/final/publication research. "
+            "Use scripts/run_confirmatory_research.py; explicit --legacy-exploratory is required for historical reproduction."
+        )
     if FINAL_OUTPUT.exists():
         raise RuntimeError(f"refusing to overwrite immutable run directory: {FINAL_OUTPUT}")
     if OUTPUT.exists():

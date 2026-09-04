@@ -19,3 +19,11 @@ A true method change needs a new versioned protocol-amendment artifact created *
 ## Scope contingency
 
 At the 2026-09-13 data-scope gate, coverage/availability and feasibility—not predictive outcomes—determine whether the actual claim must be narrower than the theoretical >=90% global universe. The study must report achieved coverage and blocked regions accurately.
+
+## Recorded amendment
+
+`artifacts/protocol_freeze/protocol_amendment_v2.1.0.json` is the append-only
+pre-analysis executable-alignment amendment to v2.0.0.  It does not rewrite or
+replace the original candidate.  Its companion `amendment_inventory.json` and
+`amendment.sha256` cryptographically bind the amendment, aggregation contract,
+confirmatory configuration/runner, executable contract, validator, and tests.

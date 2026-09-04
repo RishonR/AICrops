@@ -1,0 +1,56 @@
+{
+  "entries": [
+    {
+      "bytes": 1484,
+      "path": "artifacts/protocol_freeze/protocol_amendment_v2.1.0.json",
+      "sha256": "b6ed2031578f7b1df2769babb76338a4613b836ba9852450f3728b74b8b15185"
+    },
+    {
+      "bytes": 2395,
+      "path": "artifacts/protocol_freeze/global_aggregation_contract.json",
+      "sha256": "d3801b5ffa8118cdb6ca28d387c171733574741312e8c0d280bf16257af61962"
+    },
+    {
+      "bytes": 1392,
+      "path": "config/confirmatory_research.yaml",
+      "sha256": "ab6b4db5d8d6eae47d78ff3e17a344653b5227ed415f621a06adef70fb53720f"
+    },
+    {
+      "bytes": 3168,
+      "path": "scripts/run_confirmatory_research.py",
+      "sha256": "752a583623f165406b92710c39bb4c7bef4bfbff0fe985f1a98124d40a28ecab"
+    },
+    {
+      "bytes": 15370,
+      "path": "src/aicrops/confirmatory.py",
+      "sha256": "35c51956a73ce77bf2f25cc5cb2db294d502c18ed997a6ae021c6674edb9a29e"
+    },
+    {
+      "bytes": 1819,
+      "path": "scripts/seal_protocol_amendment.py",
+      "sha256": "e68c14f6d54db14d3a078d69a7ed60d2badbb47f53aee8f5e1b0f99ecf8dc122"
+    },
+    {
+      "bytes": 11282,
+      "path": "scripts/validate_protocol_freeze.py",
+      "sha256": "0822c2d037798f56ceb915895c82b45f26c96654b1e01d9c822a8593ddf52f63"
+    },
+    {
+      "bytes": 3924,
+      "path": "tests/test_confirmatory_conformance.py",
+      "sha256": "c78576e8623488be717d320e258217fb6c6843bcefdf60e8085cb7009aec4d77"
+    },
+    {
+      "bytes": 8527,
+      "path": "docs/RESEARCH_PROTOCOL_FREEZE.md",
+      "sha256": "6ab9b14ce89f63bc74c8e4476e15e4f93acaf0460d6d0555c6623a762b6347ad"
+    },
+    {
+      "bytes": 2229,
+      "path": "docs/PROTOCOL_CHANGE_POLICY.md",
+      "sha256": "97fe4f2f10ee39be58f9df3273be8c5f0b68a136c57be18f8f6773f0f40c0f5b"
+    }
+  ],
+  "schema": "aicrops-protocol-amendment-inventory-v1",
+  "top_level_sha256": "90598ef6fd961e1a3cc17cd6771ba8e8030079fbeeec0de6a5aaa7f018a2e0d6"
+}

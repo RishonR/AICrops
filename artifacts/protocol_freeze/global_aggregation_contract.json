@@ -1,0 +1,33 @@
+{
+  "schema": "aicrops-global-aggregation-contract-v1",
+  "status": "FROZEN_PRE_ANALYSIS",
+  "country_weight_authority": {
+    "source": "artifacts/protocol_freeze/global_scope_rule.json",
+    "years": [2012, 2013, 2014, 2015, 2016],
+    "measure": "FAOSTAT QCL Maize (corn) mean production tonnes",
+    "outcome_independent": true,
+    "forbidden_inputs": ["current_year_production", "futures_returns", "model_errors", "correlations", "DM_statistics", "predictive_performance"]
+  },
+  "country_representation": "Each selected country first produces its frozen causally-valid regional representation using its authorized geographic/subnational support, crop mask, availability ledger, and repeated-site rule. Membership is never selected from forecasting performance.",
+  "aggregates": {
+    "US": "Frozen U.S. representation generated from authorized U.S. subnational support.",
+    "FOREIGN": "Production-weighted selected-country representation excluding United States.",
+    "GLOBAL": "Production-weighted selected-country representation including United States."
+  },
+  "weighting": {
+    "handcrafted": "Apply fixed weights independently to every permitted NDVI, EVI, NDMI, NBR2 raw/anomaly/quality feature.",
+    "prithvi": "Apply the same fixed weights element-wise to every one of 192 embedding dimensions.",
+    "renormalization": "Permitted only over causally eligible available geographies when the frozen coverage gate is satisfied."
+  },
+  "coverage_gate": {
+    "minimum_selected_universe_coverage_fraction": 0.9,
+    "required_persisted_fields": ["frozen_expected_weight", "available_eligible_weight", "selected_universe_coverage_fraction", "global_production_coverage_fraction", "excluded_geography_ids", "exclusion_reasons"],
+    "failure": "INELIGIBLE; do not silently relabel as global or fabricate/future-fill imagery or embeddings."
+  },
+  "model_use": {
+    "primary": "M3-GLOBAL = M2 + GLOBAL handcrafted representation; frozen primary satellite-value test is M2 vs M3-GLOBAL.",
+    "secondary_geography_ablations": ["M3-US = M2 + US", "M3-FOREIGN = M2 + FOREIGN", "M3-US+FOREIGN = M2 + separate US and FOREIGN", "M3-US vs M3-US+FOREIGN is secondary only"],
+    "prithvi": "Apply analogous US/FOREIGN/GLOBAL definitions to secondary M4/M5 when available.",
+    "prohibition": "Do not create 28 country-specific model predictors for the primary confirmatory model."
+  }
+}

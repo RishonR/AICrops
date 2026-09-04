@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import platform
 import subprocess
@@ -57,6 +58,14 @@ COSTS_BPS = (0.0, 5.0, 10.0, 25.0)
 
 def main() -> None:
     """Train experts, stack out-of-fold predictions, evaluate decisions, and seal artifacts."""
+    parser = argparse.ArgumentParser(description="Deprecated exploratory Yahoo-proxy extension")
+    parser.add_argument("--legacy-exploratory", action="store_true")
+    args = parser.parse_args()
+    if not args.legacy_exploratory:
+        raise RuntimeError(
+            "DEPRECATED: this post-hoc Yahoo-proxy ensemble is exploratory only; "
+            "it cannot be used as confirmatory/final/publication analysis."
+        )
     if FINAL_OUTPUT.exists():
         raise RuntimeError(f"refusing to overwrite immutable ensemble run: {FINAL_OUTPUT}")
     if STAGING.exists():

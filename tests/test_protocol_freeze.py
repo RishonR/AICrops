@@ -9,7 +9,7 @@ from scripts.validate_protocol_freeze import OUT, ProtocolFreezeError, bundle_di
 def test_protocol_freeze_verifies() -> None:
     result = validate()
     assert result["status"] == "PASS"
-    assert result["checks"] == 22
+    assert result["checks"] == 31
 
 
 def test_protocol_hash_replays_from_complete_bundle() -> None:

@@ -55,3 +55,30 @@ The hard submission deadline is 2026-09-30; the internal release candidate is 20
 ## Authority reconciliation
 
 The package records every relevant existing authority as MATCHES, SUPERSEDED, CONFLICT, or ABSENT in `reconciliation.json`. Superseded rules are explicitly recorded: prior conditional six-economy global scope; primary horizon framing; RMSE/Clark–West/horizon-Holm inference; and less strict existing site-stability thresholds. No unresolved conflict requiring a human decision was found.
+
+## Append-only amendment v2.1.0-amendment-1
+
+The original v2.0.0 candidate remains immutable audit history.  Before confirmatory
+outcomes were consulted, `protocol_amendment_v2.1.0.json` closed an independent
+review's executable-conformance findings.  It binds the authoritative
+`global_aggregation_contract.json`, confirmatory target/configuration/runner, and
+fail-closed validation suite.  The amendment makes **M3-GLOBAL = M2 + GLOBAL
+handcrafted representation** the primary geographic realization.  M3-US,
+M3-FOREIGN, and M3-US+FOREIGN are secondary geographic ablations; a M3-US versus
+M3-US+FOREIGN comparison is secondary and cannot change the primary conclusion.
+
+For every origin, fixed 2012–2016 production weights are applied independently to
+each approved handcrafted feature and element-wise to all 192 Prithvi dimensions.
+US uses its authorized subnational representation; FOREIGN excludes the US;
+GLOBAL includes the selected countries.  Eligible-country renormalization is
+allowed only at or above the frozen 90% selected-universe coverage gate.  Persisted
+coverage fields include expected and eligible weight, selected/global coverage,
+excluded IDs, and reasons.  Below the gate an aggregate is INELIGIBLE—not global.
+
+The only confirmatory entry point is `scripts/run_confirmatory_research.py` with
+`config/confirmatory_research.yaml`.  It requires the Phase 2 individual December
+contract authority (`ZCZ17`–`ZCZ25`) and fails closed rather than substituting
+Yahoo `ZC=F`, continuous, merged, back-adjusted, or missing-identity targets.
+Legacy Yahoo paths remain historical exploratory code and are no longer a default
+publication/final execution route.  Final predictive results were not used to
+choose or repair the frozen scientific protocol.

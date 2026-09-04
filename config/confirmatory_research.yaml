@@ -1,0 +1,30 @@
+# Authoritative pre-analysis confirmatory execution configuration.
+# This path is intentionally separate from config/research_proxy.yaml.
+schema: aicrops-confirmatory-config-v1
+protocol_version: 2.1.0-amendment-1
+target:
+  authority: artifacts/phase2/phase2_manifest.json
+  identity: individual_december_contracts
+  contracts: [ZCZ17, ZCZ18, ZCZ19, ZCZ20, ZCZ21, ZCZ22, ZCZ23, ZCZ24, ZCZ25]
+  primary_horizon_weeks: 1
+  secondary_horizon_weeks: [2, 4]
+evaluation:
+  initial_train_years: [2017, 2018, 2019, 2020]
+  development_oos_years: [2021, 2022, 2023, 2024]
+  final_terminal_holdout: [2025]
+  split: expanding_window_with_target_overlap_purge
+models:
+  primary: elastic_net
+  robustness: hist_gradient_boosting_regressor
+statistics:
+  primary_metric: MAE
+  primary_test: absolute_loss_diebold_mariano
+  holm_lags_weeks: [0, 1, 2, 4]
+  confidence_interval: within_season_non_circular_moving_block_bootstrap
+inputs:
+  market_controls: artifacts/phase2/phase2_manifest.json
+  usda_controls: artifacts/phase3_remediation/phase3_remediation_manifest.json
+  satellite_features: artifacts/phase4b/CONFIRMATORY_SATELLITE_FEATURES_REQUIRED.json
+  crop_mask_authority: artifacts/protocol_freeze/global_crop_mask_availability_ledger.json
+  geography_manifest: artifacts/protocol_freeze/global_scope_rule.json
+  global_aggregation_contract: artifacts/protocol_freeze/global_aggregation_contract.json

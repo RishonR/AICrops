@@ -1,7 +1,8 @@
-"""Execute the frozen exploratory satellite-versus-controls research analysis."""
+"""Deprecated Yahoo-proxy exploratory analysis; never confirmatory publication authority."""
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -19,6 +20,14 @@ from aicrops.walk_forward import evaluate_feature_sets
 
 def main() -> None:
     """Verify inputs, train paired models, and persist paper-oriented outputs."""
+    parser = argparse.ArgumentParser(description="Deprecated Yahoo-proxy exploratory runner")
+    parser.add_argument("--legacy-exploratory", action="store_true")
+    args = parser.parse_args()
+    if not args.legacy_exploratory:
+        raise RuntimeError(
+            "DEPRECATED: Yahoo ZC=F proxy analysis is exploratory only. "
+            "Use scripts/run_confirmatory_research.py for confirmatory work."
+        )
     config = load_research_config("config/research_proxy.yaml")
     output = Path("experiments/satellite-multihorizon-publication-v2")
     if output.exists():

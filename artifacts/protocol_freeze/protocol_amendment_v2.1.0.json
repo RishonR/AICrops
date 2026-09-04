@@ -1,0 +1,15 @@
+{
+  "schema": "aicrops-protocol-amendment-v1",
+  "version": "2.1.0-amendment-1",
+  "status": "FROZEN_PRE_ANALYSIS_EXECUTABLE_ALIGNMENT",
+  "timestamp_utc": "2026-09-04T03:00:00Z",
+  "predecessor": {"version": "2.0.0", "commit": "336bac2caf10b4c61ef4c0608e15d247c991d2eb", "bundle_sha_file": "artifacts/protocol_freeze/protocol.sha256"},
+  "reason": "Independent adversarial review identified a gap between the v2.0.0 scientific contract and reachable legacy Yahoo-proxy executable paths, final-holdout enforcement, exact M2/M3 feature nesting, inference, provenance, and cross-geography aggregation implementation.",
+  "affected_sections": ["global aggregation", "executable target", "legacy command safety", "feature hierarchy", "OOS isolation", "learners", "statistics", "provenance"],
+  "prior_result_exposure": "No confirmatory/final predictive results were consulted. This amendment repairs pre-analysis executable conformance only.",
+  "affected_final_outcomes_consulted": false,
+  "expected_impact": "No intended change to the confirmatory estimand; fail-closed execution replaces incompatible legacy proxy defaults.",
+  "approver": "protocol-freeze branch review closure",
+  "new_authorities": ["artifacts/protocol_freeze/global_aggregation_contract.json", "config/confirmatory_research.yaml", "scripts/run_confirmatory_research.py", "src/aicrops/confirmatory.py"],
+  "statement": "Final predictive results were not used to choose or repair the frozen scientific protocol."
+}
