@@ -69,8 +69,8 @@ def main():
     baseline = load_frozen_baseline(args.baseline)
     code = [
         Path(__file__),
-        *sorted((ROOT / "src/aicrops").glob("*.py")),
-        *(ROOT / name for name in ("pyproject.toml", "uv.lock", "requirements.txt")),
+        *sorted((ROOT / "src/aicrops").rglob("*.py")),
+        *(ROOT / name for name in ("pyproject.toml", "uv.lock")),
     ]
     inputs = [args.source_manifest, args.panel, args.membership_oracle, args.baseline]
     config = dict(
@@ -133,8 +133,12 @@ def main():
             for p in sorted(args.output.rglob("*"))
             if p.is_file()
         }
-        write_json(args.output / "result.json", result)
-        print(json.dumps({k: v for k, v in result.items() if k != "artifact_sha256"}))
+        receipt = args.output / "result.json"
+        write_json(receipt, result)
+        print(json.dumps({
+            **{key: value for key, value in result.items() if key != "artifact_sha256"},
+            "result_sha256": sha(receipt),
+        }))
     except Exception as error:
         failure = args.output / f"failure_{len(list(args.output.glob('failure_*.json'))):04d}.json"
         write_json(

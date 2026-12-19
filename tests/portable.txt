@@ -3,6 +3,7 @@ tests/test_sample_pipeline.py
 tests/test_walk_forward.py
 tests/test_baselines.py
 tests/test_source_contract.py
+tests/test_candidate_verification.py
 tests/test_full_cohort_features.py
 --deselect=tests/test_full_cohort_features.py::test_failed_coverage_keeps_enrolled_row_and_denominator_with_explicit_missingness
 --deselect=tests/test_full_cohort_features.py::test_approved_sensitivities_change_missingness_without_changing_cohort

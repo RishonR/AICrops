@@ -33,6 +33,7 @@ The demonstration uses small fixture inputs and writes a manifest. Use a new out
 | `config/` and `configs/` | Sample configuration and versioned protocol records |
 | `tests/` | Unit tests, fixtures, and data-dependent integration tests |
 | [Study design](docs/STUDY_DESIGN.md) | Scope, quality thresholds, and analysis plan |
+| [Statistical validity](docs/STATISTICAL_VALIDITY.md) | Prespecification, leakage checks, run integrity, and reporting limits |
 | [Data and reproducibility](docs/REPRODUCIBILITY.md) | Data access, artifact policy, and source provenance |
 | [Evidence snapshot](evidence/README.md) | Aggregate validation outcomes as of 19 December 2026 |
 
