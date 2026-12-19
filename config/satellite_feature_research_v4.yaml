@@ -1,0 +1,51 @@
+# Frozen post-hoc satellite feature-engineering study.
+schema_version: 1
+study:
+  run_id: posthoc-satellite-features-v4
+  parent_run: experiments/final-exploratory-proxy-v8
+  status: posthoc_exploratory_final_years_previously_opened
+  geography: [Iowa, Illinois, Nebraska, Minnesota]
+  source_seasons: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  modeled_seasons: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  development_seasons: [2019, 2020, 2021, 2022, 2023]
+  retrospective_seasons: [2024, 2025]
+  horizons_trading_days: [1, 3, 5, 10, 20]
+feature_contract:
+  satellite_source: Sentinel-2_SR_Harmonized_state_weekly_prior_year_CDL_mask
+  minimum_prior_seasons_for_anomaly: 2
+  weekly_changes: [1, 2, 4]
+  seasonal_alignment: within_state_season_week_ordinal
+  anomaly_reference: strictly_earlier_seasons_only
+  state_dispersion: [population_std, min, max]
+  interactions:
+    - ndwi_anomaly_x_temperature
+    - ndwi_2week_change_x_precipitation
+    - ndvi_anomaly_x_usda_crop_condition
+  common_complete_rows_required: true
+feature_families:
+  - conventional_controls
+  - controls_plus_indices
+  - controls_plus_changes
+  - controls_plus_anomalies
+  - controls_plus_dispersion
+  - controls_plus_interactions
+  - controls_plus_all_engineered
+models:
+  families: [ridge, lasso, random_forest]
+  random_seed: 1729
+  random_forest_estimators: 300
+  random_forest_min_samples_leaf: 3
+evaluation:
+  development_min_train_rows: 40
+  development_test_rows: 10
+  base_label_purging: target_end_strictly_before_test_cutoff
+  bootstrap_repetitions: 5000
+  bootstrap_block_size: 4
+  uncertainty: within_season_start_constrained_moving_block_bootstrap
+  importance_repetitions: 20
+claims:
+  confirmatory: false
+  causal: false
+  tradable: false
+  official_settlement: false
+  market_integration_lag_identified: false

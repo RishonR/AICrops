@@ -1,0 +1,11 @@
+test,years,requests,pass_all_four,pass_any
+raw,2017-24,2356,1376,1376
+raw,2021-24,1172,831,831
+omit_coordinate_sensitive,2017-24,2356,1376,1376
+omit_coordinate_sensitive,2021-24,1172,831,831
+omit_country_mismatch,2017-24,2356,1376,1376
+omit_country_mismatch,2021-24,1172,831,831
+require_resolved_calendar,2017-24,2356,860,860
+require_resolved_calendar,2021-24,1172,510,510
+require_both,2017-24,2356,860,860
+require_both,2021-24,1172,510,510

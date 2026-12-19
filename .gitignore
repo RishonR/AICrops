@@ -216,3 +216,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AICrops local research inputs and outputs
+/.uv-cache/
+/data/
+/artifacts/
+/experiments/
+/runs/
+/runtime-state/
+*.parquet
+*.tif
+*.tiff
+*.pkl
+*.joblib

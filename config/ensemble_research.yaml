@@ -1,0 +1,52 @@
+# Frozen post-hoc exploratory expert-mixture extension of final-exploratory-proxy-v8.
+schema_version: 1
+study:
+  parent_run: experiments/final-exploratory-proxy-v8
+  status: posthoc_exploratory_extension_final_years_previously_opened
+  seasons: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  development_seasons: [2017, 2018, 2019, 2020, 2021, 2022, 2023]
+  retrospective_evaluation_seasons: [2024, 2025]
+  horizons_trading_days: [1, 3, 5, 10, 20]
+  target: yahoo_zc_continuous_proxy_return_not_official_settlement
+financial_dynamics:
+  return_definition: log_return
+  availability_required_at_or_before_cutoff: true
+  return_lag_weeks: [1]
+  momentum_lag_weeks: [2, 4]
+  volatility_window_weeks: 4
+  continuity_required_days_per_week: 7
+experts:
+  financial_expert:
+    includes: [finance_close, calendar, financial_dynamics]
+  agro_expert:
+    includes: [financial_expert, weather, usda_crop_progress]
+  satellite_expert:
+    includes: [agro_expert, sentinel_spectral_indices]
+    excludes: [satellite_scene_count, satellite_valid_pixel_count]
+base_models:
+  families: [ridge, lasso, random_forest]
+  combination: equal_weight_mean_of_base_model_predictions
+  random_seed: 1729
+  random_forest_estimators: 300
+  random_forest_min_samples_leaf: 3
+stacking:
+  method: nonnegative_unit_sum_least_squares
+  development_meta_predictions: prior_fold_weights_only
+  meta_label_purging: target_end_strictly_before_meta_test_cutoff
+  retrospective_weights: all_development_out_of_fold_predictions_only
+  intercept: false
+evaluation:
+  development_min_train_rows: 60
+  development_test_rows: 14
+  base_label_purging: target_end_strictly_before_test_cutoff
+  primary_metric: rmse
+  opportunity_cost_sensitivity_bps: [0, 5, 10, 25]
+  decision_rule: long_if_prediction_above_cost_short_if_below_negative_cost_otherwise_flat
+  portfolio_claims_allowed: false
+  target_execution_status: not_executable_entry_return
+  reason: horizons_overlap_and_costs_are_hypothetical_sensitivities
+claims:
+  confirmatory: false
+  tradable: false
+  official_settlement: false
+  retrospective_only: true

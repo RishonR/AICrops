@@ -1,0 +1,223 @@
+protocol:
+  title: AICrops Frozen Empirical Research Protocol
+  version: "1.0.0-phase0"
+  status: frozen_before_new_confirmatory_execution
+  phase: 0
+  results_assumption: null_or_negative_satellite_value_allowed
+  primary_comparison: M3_vs_M2
+  primary_ranking_metric: rmse
+  random_split_prohibited: true
+  amendment_required_after_freeze: true
+study:
+  crop_years: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  states:
+    - {name: Iowa, fips: "19"}
+    - {name: Illinois, fips: "17"}
+    - {name: Nebraska, fips: "31"}
+    - {name: Minnesota, fips: "27"}
+  unit_of_observation: crop_year_x_weekly_forecast_origin
+  forecast_origin_weekday: Friday
+  forecast_origin_time: "23:59:59 America/Chicago"
+contracts:
+  primary:
+    exchange: CBOT
+    commodity: Corn
+    maturity_month: December
+    identity_rule: "crop year YYYY maps to individual ZCZYY contract"
+    examples: {2017: ZCZ17, 2025: ZCZ25}
+    continuous_merged_back_adjusted_prohibited: true
+  secondary_roles: [nearby, intermediate]
+  provider: Kinetick_NinjaTrader_individual_contract_daily
+  merge_policy_required: DoNotMerge
+  raw_contract_identity_required: true
+  provider_fields_are_official_cme_fields: false
+  settlement_adjusted_close_status: candidate_until_independent_validation
+  independent_validation:
+    required_before_authoritative_modeling: true
+    stratified_sample_minimum_contract_dates: 45
+    strata: [crop_year, early_mid_late_crop_window, holiday_adjacent, volatility]
+    exact_reference_source: unresolved
+    tolerance_ticks: unresolved_pending_field_semantics
+weekly_price_rule:
+  week_definition: Monday_through_Friday_America_Chicago
+  origin_price: last_available_validated_settlement_on_or_before_Friday_within_same_week
+  holiday_rule: use_last_trading_day_in_same_week
+  no_trade_week_rule: exclude_origin
+  no_cross_week_forward_fill: true
+  duplicate_trade_date_rule: fail
+  alternative_robustness_rule: Thursday_or_prior_same_week_close
+prediction_targets:
+  formula: "log(settlement_price_t_plus_h / settlement_price_t)"
+  horizons_weeks: [1, 2, 4]
+  raw_price_level_primary: false
+  target_endpoint_rule: corresponding_weekly_settlement_h_weeks_after_origin
+  missing_endpoint_rule: exclude_row_for_that_horizon
+  target_must_start_after_origin: true
+geography:
+  state_level_features_required: true
+  regional_aggregation:
+    primary: prior_year_production_weighted
+    sensitivity: equal_weighted
+    weights_must_be_available_by_origin: true
+feature_availability:
+  timestamps_required: [observation_timestamp, availability_timestamp, forecast_origin_timestamp]
+  primary_satellite_lag_complete_weeks: 1
+  robustness_satellite_lag_complete_weeks: 2
+  composites_may_not_include_post_origin_observations: true
+  preprocessing_fit_training_only: true
+  anomaly_reference_prior_crop_years_only: true
+  revised_or_future_unavailable_inputs_prohibited: true
+  final_test_in_feature_engineering_prohibited: true
+features:
+  M0: [zero_return, historical_seasonal_mean]
+  M1:
+    - lag_return_1w
+    - lag_return_2w
+    - lag_return_4w
+    - rolling_volatility_4w
+    - nearby_to_december_spread
+    - intermediate_to_december_spread
+    - volume_if_validated
+    - open_interest_if_validated
+    - days_to_expiration
+    - week_of_year
+  M2:
+    - M1
+    - temperature
+    - precipitation
+    - growing_degree_days
+    - extreme_heat
+    - drought_or_soil_moisture
+    - weather_anomalies
+    - crop_stage_and_seasonal_controls
+  M3:
+    - M2
+    - NDVI
+    - EVI
+    - NDWI_or_predeclared_moisture_index
+    - red_edge_vegetation
+    - SWIR_moisture_stress
+    - weekly_changes
+    - prior_year_state_week_anomalies
+    - cloud_free_share
+    - valid_pixel_count
+  M4:
+    - M2
+    - frozen_Prithvi_embeddings
+models:
+  primary:
+    family: ridge_regression
+    pipeline: training_fold_median_imputer_then_standard_scaler_then_ridge
+    alpha_grid: [0.01, 0.1, 1.0, 10.0, 100.0]
+    tuning: inner_expanding_window_pre_test_years_only
+  nonlinear_secondary:
+    family: random_forest
+    n_estimators: 300
+    min_samples_leaf: 3
+    max_features: 1.0
+    random_seed: 1729
+  alternative_family_search_prohibited: true
+  prithvi:
+    model_identity: unresolved
+    encoder_weights_frozen: true
+    end_to_end_finetuning_prohibited: true
+    target_free_extraction: true
+    dimensionality_reduction: training_fold_only
+    extraction_config_preserved: true
+evaluation:
+  design: expanding_window_crop_year
+  folds:
+    - {train_crop_years: [2017, 2018, 2019, 2020], test_crop_year: 2021, role: development}
+    - {train_crop_years: [2017, 2018, 2019, 2020, 2021], test_crop_year: 2022, role: development}
+    - {train_crop_years: [2017, 2018, 2019, 2020, 2021, 2022], test_crop_year: 2023, role: development}
+    - {train_crop_years: [2017, 2018, 2019, 2020, 2021, 2022, 2023], test_crop_year: 2024, role: development_lock}
+    - {train_crop_years: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], test_crop_year: 2025, role: final_untouched_by_new_pipeline}
+  earliest_fold_adjustment: amendment_only_if_data_audit_requires
+  final_test_year: 2025
+  final_test_marked_untouched: true
+  prior_proxy_results_for_2025_already_viewed: true
+  limitation: final_2025_is_computationally_sealed_for_new_design_but_not_investigator_naive
+  preprocessing_training_only: true
+  tuning_pre_test_only: true
+  matched_forecast_observations_required: true
+  save_all_oos_predictions: true
+metrics:
+  primary_ranking: rmse
+  primary: [rmse, mae, oos_r2_vs_M2, correlation]
+  secondary: [directional_accuracy]
+  oos_r2_definition: "1 - SSE_satellite_model / SSE_M2_control_model"
+statistics:
+  paired_identical_origins_required: true
+  season_cluster_resampling: true
+  principal_resampling_block: complete_crop_season
+  confidence_level: 0.95
+  clark_west_nested_comparisons: [M2_vs_M3, M2_vs_M4]
+  overlapping_horizons:
+    hac_max_lag_weeks_by_horizon: {1: 0, 2: 1, 4: 3}
+    season_block_inference_primary: true
+  heteroskedasticity_robust: true
+  multiplicity:
+    primary_family: Holm_across_three_M3_vs_M2_horizons
+    secondary_family: Benjamini_Hochberg_FDR_reported_separately
+  report_effect_sizes_ci_and_p_values: true
+pattern_analysis:
+  methods: [standardized_linear_coefficients, held_out_permutation_importance, nonlinear_SHAP, feature_family_ablations, leave_one_state_out, crop_stage_window_ablations, test_year_stability]
+  feature_families: [vegetation, moisture_SWIR, red_edge, temporal_changes, historical_anomalies, spatial_state, data_quality_cloud_coverage]
+  stable_pattern_rule: requires_consistent_direction_or_rank_across_at_least_two_of_three_development_test_years_and_not_single_attribution
+market_assimilation:
+  innovation_definition: observed_satellite_condition_minus_expected_condition
+  expected_condition_information: [state, week_of_year, prior_satellite_observations, available_weather, crop_season_trend]
+  expected_condition_estimator: ridge_fit_on_strictly_prior_crop_years
+  horizons_weeks: [0, 1, 2, 3, 4, 6, 8]
+  design: local_projection_direct_horizon
+  controls: M2_available_at_origin
+  language: [estimated_market_assimilation_horizon, estimated_price_response_horizon, predictive_association]
+  causal_wording_prohibited: true
+robustness_checks:
+  - december_contracts_only
+  - nearby_and_intermediate_contract_panels
+  - horizons_1_2_4_weeks
+  - ridge_vs_predefined_random_forest
+  - satellite_lag_1_vs_2_complete_weeks
+  - prior_year_production_vs_equal_weighted_aggregation
+  - ordinary_indices_vs_frozen_Prithvi
+  - leave_one_crop_year_out
+  - with_vs_without_validated_volume_open_interest
+  - complete_case_vs_fold_imputation_missing_satellite
+  - alternative_weekly_price_selection
+  - exclude_insufficient_satellite_coverage
+missing_data:
+  minimum_cloud_free_share: 0.50
+  minimum_valid_pixels_per_state_week: 100
+  unusable_state_week: below_either_satellite_threshold
+  primary_satellite_handling: matched_complete_case_across_M2_M3_M4_where_applicable
+  interpolation_primary: prohibited
+  forward_fill_primary: prohibited
+  robustness_imputation: training_fold_median_plus_missingness_indicators
+  robustness_forward_fill_limit_weeks: 1
+  weather_minimum_observed_days_per_week: 5
+  futures_missing_week: exclude_origin_or_horizon
+  common_matched_sample_primary: true
+reproducibility:
+  preserve: [source_checksums, data_manifests, exact_contract_ids, feature_dictionary, fold_definitions, random_seeds, package_versions, model_configs, oos_predictions, preprocessing_objects, statistical_outputs, logs, run_manifests]
+  random_seed_policy: fixed_1729_plus_purpose_specific_predeclared_offsets
+  manual_spreadsheet_edits_prohibited: true
+  immutable_run_directories: true
+  preserve_earlier_runs: true
+decision_rules:
+  statistical_evidence: prespecified_intervals_and_tests
+  predictive_magnitude: rmse_and_oos_r2_effect_size_with_domain_context
+  stability: crop_year_horizon_specification_state_and_stage_consistency
+  p_value_below_0_05_not_required_for_project_success: true
+  primary_question_metric_final_period_model_locked_after_results: true
+scope_boundaries:
+  phase0_prohibits: [model_training, new_embedding_extraction, experiment_reruns, final_significance_calculation, favorable_specification_selection, paper_writing, scientific_conclusions, causal_claims, publication_readiness_claims]
+unresolved:
+  - independent_settlement_reference_and_tick_tolerance
+  - Kinetick_daily_close_session_and_field_semantics
+  - Prithvi_model_checkpoint_preprocessing_and_license
+  - reliable_historical_open_interest_and_volume_policy
+  - verified_prior_year_production_weight_availability_ledger
+  - pristine_future_confirmation_year_because_2025_proxy_results_were_previously_opened
+  - verified_CBOT_first_notice_last_trade_calendar_and_secondary_panel_liquidity_rule
+  - historical_realtime_availability_and_redistribution_rights_for_inputs_and_derivatives

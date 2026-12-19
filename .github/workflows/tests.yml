@@ -1,0 +1,19 @@
+name: Portable tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync --locked --python 3.11 --extra dev --extra geo
+      - run: uv run --no-sync python -m pytest '@tests/portable.txt'
